@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-11-29T15:11:36+00:00",
-  "count": 102,
+  "generated_at": "2026-11-29T22:30:25+00:00",
+  "count": 104,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 1,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -1292,6 +1292,30 @@
       "discovered_at": "2026-11-29T15:11:36+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/dell-pro-p3426wev-usb-c-hub-webcam-monitor-review/",
+      "title": "Dell Pro P3426WEV USB-C Hub Webcam Monitor Review",
+      "image_count": 11,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-11-29T22:29:47+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/",
+      "title": "CEO Interview with Hector Gonzalez of Sparxity",
+      "image_count": 1,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-11-29T22:30:25+00:00",
+      "profile_id": "semiwiki",
+      "template": "T2_text_analysis",
       "auto_publish": true
     }
   ]
