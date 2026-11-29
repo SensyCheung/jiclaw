@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T05:57:53+00:00",
-  "count": 140,
+  "generated_at": "2026-11-29T15:19:26+00:00",
+  "count": 142,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -81,6 +81,44 @@
           "title_cn": "【延后】300223：君正股份3D DRAM投片延后",
           "source": "aijiwei",
           "published_at": "2026-11-28T23:57:08.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "30f74ae440",
+      "dedup_key": "2d0dd9098b5d",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1148606",
+      "title": "关键工艺调整，埃科光电两个募投项目再延期至2028年3月",
+      "title_cn": "关键工艺调整，埃科光电两个募投项目再延期至2028年3月",
+      "published_at": "2026-11-29T08:19:00.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-11-29T15:19:23",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "埃科光电",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-11-27",
+      "sources": [
+        {
+          "post_id": "30f74ae440",
+          "url": "https://laoyaoba.com/n/1148606",
+          "title": "关键工艺调整，埃科光电两个募投项目再延期至2028年3月",
+          "title_cn": "关键工艺调整，埃科光电两个募投项目再延期至2028年3月",
+          "source": "aijiwei",
+          "published_at": "2026-11-29T08:19:00.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
@@ -337,6 +375,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "f3ed013609",
+      "dedup_key": "8116e57ef2a3",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1148608",
+      "title": "ST英飞1元出售两家子公司 同时遭追偿3501.53万元并被罚550万元",
+      "title_cn": "ST英飞1元出售两家子公司 同时遭追偿3501.53万元并被罚550万元",
+      "published_at": "2026-11-29T08:19:00.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-11-29T15:19:16",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "financial",
+      "entity": "深圳英飞拓科技股份有限公司",
+      "site": "深圳",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-11-26",
+      "sources": [
+        {
+          "post_id": "f3ed013609",
+          "url": "https://laoyaoba.com/n/1148608",
+          "title": "ST英飞1元出售两家子公司 同时遭追偿3501.53万元并被罚550万元",
+          "title_cn": "ST英飞1元出售两家子公司 同时遭追偿3501.53万元并被罚550万元",
+          "source": "aijiwei",
+          "published_at": "2026-11-29T08:19:00.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "2a179ed5f7",
