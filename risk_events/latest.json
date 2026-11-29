@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T18:07:33+00:00",
-  "count": 139,
+  "generated_at": "2026-11-29T05:57:53+00:00",
+  "count": 140,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -49,6 +49,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "a8ef4ad732",
+      "dedup_key": "67abc65942e7",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1148557",
+      "title": "【延后】300223：3D DRAM投片延后",
+      "title_cn": "【延后】300223：君正股份3D DRAM投片延后",
+      "published_at": "2026-11-28T23:57:08.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-11-29T05:57:31",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "君正股份",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "DRAM"
+      ],
+      "occurred_at": "2026-11-27",
+      "sources": [
+        {
+          "post_id": "a8ef4ad732",
+          "url": "https://laoyaoba.com/n/1148557",
+          "title": "【延后】300223：3D DRAM投片延后",
+          "title_cn": "【延后】300223：君正股份3D DRAM投片延后",
+          "source": "aijiwei",
+          "published_at": "2026-11-28T23:57:08.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "468ebf46c1",
