@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T04:06:09+00:00",
-  "count": 142,
+  "generated_at": "2026-11-30T15:17:26+00:00",
+  "count": 144,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,82 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "fdbbd99f1e",
+      "dedup_key": "5a75cf81821d",
+      "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+      "url": "http://www.businesswire.com/news/home/20261130838702/en/Macnica-Announces-Agreement-to-Acquire-iENSO-to-Accelerate-Intelligent-Vision-and-Edge-AI-Innovation/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+      "title": "Macnica Announces Agreement to Acquire iENSO to Accelerate Intelligent Vision and Edge AI Innovation",
+      "title_cn": "Macnica宣布达成协议收购iENSO，以加速智能视觉和边缘AI创新",
+      "published_at": "2026-11-30T15:00:00.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-11-30T15:04:51",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "Macnica",
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-11-30",
+      "sources": [
+        {
+          "post_id": "fdbbd99f1e",
+          "url": "http://www.businesswire.com/news/home/20261130838702/en/Macnica-Announces-Agreement-to-Acquire-iENSO-to-Accelerate-Intelligent-Vision-and-Edge-AI-Innovation/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+          "title": "Macnica Announces Agreement to Acquire iENSO to Accelerate Intelligent Vision and Edge AI Innovation",
+          "title_cn": "Macnica宣布达成协议收购iENSO，以加速智能视觉和边缘AI创新",
+          "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+          "published_at": "2026-11-30T15:00:00.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
+    },
+    {
+      "post_id": "47c2846ec4",
+      "dedup_key": "8b0c9eb981ff",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/google-continues-belgium-data-center-construction-without-permit-strike-two-from-googles-earlier-illegal-tree-cutting-in-finland",
+      "title": "Google continues Belgium AI data center construction without a permit; authorities order halt",
+      "title_cn": "谷歌在比利时无证继续建设人工智能数据中心，当局下令停工",
+      "published_at": "2026-11-30T13:25:33.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-11-30T15:06:00",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Google",
+      "site": "瓦隆尼亚数据中心",
+      "country_region": "比利时",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-11-30",
+      "sources": [
+        {
+          "post_id": "47c2846ec4",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/google-continues-belgium-data-center-construction-without-permit-strike-two-from-googles-earlier-illegal-tree-cutting-in-finland",
+          "title": "Google continues Belgium AI data center construction without a permit; authorities order halt",
+          "title_cn": "谷歌在比利时无证继续建设人工智能数据中心，当局下令停工",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-11-30T13:25:33.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
     {
       "post_id": "b0e598fbb6",
       "dedup_key": "031f9a6bcfac",
@@ -3861,12 +3937,21 @@
           "source": "semi-insights",
           "published_at": "2026-11-26T04:56:38.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "630c28b8d4",
+          "url": "https://www.electronicsweekly.com/news/business/dram-demand-weakening-2026-11/",
+          "title": "DRAM demand may weaken",
+          "title_cn": "DRAM需求可能会减弱",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-11-30T06:10:24.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {

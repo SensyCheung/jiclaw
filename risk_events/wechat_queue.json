@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-11-30T03:57:58+00:00",
-  "count": 105,
+  "generated_at": "2026-11-30T15:03:59+00:00",
+  "count": 108,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1326,6 +1326,42 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-11-30T03:57:58+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "http://idw-online.de/en/news881768",
+      "title": "Prof. Peter Benner honoured with 2026 Research Award by Otto von Guericke University Magdeburg",
+      "image_count": 4,
+      "site": "idw-online.de",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-11-30T15:03:29+00:00",
+      "profile_id": "research_university",
+      "template": "T9_research_note",
+      "auto_publish": true
+    },
+    {
+      "url": "http://idw-online.de/en/news881721",
+      "title": "How researchers learn from animals: Bringing out the wolf in a robot",
+      "image_count": 2,
+      "site": "idw-online.de",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-11-30T15:03:35+00:00",
+      "profile_id": "research_university",
+      "template": "T9_research_note",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/markets/a-chummy-old-world-2026-11/",
+      "title": "A Chummy Old World",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-11-30T15:03:59+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true
