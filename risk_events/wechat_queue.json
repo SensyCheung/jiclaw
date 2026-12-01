@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-01T18:09:38+00:00",
-  "count": 119,
+  "generated_at": "2026-12-01T19:16:48+00:00",
+  "count": 121,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 1,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -1496,6 +1496,30 @@
       "discovered_at": "2026-12-01T18:09:38+00:00",
       "profile_id": "semiwiki",
       "template": "T2_text_analysis",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/blog/inside-electronics/podcast/55422224/electronic-design-reducing-the-size-complexity-and-cost-of-functional-test",
+      "title": "Reducing the Size, Complexity, and Cost of Functional Test",
+      "image_count": 6,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-01T19:09:39+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/",
+      "title": "What’s New for Game Developers: AI Animation and RTX Tools",
+      "image_count": 6,
+      "site": "developer.nvidia.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-01T19:16:48+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
       "auto_publish": true
     }
   ]
