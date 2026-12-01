@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T13:55:04+00:00",
+  "generated_at": "2026-12-01T16:21:56+00:00",
   "count": 153,
   "feed": {
     "max_age_days": 90,
@@ -66,7 +66,7 @@
       "country_region": "美国",
       "lat": null,
       "lon": null,
-      "severity": 0.5,
+      "severity": 0.6,
       "affected_products": [
         "GPU",
         "AI chip"
@@ -81,12 +81,22 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-01T11:59:59.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "878f77ce3c",
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
+          "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
+          "title_cn": "黄仁勋称不知情Alice Huang为间谍，并否认参与芯片走私",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-01T15:42:35.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
-        "export_control"
+        "export_control",
+        "litigation"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
