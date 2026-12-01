@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T06:41:50+00:00",
-  "count": 147,
+  "generated_at": "2026-12-01T13:55:04+00:00",
+  "count": 153,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,163 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "aec1bb97ec",
+      "dedup_key": "4ae3d2206bd3",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/china-imposes-export-controls-advanced-robots",
+      "title": "China Imposes Export Controls on Advanced Robots",
+      "title_cn": "中国对先进机器人实施出口管制",
+      "published_at": "2026-12-01T06:56:40.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-01T13:45:30",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "中国商务部",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [],
+      "occurred_at": "2026-12-01",
+      "sources": [
+        {
+          "post_id": "aec1bb97ec",
+          "url": "https://www.theinformation.com/briefings/china-imposes-export-controls-advanced-robots",
+          "title": "China Imposes Export Controls on Advanced Robots",
+          "title_cn": "中国对先进机器人实施出口管制",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-01T06:56:40.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "d09505167c",
+      "dedup_key": "10fe2108354d",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
+      "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
+      "title_cn": "英伟达宣布扩大国家安全与出口管制合规计划",
+      "published_at": "2026-12-01T11:59:59.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-01T13:45:08",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(Nvidia)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "GPU",
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-01",
+      "sources": [
+        {
+          "post_id": "d09505167c",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
+          "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
+          "title_cn": "英伟达宣布扩大国家安全与出口管制合规计划",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-01T11:59:59.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "204cef2b7a",
+      "dedup_key": "b5d22dc56d8a",
+      "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+      "url": "http://www.businesswire.com/news/home/20261201305534/en/Entegris-Announces-Major-Expansion-of-CMP-Pad-Manufacturing-Capacity-in-the-U.S.-and-Taiwan/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+      "title": "Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan",
+      "title_cn": "Entegris 宣布大幅扩充美国和中国台湾地区的 CMP 抛光垫制造产能",
+      "published_at": "2026-12-01T12:59:59.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-01T13:43:57",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "恩特格里斯(Entegris)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "成熟制程"
+      ],
+      "occurred_at": "2026-12-01",
+      "sources": [
+        {
+          "post_id": "204cef2b7a",
+          "url": "http://www.businesswire.com/news/home/20261201305534/en/Entegris-Announces-Major-Expansion-of-CMP-Pad-Manufacturing-Capacity-in-the-U.S.-and-Taiwan/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+          "title": "Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan",
+          "title_cn": "Entegris 宣布大幅扩充美国和中国台湾地区的 CMP 抛光垫制造产能",
+          "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+          "published_at": "2026-12-01T12:59:59.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "fce5d8041d",
+      "dedup_key": "d067ba3a3641",
+      "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+      "url": "http://www.businesswire.com/news/home/20261201087869/en/Asahi-Kasei-and-JNC-to-Expand-Production-Capacity-for-Pimel%E2%84%A2-Photosensitive-Polyimide-Amid-Growing-Demand-for-Advanced-Semiconductor-Packaging-Materials/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+      "title": "Asahi Kasei and JNC to Expand Production Capacity for Pimel™ Photosensitive Polyimide Amid Growing Demand for Advanced Semiconductor Packaging Materials",
+      "title_cn": "旭化成与JNC扩大Pimel™感光聚酰亚胺产能，以应对先进半导体封装材料需求的增长",
+      "published_at": "2026-12-01T13:29:59.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-01T13:43:47",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "旭化成(Asahi Kasei), JNC Corporation",
+      "site": null,
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2026-12-01",
+      "sources": [
+        {
+          "post_id": "fce5d8041d",
+          "url": "http://www.businesswire.com/news/home/20261201087869/en/Asahi-Kasei-and-JNC-to-Expand-Production-Capacity-for-Pimel%E2%84%A2-Photosensitive-Polyimide-Amid-Growing-Demand-for-Advanced-Semiconductor-Packaging-Materials/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+          "title": "Asahi Kasei and JNC to Expand Production Capacity for Pimel™ Photosensitive Polyimide Amid Growing Demand for Advanced Semiconductor Packaging Materials",
+          "title_cn": "旭化成与JNC扩大Pimel™感光聚酰亚胺产能，以应对先进半导体封装材料需求的增长",
+          "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+          "published_at": "2026-12-01T13:29:59.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
     {
       "post_id": "fdbbd99f1e",
       "dedup_key": "5a75cf81821d",
@@ -647,6 +804,44 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "8294b9955b",
+      "dedup_key": "6f56a95abdc3",
+      "source": "https://hnrss.org/newest?q=nvidia&points=50",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "title_cn": "作者指控Nvidia种子分发盗版书籍并与Adobe共享",
+      "published_at": "2026-11-29T16:24:21.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-01T13:51:28",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-11-24",
+      "sources": [
+        {
+          "post_id": "8294b9955b",
+          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+          "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+          "title_cn": "作者指控Nvidia种子分发盗版书籍并与Adobe共享",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-11-29T16:24:21.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
+    {
       "post_id": "85a3ba533e",
       "dedup_key": "0510d2a0d5df",
       "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
@@ -930,6 +1125,57 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "2e1710fb4b",
+      "dedup_key": "437edefe94fc",
+      "source": "https://semiwiki.com/feed/",
+      "url": "https://semiwiki.com/artificial-intelligence/376841-nvidia-what-really-happened-behind-closed-doors-between-november-11-and-november-23/",
+      "title": "NVIDIA: What Really Happened Behind Closed Doors Between November 11 and November 23?",
+      "title_cn": "NVIDIA：11月11日至11月23日闭门会议背后究竟发生了什么？",
+      "published_at": "2026-11-25T21:30:34.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-11-25T23:01:30",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU",
+        "AI chip"
+      ],
+      "occurred_at": "2026-11-20",
+      "sources": [
+        {
+          "post_id": "2e1710fb4b",
+          "url": "https://semiwiki.com/artificial-intelligence/376841-nvidia-what-really-happened-behind-closed-doors-between-november-11-and-november-23/",
+          "title": "NVIDIA: What Really Happened Behind Closed Doors Between November 11 and November 23?",
+          "title_cn": "NVIDIA：11月11日至11月23日闭门会议背后究竟发生了什么？",
+          "source": "https://semiwiki.com/feed/",
+          "published_at": "2026-11-25T21:30:34.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "00d9fb80f8",
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+          "title_cn": "四起联邦案件揭示价值9.74亿美元的英伟达芯片与服务器走私中国路线",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-11-29T18:28:05.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control",
+        "litigation"
+      ],
+      "primary_event_type": "export_control",
+      "source_count": 2
+    },
+    {
       "post_id": "f7011d0a23",
       "dedup_key": "dc08eb2bcf58",
       "source": "aijiwei",
@@ -959,44 +1205,6 @@
           "source": "aijiwei",
           "published_at": "2026-11-22T23:24:46.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
-        }
-      ],
-      "event_types": [
-        "litigation"
-      ],
-      "source_count": 1,
-      "primary_event_type": "litigation"
-    },
-    {
-      "post_id": "2e1710fb4b",
-      "dedup_key": "437edefe94fc",
-      "source": "https://semiwiki.com/feed/",
-      "url": "https://semiwiki.com/artificial-intelligence/376841-nvidia-what-really-happened-behind-closed-doors-between-november-11-and-november-23/",
-      "title": "NVIDIA: What Really Happened Behind Closed Doors Between November 11 and November 23?",
-      "title_cn": "NVIDIA：11月11日至11月23日闭门会议背后究竟发生了什么？",
-      "published_at": "2026-11-25T21:30:34.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-11-25T23:01:30",
-      "is_risk_event": true,
-      "event_type": "litigation",
-      "hazard_class": "regulatory",
-      "entity": "英伟达(NVIDIA)",
-      "site": "美国",
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.3,
-      "affected_products": [],
-      "occurred_at": "2026-11-20",
-      "sources": [
-        {
-          "post_id": "2e1710fb4b",
-          "url": "https://semiwiki.com/artificial-intelligence/376841-nvidia-what-really-happened-behind-closed-doors-between-november-11-and-november-23/",
-          "title": "NVIDIA: What Really Happened Behind Closed Doors Between November 11 and November 23?",
-          "title_cn": "NVIDIA：11月11日至11月23日闭门会议背后究竟发生了什么？",
-          "source": "https://semiwiki.com/feed/",
-          "published_at": "2026-11-25T21:30:34.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -4033,6 +4241,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "bff1c51cc2",
+      "dedup_key": "27df55dcdfa3",
+      "source": "https://hnrss.org/newest?q=nvidia&points=50",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "title_cn": "据传英伟达将在第四季度再次将游戏GPU供应量削减20%-30%",
+      "published_at": "2026-11-30T00:53:27.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-01T13:51:18",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": "NVIDIA",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "GPU"
+      ],
+      "occurred_at": "2026-11",
+      "sources": [
+        {
+          "post_id": "bff1c51cc2",
+          "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+          "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+          "title_cn": "据传英伟达将在第四季度再次将游戏GPU供应量削减20%-30%",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-11-30T00:53:27.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "9655517dc3",
