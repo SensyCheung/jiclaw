@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-01T14:40:58+00:00",
-  "count": 115,
+  "generated_at": "2026-12-01T15:09:46+00:00",
+  "count": 116,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1448,6 +1448,18 @@
       "discovered_at": "2026-12-01T14:40:58+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/markets/automotive/video/55422126/electronic-design-skyworks-isolated-safety-gate-driver-targets-ev-traction-inverters",
+      "title": "Isolated Safety Gate Driver Targets EV Traction Inverters",
+      "image_count": 5,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-01T15:09:46+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
       "auto_publish": true
     }
   ]
