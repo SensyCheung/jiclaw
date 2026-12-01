@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-01T20:15:40+00:00",
-  "count": 123,
+  "generated_at": "2026-12-01T21:08:25+00:00",
+  "count": 124,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1542,6 +1542,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-01T20:15:40+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/markets/automotive/article/55422269/texas-instruments-protecting-legacy-12-v-and-5-v-electronics-in-48-v-vehicles",
+      "title": "Protecting Legacy 12-V and 5-V Electronics in 48-V Vehicles",
+      "image_count": 11,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-01T21:08:25+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
       "auto_publish": true
