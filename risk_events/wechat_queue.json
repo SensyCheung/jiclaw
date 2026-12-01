@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-01T21:08:25+00:00",
-  "count": 124,
+  "generated_at": "2026-12-01T23:11:15+00:00",
+  "count": 126,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1554,6 +1554,30 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-01T21:08:25+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/cerebras-and-nvidia-collaborate-on-disaggregated-inference-systems-for-low-latency-ai/",
+      "title": "Cerebras and NVIDIA Collaborate on Disaggregated Inference Systems for Low-Latency AI",
+      "image_count": 4,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-01T23:10:57+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/industrial/article/55422360/peak-nano-heat-and-weak-power-rewrite-the-rules-of-motor-starting",
+      "title": "Heat and Weak Power Rewrite the Rules of Motor Starting",
+      "image_count": 4,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-01T23:11:15+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
       "auto_publish": true
