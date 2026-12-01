@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-11-30T15:03:59+00:00",
-  "count": 108,
+  "generated_at": "2026-12-01T06:29:45+00:00",
+  "count": 111,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1364,6 +1364,42 @@
       "discovered_at": "2026-11-30T15:03:59+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "image_count": 13,
+      "site": "news.mit.edu",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-01T06:29:01+00:00",
+      "profile_id": "research_university",
+      "template": "T9_research_note",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/",
+      "title": "GMKtec EVO-X5 Pro Review 192GB AMD Gorgon Halo Arrives with 10GbE",
+      "image_count": 14,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-01T06:29:11+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/communications/article/55422025/electronic-design-laser-induced-plasma-filament-functions-as-30-mhz-transmit-antenna",
+      "title": "Laser-Induced Plasma “Filament” Functions as 30-MHz Transmit Antenna",
+      "image_count": 8,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-01T06:29:45+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
       "auto_publish": true
     }
   ]
