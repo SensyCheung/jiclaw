@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-01T17:12:11+00:00",
-  "count": 118,
+  "generated_at": "2026-12-01T18:09:38+00:00",
+  "count": 119,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 1,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -1484,6 +1484,18 @@
       "discovered_at": "2026-12-01T17:12:11+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/semiconductor-services/tuple-technologies/376884-cto-interview-with-ashok-mehta-of-avestra/",
+      "title": "CTO Interview with Ashok Mehta of Avestra",
+      "image_count": 1,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-01T18:09:38+00:00",
+      "profile_id": "semiwiki",
+      "template": "T2_text_analysis",
       "auto_publish": true
     }
   ]
