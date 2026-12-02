@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-02T11:30:34+00:00",
-  "count": 134,
+  "generated_at": "2026-12-02T12:10:12+00:00",
+  "count": 135,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 2,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -1676,6 +1676,18 @@
       "discovered_at": "2026-12-02T11:30:34+00:00",
       "profile_id": "research_university",
       "template": "T9_research_note",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/isar-aerospace-plans-reusable-spectrum-super-heavy-launcher-2026-12/",
+      "title": "Isar Aerospace plans reusable Spectrum Super Heavy launcher",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-02T12:10:12+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
       "auto_publish": true
     }
   ]
