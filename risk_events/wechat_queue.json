@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-02T16:13:55+00:00",
-  "count": 142,
+  "generated_at": "2026-12-02T17:11:15+00:00",
+  "count": 144,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1772,6 +1772,30 @@
       "discovered_at": "2026-12-02T16:13:55+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/resources/electronic-design-weekly/article/55417348/electronic-design-electronic-design-weekly-nov-30-2026",
+      "title": "Electronic Design Weekly: Nov. 30, 2026 - Motor Control",
+      "image_count": 30,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-02T17:11:13+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/power/article/55381869/electronic-design-special-report-new-moves-for-motor-control",
+      "title": "Special Report: New Moves for Motor Control",
+      "image_count": 13,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-02T17:11:15+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
       "auto_publish": true
     }
   ]
