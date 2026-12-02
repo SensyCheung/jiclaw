@@ -1,10 +1,10 @@
 name: RSS to Notion
 
 on:
-  schedule:
-    # 每小时运行一次 (GitHub 免费版建议间隔不要低于 5-15 分钟)
-    - cron: '0 * * * *'
-  workflow_dispatch: # 允许手动点击运行
+  # 调度已移交 Cloudflare Worker（rss-trigger，每小时 :07 准点 dispatch）。
+  # GitHub 免费版 schedule 实测被严重节流（P50 7.9h、最长 15.4h），故移除，
+  # 仅保留 workflow_dispatch 作为唯一入口。
+  workflow_dispatch: # 允许手动点击运行 / 由 Cloudflare Worker 调用
     inputs:
       llm_mode:
         description: '本次运行的 LLM 模式（留空用仓库变量；balance 可强制两家分摊以验证 Gemini）'
