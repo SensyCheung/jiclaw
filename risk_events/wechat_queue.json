@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-02T12:10:12+00:00",
-  "count": 135,
+  "generated_at": "2026-12-02T13:11:08+00:00",
+  "count": 137,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1686,6 +1686,30 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-12-02T12:10:12+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/genius/agi-unattainable-by-training-ai-models-exclusively-on-text-el-2026-12/",
+      "title": "AGI Unattainable By Training AI Models Exclusively On Text",
+      "image_count": 10,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-02T13:11:01+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/gadget-master/general/sign-up-for-the-newsletter-2-2026-12/",
+      "title": "Get the Gadget Master newsletter!",
+      "image_count": 0,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-02T13:11:08+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true

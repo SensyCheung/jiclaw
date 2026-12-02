@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T09:18:24+00:00",
-  "count": 160,
+  "generated_at": "2026-12-02T13:20:20+00:00",
+  "count": 163,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -47,6 +47,84 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "a2dfe82f65",
+      "dedup_key": "d8dccbe325de",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1150458",
+      "title": "日本陶瓷制造商NGK大举扩产，关键零部件产能提高70%",
+      "title_cn": "日本陶瓷制造商NGK大举扩产，关键零部件产能提高70%",
+      "published_at": "2026-12-02T12:50:12.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-02T13:20:11",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "NGK",
+      "site": null,
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [],
+      "occurred_at": "2026-12-02",
+      "sources": [
+        {
+          "post_id": "a2dfe82f65",
+          "url": "https://laoyaoba.com/n/1150458",
+          "title": "日本陶瓷制造商NGK大举扩产，关键零部件产能提高70%",
+          "title_cn": "日本陶瓷制造商NGK大举扩产，关键零部件产能提高70%",
+          "source": "aijiwei",
+          "published_at": "2026-12-02T12:50:12.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "3f5a54033d",
+      "dedup_key": "ff08795c2052",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1150461",
+      "title": "内存供应紧张！AMD警告或制约服务器业务增长",
+      "title_cn": "内存供应紧张！AMD警告或制约服务器业务增长",
+      "published_at": "2026-12-02T12:56:12.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-02T13:19:38",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": "AMD",
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "memory"
+      ],
+      "occurred_at": "2026-12-02",
+      "sources": [
+        {
+          "post_id": "3f5a54033d",
+          "url": "https://laoyaoba.com/n/1150461",
+          "title": "内存供应紧张！AMD警告或制约服务器业务增长",
+          "title_cn": "内存供应紧张！AMD警告或制约服务器业务增长",
+          "source": "aijiwei",
+          "published_at": "2026-12-02T12:56:12.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "4cabce56eb",
@@ -349,6 +427,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "c8caada8bd",
+      "dedup_key": "87ee2931b596",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+      "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
+      "title_cn": "黄仁勋在委员会听证会上被指控“故意视而不见”，承认芯片被转运至中国",
+      "published_at": "2026-12-02T12:53:02.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-02T13:11:47",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "c8caada8bd",
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+          "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
+          "title_cn": "黄仁勋在委员会听证会上被指控“故意视而不见”，承认芯片被转运至中国",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-02T12:53:02.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "fdbbd99f1e",
