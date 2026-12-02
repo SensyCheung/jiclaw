@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-02T14:09:03+00:00",
-  "count": 139,
+  "generated_at": "2026-12-02T15:17:58+00:00",
+  "count": 140,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 2,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -1736,6 +1736,18 @@
       "discovered_at": "2026-12-02T14:09:03+00:00",
       "profile_id": "research_university",
       "template": "T9_research_note",
+      "auto_publish": true
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "image_count": 6,
+      "site": "developer.nvidia.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-02T15:17:58+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
       "auto_publish": true
     }
   ]
