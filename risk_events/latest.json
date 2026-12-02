@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T18:33:51+00:00",
-  "count": 165,
+  "generated_at": "2026-12-02T21:17:00+00:00",
+  "count": 166,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -547,6 +547,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "b6a88aad16",
+      "dedup_key": "cd6146937afc",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
+      "title": "AMD CTO says high RAM prices ‘will free up for memory for servers’ as desktop PC market declines",
+      "title_cn": "AMD首席技术官表示，高昂的内存价格将“为服务器腾出更多内存容量”",
+      "published_at": "2026-12-02T20:59:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-02T21:09:30",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": "AMD",
+      "site": null,
+      "country_region": "全球",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "memory"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "b6a88aad16",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
+          "title": "AMD CTO says high RAM prices ‘will free up for memory for servers’ as desktop PC market declines",
+          "title_cn": "AMD首席技术官表示，高昂的内存价格将“为服务器腾出更多内存容量”",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-02T20:59:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "fdbbd99f1e",
