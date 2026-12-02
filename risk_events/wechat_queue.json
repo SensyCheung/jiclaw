@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-02T13:11:08+00:00",
-  "count": 137,
+  "generated_at": "2026-12-02T14:09:03+00:00",
+  "count": 139,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 2,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -1712,6 +1712,30 @@
       "discovered_at": "2026-12-02T13:11:08+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "http://idw-online.de/en/news881950",
+      "title": "UV LIDAR for continuous wind and temperature measurements in the middle atmosphere",
+      "image_count": 6,
+      "site": "idw-online.de",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-02T14:08:57+00:00",
+      "profile_id": "research_university",
+      "template": "T9_research_note",
+      "auto_publish": true
+    },
+    {
+      "url": "http://idw-online.de/en/news881949",
+      "title": "RECODE: Communication Despite Radio Interference",
+      "image_count": 4,
+      "site": "idw-online.de",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-02T14:09:03+00:00",
+      "profile_id": "research_university",
+      "template": "T9_research_note",
       "auto_publish": true
     }
   ]
