@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-02T18:25:46+00:00",
-  "count": 146,
+  "generated_at": "2026-12-02T19:09:26+00:00",
+  "count": 147,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1818,6 +1818,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-02T18:25:46+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/industrial/article/55422541/a-compass-view-of-upcoming-carbon-components",
+      "title": "A Compass View of Upcoming Carbon Components",
+      "image_count": 6,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-02T19:09:26+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
       "auto_publish": true
