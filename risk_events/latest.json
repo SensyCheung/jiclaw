@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T16:21:56+00:00",
+  "generated_at": "2026-12-02T01:17:00+00:00",
   "count": 153,
   "feed": {
     "max_age_days": 90,
@@ -90,13 +90,22 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-01T15:42:35.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "2829d1187b",
+          "url": "https://www.theinformation.com/articles/nvidia-concedes-nothing",
+          "title": "Nvidia Concedes Nothing",
+          "title_cn": "英伟达毫不退让",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-02T01:01:24.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control",
         "litigation"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
