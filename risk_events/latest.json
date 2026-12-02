@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T21:17:00+00:00",
+  "generated_at": "2026-12-02T22:16:59+00:00",
   "count": 166,
   "feed": {
     "max_age_days": 90,
@@ -346,7 +346,7 @@
       "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": "英伟达(Nvidia)",
-      "site": null,
+      "site": "华盛顿",
       "country_region": "美国",
       "lat": null,
       "lon": null,
@@ -383,13 +383,22 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-02T01:01:24.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "61895f1f57",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+          "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+          "title_cn": "立法者称英伟达黄仁勋在国家安全问题上存在“故意视而不见”",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-12-02T16:47:24.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control",
         "litigation"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "export_control"
     },
     {
