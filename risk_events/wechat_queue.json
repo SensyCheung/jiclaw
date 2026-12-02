@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-02T15:17:58+00:00",
-  "count": 140,
+  "generated_at": "2026-12-02T16:13:55+00:00",
+  "count": 142,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1748,6 +1748,30 @@
       "discovered_at": "2026-12-02T15:17:58+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/eda/video/55422471/electronic-design-optics-for-die-to-die-chiplet-connectivity",
+      "title": "Optics for Die-to-Die Chiplet Connectivity",
+      "image_count": 4,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-02T16:13:05+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/finance/rapidtek-completes-9-1m-capital-increase-to-boost-rf-testing-development-2026-12/",
+      "title": "Rapidtek completes $9.1m capital increase to boost RF testing development",
+      "image_count": 9,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-02T16:13:55+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
       "auto_publish": true
     }
   ]
