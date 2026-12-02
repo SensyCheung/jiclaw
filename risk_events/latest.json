@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T01:17:00+00:00",
-  "count": 153,
+  "generated_at": "2026-12-02T03:17:51+00:00",
+  "count": 154,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,54 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "4cabce56eb",
+      "dedup_key": "93eb6cce5b37",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/nvidia-ceo-gave-answers-china-left-devices-unattended-mistress-u-s-reps-said",
+      "title": "Nvidia CEO Gave Few Answers on China, Left Devices Unattended with Mistress, U.S. Reps Said",
+      "title_cn": "美国议员称英伟达CEO黄仁勋在回应中国业务相关问题时避而不谈，并将设备交由他人保管",
+      "published_at": "2026-12-02T02:52:00.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-02T03:10:09",
+      "is_risk_event": true,
+      "event_type": "geopolitical",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-02",
+      "sources": [
+        {
+          "post_id": "4cabce56eb",
+          "url": "https://www.theinformation.com/briefings/nvidia-ceo-gave-answers-china-left-devices-unattended-mistress-u-s-reps-said",
+          "title": "Nvidia CEO Gave Few Answers on China, Left Devices Unattended with Mistress, U.S. Reps Said",
+          "title_cn": "美国议员称英伟达CEO黄仁勋在回应中国业务相关问题时避而不谈，并将设备交由他人保管",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-02T02:52:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "774c06bcdc",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes",
+          "title": "DOJ Sent Subpoenas to Nvidia for Help in Chip Smuggling Probes",
+          "title_cn": "美国司法部向英伟达发出传票，要求协助调查芯片走私案",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+          "published_at": "2026-12-02T01:58:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "geopolitical",
+        "litigation"
+      ],
+      "source_count": 2,
+      "primary_event_type": "geopolitical"
+    },
     {
       "post_id": "aec1bb97ec",
       "dedup_key": "4ae3d2206bd3",
