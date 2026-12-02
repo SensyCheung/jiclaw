@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T07:18:43+00:00",
-  "count": 158,
+  "generated_at": "2026-12-02T08:18:33+00:00",
+  "count": 159,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -125,6 +125,46 @@
           "title_cn": "中国对先进机器人实施出口管制",
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-01T06:56:40.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "c10cc241d6",
+      "dedup_key": "7929986788c7",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/news/business/megaspeed-dealings-open-and-above-board-jensen-tells-us-congress-2026-12/",
+      "title": "Megaspeed dealings above board Jensen tells US Congress",
+      "title_cn": "黄仁勋在美国国会表示，与 Megaspeed 的交易光明磊落",
+      "published_at": "2026-12-02T06:11:11.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-02T08:08:45",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-01",
+      "sources": [
+        {
+          "post_id": "c10cc241d6",
+          "url": "https://www.electronicsweekly.com/news/business/megaspeed-dealings-open-and-above-board-jensen-tells-us-congress-2026-12/",
+          "title": "Megaspeed dealings above board Jensen tells US Congress",
+          "title_cn": "黄仁勋在美国国会表示，与 Megaspeed 的交易光明磊落",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-02T06:11:11.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
         }
       ],

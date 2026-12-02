@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-02T02:10:54+00:00",
-  "count": 127,
+  "generated_at": "2026-12-02T08:08:38+00:00",
+  "count": 130,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1590,6 +1590,42 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-12-02T02:10:54+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/thales-and-cisco-to-build-european-orbital-datacentres-2026-12/",
+      "title": "Thales and Cisco to build European orbital datacentres",
+      "image_count": 12,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-02T08:08:24+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/analog-bits-joins-eus-chips-ju-2026-12/",
+      "title": "Analog Bits joins EuroCDP",
+      "image_count": 12,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-02T08:08:29+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/nvidia-announces-orbiting-data-centre-2026-12/",
+      "title": "Nvidia announces orbiting datacentre",
+      "image_count": 12,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-02T08:08:38+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true
