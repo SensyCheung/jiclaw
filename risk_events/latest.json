@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T08:18:33+00:00",
-  "count": 159,
+  "generated_at": "2026-12-02T09:18:24+00:00",
+  "count": 160,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -4083,6 +4083,47 @@
         "other"
       ],
       "source_count": 17,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "b322692f5b",
+      "dedup_key": "53be1b0d2d60",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1150252",
+      "title": "腾讯、阿里、字节跳动将2027年部分算力预算转向国产芯片",
+      "title_cn": "腾讯、阿里、字节跳动将2027年部分算力预算转向国产芯片",
+      "published_at": "2026-12-02T08:32:30.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-02T09:18:12",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "腾讯, 阿里巴巴, 字节跳动, 智谱, 月之暗面(Moonshot AI)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU",
+        "AI chip"
+      ],
+      "occurred_at": "2026-11",
+      "sources": [
+        {
+          "post_id": "b322692f5b",
+          "url": "https://laoyaoba.com/n/1150252",
+          "title": "腾讯、阿里、字节跳动将2027年部分算力预算转向国产芯片",
+          "title_cn": "腾讯、阿里、字节跳动将2027年部分算力预算转向国产芯片",
+          "source": "aijiwei",
+          "published_at": "2026-12-02T08:32:30.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
       "primary_event_type": "export_control"
     },
     {
