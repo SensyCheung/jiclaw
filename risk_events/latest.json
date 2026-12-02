@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T06:16:36+00:00",
-  "count": 157,
+  "generated_at": "2026-12-02T07:18:43+00:00",
+  "count": 158,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -5723,6 +5723,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "1b9a14f473",
+      "dedup_key": "4d4404127e98",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1150193",
+      "title": "7N电子级红磷及超高纯半导体材料研发商「中伟半导体」完成 PreA 轮融资，加码磷化铟用超高纯红磷百吨产线扩产与国产替代进程",
+      "title_cn": "7N电子级红磷及超高纯半导体材料研发商「中伟半导体」完成PreA轮融资，加码磷化铟用超高纯红磷百吨产线扩产与国产替代进程",
+      "published_at": "2026-12-02T06:45:21.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-02T07:18:31",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": "日本化学工业, RASA工业",
+      "site": null,
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "红磷",
+        "半导体材料"
+      ],
+      "occurred_at": "2026-06",
+      "sources": [
+        {
+          "post_id": "1b9a14f473",
+          "url": "https://laoyaoba.com/n/1150193",
+          "title": "7N电子级红磷及超高纯半导体材料研发商「中伟半导体」完成 PreA 轮融资，加码磷化铟用超高纯红磷百吨产线扩产与国产替代进程",
+          "title_cn": "7N电子级红磷及超高纯半导体材料研发商「中伟半导体」完成PreA轮融资，加码磷化铟用超高纯红磷百吨产线扩产与国产替代进程",
+          "source": "aijiwei",
+          "published_at": "2026-12-02T06:45:21.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "9eca65d24f",
