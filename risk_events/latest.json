@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T16:26:06+00:00",
-  "count": 164,
+  "generated_at": "2026-12-02T18:33:51+00:00",
+  "count": 165,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,46 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "a8a7ad3800",
+      "dedup_key": "60e7a1cd099e",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
+      "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
+      "title_cn": "据称因与黄仁勋有染，Nvidia 副总裁休假",
+      "published_at": "2026-12-02T16:29:58.000Z",
+      "llm": "zhipu:GLM-4.7-Flash",
+      "ingested_at": "2026-12-02T18:16:50",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Nvidia, Jensen Huang",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [
+        "AI chips"
+      ],
+      "occurred_at": "2026-12-03",
+      "sources": [
+        {
+          "post_id": "a8a7ad3800",
+          "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
+          "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
+          "title_cn": "据称因与黄仁勋有染，Nvidia 副总裁休假",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-02T16:29:58.000Z",
+          "llm": "zhipu:GLM-4.7-Flash"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
     {
       "post_id": "54d60bb451",
       "dedup_key": "f749284b7e69",
@@ -4233,6 +4273,15 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-11-29T23:01:14.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "d40b08415e",
+          "url": "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training",
+          "title": "Nvidia’s Desktop Chips Become China’s Fallback for AI Training",
+          "title_cn": "英伟达桌面芯片成为中国 AI 训练的替代方案",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-02T16:30:45.000Z",
+          "llm": "zhipu:GLM-4.7-Flash"
         }
       ],
       "event_types": [
@@ -4240,7 +4289,7 @@
         "litigation",
         "other"
       ],
-      "source_count": 17,
+      "source_count": 18,
       "primary_event_type": "export_control"
     },
     {

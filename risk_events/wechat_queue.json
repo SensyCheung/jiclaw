@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-02T17:11:15+00:00",
-  "count": 144,
+  "generated_at": "2026-12-02T18:25:46+00:00",
+  "count": 146,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -1794,6 +1794,30 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-02T17:11:15+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/ip/weebit-nano/376860-cto-interview-with-ilan-sever-of-weebit-nano/",
+      "title": "CTO Interview with Ilan Sever of Weebit Nano",
+      "image_count": 1,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-02T18:12:20+00:00",
+      "profile_id": "semiwiki",
+      "template": "T2_text_analysis",
+      "auto_publish": true
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+      "image_count": 6,
+      "site": "developer.nvidia.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-02T18:25:46+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
       "auto_publish": true
