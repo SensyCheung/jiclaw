@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-02T22:08:44+00:00",
-  "count": 152,
+  "generated_at": "2026-12-02T23:08:42+00:00",
+  "count": 153,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 3,
@@ -1890,6 +1890,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-02T22:08:44+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/ssds/highpoint-rocket-7602l-gen5-ssd-aic-review",
+      "title": "HighPoint Rocket 7602L Review: Motherboard speed for two Gen5 SSDs, plus bootable RAID",
+      "image_count": 8,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-02T23:08:42+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
