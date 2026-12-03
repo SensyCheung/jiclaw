@@ -1,0 +1,41 @@
+name: Xueqiu Dry Run (temp)
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: '最多预览几条'
+        required: false
+        default: '3'
+      since_days:
+        description: '回看天数'
+        required: false
+        default: '7'
+
+jobs:
+  dry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v4
+        with:
+          python-version: '3.12'
+
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          playwright install chromium
+
+      - name: Dry run
+        env:
+          ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
+          LLM_MODE: fallback
+          LLM_PROVIDER_ORDER: ${{ vars.LLM_PROVIDER_ORDER || 'gemini,zhipu,compat' }}
+        run: |
+          python jiclaw_xueqiu.py --dry-run \
+            --limit "${{ github.event.inputs.limit }}" \
+            --since-days "${{ github.event.inputs.since_days }}"
