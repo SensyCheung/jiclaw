@@ -824,6 +824,52 @@ https://raw.githubusercontent.com/SensyCheung/jiclaw/main/risk_events/wechat_que
 
 **为什么免图站点要豁免 `max_per_run`**：`_process_items` 里「已存在于 Notion 的文章」会被直接 `continue`，只有第一次见到的新文章才会走到 `record_candidate()`。如果免图站点的新文章被单次上限挡住，它本轮仍会写入 Notion，下一轮就再也不会被登记 —— 属于永久漏稿，而不是延迟。所以免图站点不受上限约束；消费端每小时处理条数造成的只是延迟，不会漏。
 
+## 雪球同步（A 股相关）
+
+把与 A 股上市公司相关的风险事件，改写成雪球短帖自动发布。实现在 `jiclaw_xueqiu.py`，筛选规则在 `ashare_config.py`。
+
+**筛选口径**（`match_ashare`）两路命中，任一成立即算 A 股相关：
+
+1. 市场词：标题里出现 `A股 / 沪深 / 上证 / 深证 / 创业板 / 科创板 / 北交所 / 深交所 / 上交所`；
+2. 公司名：命中 `A_SHARE_COMPANIES` 里的 A 股（含 A+H）半导体 / 电子公司简称。
+
+刻意**不**把「股价」「市值」「IPO」「并购」单独当关键词——这些词在美股、港股新闻里同样高频，单拎出来会把 AMD、Intel 的稿子误判成 A 股题材。按当前 160 条事件实测，命中 13 条（约 1.9 条/周）。
+
+**内容口径**：纯信息摘要，不写观点、不预测股价、不给买卖建议。生成的帖子形如：
+
+```
+【一句话概括事件】
+
+220-320 字事实摘要，2-3 段……
+
+原文：<url>
+（信息整理，不构成投资建议）
+```
+
+模型不可用时退化为「标题 + 正文摘录」，摘录会先清洗掉导航与互动按钮（作者、来源、点赞、AI解读、`#话题#`）。合集类文章（标题用「；」「！」串多件事）只写命中 A 股公司的那一条。
+
+**去重**：`risk_events/xueqiu_posted.json`，按 `post_id` 记录已发的雪球 `status_id`，由 workflow 的 commit 步骤回写仓库。只处理最近 `--since-days`（默认 3 天）内发布的事件，避免首次接入时把历史文章一次性刷屏。
+
+**发布接口**：雪球没有官方开放 API，发帖走社区逆向的 `POST /statuses/update.json` + cookie（`xq_a_token`）。cookie 数周至数月失效一次，失效后重新从浏览器复制写入 Secret `XUEQIU_COOKIE` 即可。部分账号还需要表单里的 `session_token`，用 Secret `XUEQIU_SESSION_TOKEN` 传（可选）。
+
+**运行方式**：
+
+```bash
+python jiclaw_xueqiu.py --probe          # 只验证 cookie
+python jiclaw_xueqiu.py --dry-run        # 只生成并打印，不发（不需要 cookie）
+python jiclaw_xueqiu.py --limit 2        # 真发，最多 2 条
+python jiclaw_xueqiu.py --only <post_id> # 只处理指定事件
+```
+
+workflow 里的 `Sync to Xueqiu` 步骤在 `Build risk feed` 之后运行，dispatch 参数：
+
+| 参数 | 说明 |
+|---|---|
+| `xueqiu_sync=auto` | 默认。配了 `XUEQIU_COOKIE` 就真发，没配静默跳过 |
+| `xueqiu_sync=dry` | 只生成并打印，不发布（不需要 cookie，可在 Actions 日志里预览） |
+| `xueqiu_sync=off` | 本次跳过 |
+| `xueqiu_limit` | 单次最多几条，默认 2；发在主号上不建议调高 |
+
 ## 来源规则与生成模板（article_rules.json）
 
 2026-11-14 起，公众号生成不再只有「SemiWiki 贴图稿」一种形式。本仓库根目录的 `article_rules.json` 是**单一权威规则文件**（工作区副本在 `D:\API\2026-11-10-22-36-45\.workbuddy\wechat-queue\article_rules.json`，改完要同步两边并 push），包含四部分：
