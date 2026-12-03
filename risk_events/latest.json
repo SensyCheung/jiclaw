@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T11:19:02+00:00",
+  "generated_at": "2026-12-03T14:26:19+00:00",
   "count": 175,
   "feed": {
     "max_age_days": 90,
@@ -10,6 +10,55 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "a8a7ad3800",
+      "dedup_key": "60e7a1cd099e",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
+      "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
+      "title_cn": "据称因与黄仁勋有染，Nvidia 副总裁休假",
+      "published_at": "2026-12-02T16:29:58.000Z",
+      "llm": "zhipu:GLM-4.7-Flash",
+      "ingested_at": "2026-12-02T18:16:50",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Nvidia, Jensen Huang",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": 37.3382,
+      "lon": -121.8863,
+      "severity": 0.6,
+      "affected_products": [
+        "AI chips"
+      ],
+      "occurred_at": "2026-12-03",
+      "sources": [
+        {
+          "post_id": "a8a7ad3800",
+          "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
+          "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
+          "title_cn": "据称因与黄仁勋有染，Nvidia 副总裁休假",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-02T16:29:58.000Z",
+          "llm": "zhipu:GLM-4.7-Flash"
+        },
+        {
+          "post_id": "15a6ddd350",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+          "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
+          "title_cn": "Nvidia 在 GTC 华盛顿发布新 AI 模型，包括 Nemotron 4 Super 和类似 Jev 的决策模型",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-03T12:29:57.000Z",
+          "llm": "zhipu:GLM-4.7-Flash"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 2,
+      "primary_event_type": "export_control"
+    },
     {
       "post_id": "8ed1a279e9",
       "dedup_key": "17b06c8bac71",
@@ -87,46 +136,6 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
-    },
-    {
-      "post_id": "a8a7ad3800",
-      "dedup_key": "60e7a1cd099e",
-      "source": "https://www.tomshardware.com/feeds.xml",
-      "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
-      "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
-      "title_cn": "据称因与黄仁勋有染，Nvidia 副总裁休假",
-      "published_at": "2026-12-02T16:29:58.000Z",
-      "llm": "zhipu:GLM-4.7-Flash",
-      "ingested_at": "2026-12-02T18:16:50",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "Nvidia, Jensen Huang",
-      "site": null,
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.3,
-      "affected_products": [
-        "AI chips"
-      ],
-      "occurred_at": "2026-12-03",
-      "sources": [
-        {
-          "post_id": "a8a7ad3800",
-          "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
-          "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
-          "title_cn": "据称因与黄仁勋有染，Nvidia 副总裁休假",
-          "source": "https://www.tomshardware.com/feeds.xml",
-          "published_at": "2026-12-02T16:29:58.000Z",
-          "llm": "zhipu:GLM-4.7-Flash"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 1,
-      "primary_event_type": "export_control"
     },
     {
       "post_id": "8dc8f5fa78",
