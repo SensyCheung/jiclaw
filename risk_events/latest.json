@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T22:16:59+00:00",
-  "count": 166,
+  "generated_at": "2026-12-03T01:17:05+00:00",
+  "count": 167,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,46 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "d0528c620a",
+      "dedup_key": "7ee2a28dfa26",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
+      "title": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap",
+      "title_cn": "特斯拉取消车载 AI 芯片研发，硬件路线图出现缺口",
+      "published_at": "2026-12-03T00:28:06.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-03T01:09:32",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "特斯拉(Tesla)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-03",
+      "sources": [
+        {
+          "post_id": "d0528c620a",
+          "url": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
+          "title": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap",
+          "title_cn": "特斯拉取消车载 AI 芯片研发，硬件路线图出现缺口",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-03T00:28:06.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
     {
       "post_id": "a8a7ad3800",
       "dedup_key": "60e7a1cd099e",
