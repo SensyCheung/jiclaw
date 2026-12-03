@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T08:21:07+00:00",
-  "count": 172,
+  "generated_at": "2026-12-03T09:18:07+00:00",
+  "count": 173,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -6549,6 +6549,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "82b3c18940",
+      "dedup_key": "93cd42b2cbe3",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1150856",
+      "title": "意法半导体收购PICadvanced 增强AI领域硅光子技术实力",
+      "title_cn": "意法半导体收购PICadvanced 增强AI领域硅光子技术实力",
+      "published_at": null,
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-03T09:17:41",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "other",
+      "entity": "意法半导体(STMicroelectronics), PICadvanced",
+      "site": null,
+      "country_region": "葡萄牙",
+      "lat": null,
+      "lon": null,
+      "severity": 0.0,
+      "affected_products": [],
+      "occurred_at": "2024-12-03",
+      "sources": [
+        {
+          "post_id": "82b3c18940",
+          "url": "https://laoyaoba.com/n/1150856",
+          "title": "意法半导体收购PICadvanced 增强AI领域硅光子技术实力",
+          "title_cn": "意法半导体收购PICadvanced 增强AI领域硅光子技术实力",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "3b56eead25",
