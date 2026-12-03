@@ -119,6 +119,8 @@ jobs:
         run: |
           python -c "from jiclaw_core import check_llm_providers; check_llm_providers()"
           python -c "from jiclaw_core import check_llm_generation; check_llm_generation()" || true
+          # 术语回归：确认 Zhenwu→真武 / Ascend→昇腾 不被译错（事故样例已固化成测试）
+          python -c "from jiclaw_core import check_llm_terms; check_llm_terms()" || true
 
       # 本地网络到 *.workers.dev 不通（代理 502 / 直连超时），借境外 runner 探测对接信息。
       # 只打印无需鉴权的 schema 与审计，不回显任何 token。

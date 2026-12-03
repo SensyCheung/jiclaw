@@ -1535,6 +1535,57 @@ def check_llm_generation() -> dict:
     return data
 
 
+def check_llm_terms() -> bool:
+    """术语回归自检：确认国产算力相关专有名词的译名是对的。
+
+    固化的是真实事故：MiniMax M4 那条摘要把 T-Head 的 Zhenwu（真武，AI 加速卡）
+    译成了「玄铁」（XuanTie，RISC-V CPU IP）——同属阿里平头哥，但完全是两条产品线。
+    这类错误的特征是「错误译名 + 一个唯一绑定产品线的型号」（M890 只属于真武），
+    所以既写进 prompt 的 [Term Glossary]，也由 _TERM_MISCAST_FIXES 做确定性兜底。
+
+    这里跑一段同时提到 Zhenwu M890 与 XuanTie 的样文，检查最终输出：
+    - 必须出现「真武」；
+    - 不得出现「玄铁 M890」这种错配（单独出现「玄铁」是合法的，不能误判）。
+    返回 True/False，不抛异常，供 CI 打日志用。
+    """
+    print("LLM 术语自检：国产算力名词译名 ...")
+    data = summarize_with_ai(
+        "MiniMax M4 runs inference on Huawei Ascend 950DT and T-Head Zhenwu M890",
+        "MiniMax said its M4 model runs inference on domestic AI chips.",
+        "MiniMax published a technical report showing its 2.74-trillion-parameter M4 "
+        "model running inference on domestic accelerators. On Huawei's Ascend 950DT, M4 "
+        "reached 1,589 tokens per second per chip and 100 tokens per second per user. "
+        "The company also completed system-level optimization for T-Head's Zhenwu M890 "
+        "supernode. For comparison, Ascend 950DT has about half the HBM capacity and "
+        "bandwidth of Nvidia GB300, and roughly 13 percent of its FP4 peak compute. "
+        "XuanTie, T-Head's separate RISC-V CPU IP line, is unrelated to this deployment.",
+    )
+    text = " ".join(
+        str(data.get(k) or "") for k in ("title_cn", "summary_cn")
+    )
+
+    ok = True
+    if "真武" in text:
+        print("  [PASS] 出现正确译名「真武」")
+    else:
+        ok = False
+        print("  [FAIL] 未出现「真武」，可能被译成别的名字")
+    if re.search(r"玄铁\s*M890", text):
+        ok = False
+        print("  [FAIL] 出现「玄铁 M890」——真武被判成玄铁，产品线张冠李戴")
+    else:
+        print("  [PASS] 无「玄铁 M890」错配")
+    if "昇腾" in text:
+        print("  [PASS] 出现正确译名「昇腾」")
+    else:
+        ok = False
+        print("  [FAIL] 未出现「昇腾」")
+
+    print("  摘要片段：" + text[:200].replace("\n", " "))
+    print("  术语自检：" + ("通过" if ok else "未通过"))
+    return ok
+
+
 def _chat_with_failover(messages: list, zhipu_model: str = None):
     """轮询分摊 + 故障转移，返回 (response, provider_name, model_name)。"""
     providers = _get_llm_providers(zhipu_model)
