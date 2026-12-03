@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T09:18:07+00:00",
-  "count": 173,
+  "generated_at": "2026-12-03T11:19:02+00:00",
+  "count": 175,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,44 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "8ed1a279e9",
+      "dedup_key": "17b06c8bac71",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/news/business/st-buys-picadvanced-2026-12/",
+      "title": "ST buys PICadvanced",
+      "title_cn": "意法半导体收购 PICadvanced",
+      "published_at": "2026-12-03T10:16:43.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-03T11:09:03",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "意法半导体(STMicroelectronics), PICadvanced",
+      "site": "阿韦罗",
+      "country_region": "葡萄牙",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-03",
+      "sources": [
+        {
+          "post_id": "8ed1a279e9",
+          "url": "https://www.electronicsweekly.com/news/business/st-buys-picadvanced-2026-12/",
+          "title": "ST buys PICadvanced",
+          "title_cn": "意法半导体收购 PICadvanced",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-03T10:16:43.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
+    },
     {
       "post_id": "d0528c620a",
       "dedup_key": "7ee2a28dfa26",
@@ -2481,6 +2519,48 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "4e615714f5",
+      "dedup_key": "4aa342f720e3",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1150953",
+      "title": "深度解读｜从云端到流片：美BIS算力新规全链条冲击",
+      "title_cn": "深度解读｜从云端到流片：美BIS算力新规全链条冲击",
+      "published_at": null,
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-03T11:18:37",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.9,
+      "affected_products": [
+        "GPU",
+        "AI chip",
+        "Semiconductor"
+      ],
+      "occurred_at": "2026-11-16",
+      "sources": [
+        {
+          "post_id": "4e615714f5",
+          "url": "https://laoyaoba.com/n/1150953",
+          "title": "深度解读｜从云端到流片：美BIS算力新规全链条冲击",
+          "title_cn": "深度解读｜从云端到流片：美BIS算力新规全链条冲击",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "de25725ccf",
