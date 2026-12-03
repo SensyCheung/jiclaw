@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-03T18:13:03+00:00",
-  "count": 172,
+  "generated_at": "2026-12-03T19:08:54+00:00",
+  "count": 173,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -2130,6 +2130,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-03T18:13:03+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/eda/article/55422916/mentor-a-siemens-business-heat-a-multi-dimensional-challenge-for-3d-chip-designs",
+      "title": "Heat: A Multi-Dimensional Challenge for the 3D Chip Era",
+      "image_count": 8,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-03T19:08:54+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
       "auto_publish": true
