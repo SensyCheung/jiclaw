@@ -143,6 +143,7 @@ TITLE_PRESCREEN_SITES = frozenset({
     "爱集微",
     "aijiwei",
     "hnrss",     # Hacker News：即使按关键词搜，也混大量泛科技/软件条目
+    "monoist",   # MONOist 制造业综合：食品机械/化学设备/汽车产线混在半导体里
 })
 
 _TITLE_PRESCREEN_PROMPT = """判断下面每个新闻标题是否与半导体/芯片产业直接相关。
@@ -1890,6 +1891,13 @@ def get_website_name(feed_url: str) -> str:
     # 自定义 RSSHub：域名本身没有辨识度，按路由前缀还原真实媒体名
     if domain == "rsshub-demo.cautious-menu.workers.dev":
         return "Bloomberg" if path.startswith("/bloomberg") else domain.split(".")[0]
+
+    # ITmedia 系：同一个 RSS 域名（rss.itmedia.co.jp）下按路径区分媒体
+    if domain == "rss.itmedia.co.jp":
+        if "monoist" in path:
+            return "MONOist"
+        if "eetimes" in path:
+            return "EE Times Japan"
 
     # Broadcom 特殊处理：根据路径区分 News 和 Blog
     if domain == "broadcom.com" or domain == "www.broadcom.com":

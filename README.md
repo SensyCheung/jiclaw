@@ -524,6 +524,26 @@ https://hnrss.org/newest?q=semiconductor&points=50
 官方 `news.ycombinator.com/rss` 返回 419、自建 RSSHub 的 `/hackernews/rss` 返回 503，
 故不用这两条。
 
+## 日本媒体：EE Times Japan / MONOist（ITmedia 系）
+
+日本半导体产业源此前是空白（只有韩国 thelec / etnews）。实测日本主流媒体基本不开 RSS：
+共同社 `kyodo.co.jp/feed/` 虽返回 200，但内容是**企业公关稿 + 生活新闻**（观光、日历、
+别家公司发布会），10 条，对半导体选题无用；`47news.jp` 403、`jiji.com` 403、
+`nikkei.com` / `nikkan.co.jp` / `xtech.nikkei.com` 均 404、TSS 电视新广岛与 RCC 无 RSS。
+所以地方工厂事故类社会新闻目前**没有可用的 RSS 渠道**。
+
+真正可用的是 ITmedia 系的两个专业垂直源（同一域名按路径区分）：
+
+| 媒体 | RSS | 定位 |
+|------|-----|------|
+| EE Times Japan | `https://rss.itmedia.co.jp/rss/2.0/eetimes.xml` | 日本半导体产业核心源：20 条，商社业绩、NAND 排名、SEMICON Japan、EDA/设备 |
+| MONOist | `https://rss.itmedia.co.jp/rss/2.0/monoist.xml` | 制造业视角：30 条，工厂/产线/生产设备，含电子部品，对工厂类事件有补充 |
+
+- 两者正文页（`eetimes.itmedia.co.jp`）能正常抓取（HTTP 200）。
+- MONOist 混杂食品机械/化学设备/汽车产线，已加进 `TITLE_PRESCREEN_SITES`（小写 `monoist`）
+  走标题级模型预过滤；EE Times Japan 纯度高，不预过滤。
+- `get_website_name()` 按 `rss.itmedia.co.jp` 的路径分流，避免两个源都显示成同一个站名。
+
 ## Ken Shirriff's Blog（righto.com）
 
 `https://www.righto.com/feeds/posts/default?alt=rss`——Ken Shirriff 的芯片逆向工程博客，
