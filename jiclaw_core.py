@@ -55,6 +55,75 @@ PROHIBITED_TAGS = (
 _TAGS_MAX = 3
 
 
+# ---------------------------------------------------------------------------
+# 专有名词译名表：中文摘要/标题里**必须按此译名**的术语
+#
+# 只收「模型容易译错」的词，不是全量词表——全量塞进去 prompt 会长到影响指令遵循。
+# 收录标准：① 官方有固定中文名；② 同一公司有多条产品线容易张冠李戴；
+#           ③ 音译/意译都说得通、但只有一个是行业通用叫法。
+# 典型事故：T-Head 的 Zhenwu（真武，AI 加速卡）被译成「玄铁」（XuanTie，RISC-V CPU IP），
+# 两者同属阿里平头哥但完全不同的产品线，写进稿子就是事实错误。
+# ---------------------------------------------------------------------------
+TERM_GLOSSARY = (
+    # --- 阿里平头哥：两条产品线必须分开 ---
+    ("Zhenwu", "真武（AI 加速卡，勿与玄铁混）"),
+    ("XuanTie", "玄铁（RISC-V CPU IP，勿与真武混）"),
+    ("T-Head", "平头哥"),
+    # --- 华为 ---
+    ("Ascend", "昇腾"),
+    ("Kunpeng", "鲲鹏"),
+    ("HiSilicon", "海思"),
+    # --- 国产 GPU / AI 芯片厂商 ---
+    ("Cambricon", "寒武纪"),
+    ("Biren", "壁仞"),
+    ("Moore Threads", "摩尔线程"),
+    ("MetaX", "沐曦"),
+    ("Enflame", "燧原"),
+    ("Iluvatar CoreX", "天数智芯"),
+    # --- 晶圆代工 / 存储 ---
+    ("TSMC", "台积电"),
+    ("UMC", "联电"),
+    ("SMIC", "中芯国际"),
+    ("Hua Hong", "华虹"),
+    ("YMTC", "长江存储"),
+    ("CXMT", "长鑫存储"),
+    ("SK Hynix", "SK海力士"),
+    ("Samsung", "三星"),
+    ("Micron", "美光"),
+    # --- 保留原文不译（缩写/代号，硬译反而看不懂）---
+    ("CoWoS", "CoWoS（不译）"),
+    ("SoIC", "SoIC（不译）"),
+    ("Rapidus", "Rapidus（不译）"),
+    ("Arm", "Arm（不译，勿写成「手臂」）"),
+)
+
+
+# ---------------------------------------------------------------------------
+# 译名事故的确定性兜底
+#
+# prompt 里的 [Term Glossary] 只能提高概率，模型仍会偶尔张冠李戴。
+# 但「型号」本身唯一地绑定了产品线——M890 只可能是真武、950DT 只可能是昇腾，
+# 所以这类错配可以正则直接纠正，不存在误伤真正玄铁/鲲鹏内容的风险。
+# 只收「错误译名 + 唯一型号」的组合；拿不准的一律不加，宁可让人工发现。
+# ---------------------------------------------------------------------------
+_TERM_MISCAST_FIXES = (
+    # 真武（Zhenwu）AI 加速卡 M890 / 超节点；玄铁是 RISC-V CPU IP，没有 M890。
+    # 中间的 \s* 单独捕获，保证替换后原有空格不变。
+    (re.compile(r"玄铁(\s*)(M890|超节点)"), r"真武\1\2"),
+    # 昇腾（Ascend）950DT；鲲鹏是服务器 CPU，麒麟是手机 SoC，两者都没有 950DT
+    (re.compile(r"(?:鲲鹏|麒麟)(\s*)(950DT)"), r"昇腾\1\2"),
+)
+
+
+def _fix_term_miscast(text):
+    """纠正已知的「同公司不同产品线」错译；只按唯一型号匹配，不动其他内容。"""
+    if not isinstance(text, str) or not text:
+        return text
+    for pattern, repl in _TERM_MISCAST_FIXES:
+        text = pattern.sub(repl, text)
+    return text
+
+
 def _norm_tag(value):
     """标签归一化：忽略大小写与空白差异，用于词表匹配和选项去重统计。"""
     return re.sub(r"\s+", " ", str(value or "").strip()).casefold()
@@ -1092,11 +1161,17 @@ def summarize_with_ai(
    - __CANDIDATE_TAGS_LINE__
    - __PROHIBITED_TAGS_LINE__
 3. 将英文标题翻译为简体中文（title_cn）。
+   - 翻译必须遵守下方 [Term Glossary]：表中出现的名词一律按给定中文译名输出，
+     **严禁替换成同一家公司的另一款产品**（例如把 Zhenwu 真武写成「玄铁」）。
+   - 表中没有的公司名、产品名、型号（如 HBM4、GB300、M890、950DT）**一律保留原文**，
+     不要意译、不要音译、不要自己编中文名；宁可保留英文，也绝不允许生造。
+   - __TERM_GLOSSARY_LINE__
 
 4. 要点摘要：基于正文内容，提取正文中的硬核技术/商业信息。：
    - summary_en：用英文输出 3-8 个要点，使用 HTML 段落标签包装，
      例如："<p>➀ xxx; </p><p>➁ xxx; </p><p>➂ xxx</p>"
    - summary_cn：用简体中文输出 3-8 个要点，格式同上。
+     同样遵守 [Term Glossary]，且公司名/产品名/型号的原文不得改动。
 
 5. **风险事件抽取 (risk_event)**：判断本文是否描述了「会影响半导体供应链 / 产能 / 经营连续性」的具体**事件**，
    并把该事件结构化成固定字段。这一步是给下游风险监控平台入库用的，枚举值必须严格照抄，不要自创。
@@ -1156,6 +1231,8 @@ def summarize_with_ai(
   }
 }
 请最后检查输出是否符合要求，不要出现任何错误，比如翻译要准确，标签要完全匹配等，JSON格式要正确。
+特别检查一遍：是否把某家公司 A 产品线的名字写成了 B 产品线（如真武→玄铁、昇腾→鲲鹏），
+是否给原文照抄的型号硬编了中文名。发现一律改正。
 category 只能是 "semiconductor" 或 "other" 两个值之一。
 risk_event 必须存在；当 is_risk_event 为 false 时，event_type / hazard_class / entity / site / country_region / occurred_at 全部为 null，
 affected_products 为 []；event_type 与 hazard_class 的取值必须来自上面给出的枚举，不能写中文或自造词。
@@ -1179,6 +1256,11 @@ affected_products 为 []；event_type 与 hazard_class 的取值必须来自上�
             "__PROHIBITED_TAGS_LINE__",
             "[Prohibited Tags]: " + ", ".join("'%s'" % t for t in PROHIBITED_TAGS),
         )
+        .replace(
+            "__TERM_GLOSSARY_LINE__",
+            "[Term Glossary]（原文 → 中文标准译名）："
+            + "；".join("%s → %s" % (src, dst) for src, dst in TERM_GLOSSARY),
+        )
     )
 
     response, provider, used_model = _chat_with_failover(messages, zhipu_model=model)
@@ -1187,6 +1269,12 @@ affected_products 为 []；event_type 与 hazard_class 的取值必须来自上�
     data = _extract_json_object(result)
     if not isinstance(data, dict):
         raise ValueError("模型返回的 JSON 不是对象")
+
+    # 译名兜底：prompt 约束之外再做一次确定性纠正（见 _TERM_MISCAST_FIXES）
+    for _field in ("title_cn", "summary_cn"):
+        if isinstance(data.get(_field), str):
+            data[_field] = _fix_term_miscast(data[_field])
+
     _normalize_risk_event(data, published_date)
     data["_llm_model"] = f"{provider}:{used_model}"
     return data
