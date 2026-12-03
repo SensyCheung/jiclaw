@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T16:28:50+00:00",
+  "generated_at": "2026-12-03T21:25:33+00:00",
   "count": 177,
   "feed": {
     "max_age_days": 90,
@@ -51,12 +51,22 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-03T12:29:57.000Z",
           "llm": "zhipu:GLM-4.7-Flash"
+        },
+        {
+          "post_id": "cb372906b8",
+          "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
+          "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
+          "title_cn": "国会议员指控英伟达和特朗普违反向中国出口 GPU 费用的宪法限制——格雷戈里·米克斯称“他们试图做非法的事情”",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-03T20:59:57.000Z",
+          "llm": "zhipu:GLM-4.7-Flash"
         }
       ],
       "event_types": [
-        "export_control"
+        "export_control",
+        "geopolitical"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
