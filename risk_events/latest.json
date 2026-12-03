@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T23:14:49+00:00",
-  "count": 179,
+  "generated_at": "2026-12-03T23:24:56+00:00",
+  "count": 180,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -664,6 +664,74 @@
       "primary_event_type": "capacity_disruption"
     },
     {
+      "post_id": "c8caada8bd",
+      "dedup_key": "87ee2931b596",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+      "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
+      "title_cn": "黄仁勋在委员会听证会上被指控“故意视而不见”，承认芯片被转运至中国",
+      "published_at": "2026-12-02T12:53:02.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-02T13:11:47",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA)",
+      "site": "华盛顿",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "c8caada8bd",
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+          "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
+          "title_cn": "黄仁勋在委员会听证会上被指控“故意视而不见”，承认芯片被转运至中国",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-02T12:53:02.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "213dbdf747",
+          "url": "https://www.theinformation.com/articles/nvidias-top-lawyer-day-washington",
+          "title": "Nvidia’s Top Lawyer Has His Day in Washington",
+          "title_cn": "英伟达首席律师在华盛顿接受国会质询",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-03T02:12:51.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "6a115b3ec3",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+          "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
+          "title_cn": "美国众议院中国问题特别委员会声称英伟达与中国政府达成了秘密协议",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-03T14:29:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "f5165f9670",
+          "url": "https://laoyaoba.com/n/1150984",
+          "title": "【头条】英伟达暂停全球服务器出货 订单重审需约8周",
+          "title_cn": "【头条】英伟达暂停全球服务器出货 订单重审需约8周",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control",
+        "litigation"
+      ],
+      "primary_event_type": "export_control",
+      "source_count": 4
+    },
+    {
       "post_id": "985f96addc",
       "dedup_key": "9b5dc4cbaf56",
       "source": "aijiwei",
@@ -740,64 +808,6 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
-    },
-    {
-      "post_id": "c8caada8bd",
-      "dedup_key": "87ee2931b596",
-      "source": "https://www.tomshardware.com/feeds.xml",
-      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
-      "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
-      "title_cn": "黄仁勋在委员会听证会上被指控“故意视而不见”，承认芯片被转运至中国",
-      "published_at": "2026-12-02T12:53:02.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-02T13:11:47",
-      "is_risk_event": true,
-      "event_type": "litigation",
-      "hazard_class": "regulatory",
-      "entity": "英伟达(NVIDIA)",
-      "site": "华盛顿",
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.5,
-      "affected_products": [
-        "AI chip"
-      ],
-      "occurred_at": "2026-12",
-      "sources": [
-        {
-          "post_id": "c8caada8bd",
-          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
-          "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
-          "title_cn": "黄仁勋在委员会听证会上被指控“故意视而不见”，承认芯片被转运至中国",
-          "source": "https://www.tomshardware.com/feeds.xml",
-          "published_at": "2026-12-02T12:53:02.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "213dbdf747",
-          "url": "https://www.theinformation.com/articles/nvidias-top-lawyer-day-washington",
-          "title": "Nvidia’s Top Lawyer Has His Day in Washington",
-          "title_cn": "英伟达首席律师在华盛顿接受国会质询",
-          "source": "https://www.theinformation.com/feed",
-          "published_at": "2026-12-03T02:12:51.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "6a115b3ec3",
-          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
-          "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
-          "title_cn": "美国众议院中国问题特别委员会声称英伟达与中国政府达成了秘密协议",
-          "source": "https://www.tomshardware.com/feeds.xml",
-          "published_at": "2026-12-03T14:29:57.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "litigation"
-      ],
-      "source_count": 3,
-      "primary_event_type": "litigation"
     },
     {
       "post_id": "b6a88aad16",
@@ -6981,6 +6991,46 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "0e22f9a463",
+      "dedup_key": "7f17ae4499f1",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1150988",
+      "title": "【数码】裕太微再推新品——境内首颗集成2.5G PHY网卡芯片（PC端）顺利进入头部客户测试阶段",
+      "title_cn": "行业快报：裕太微推出境内首款集成2.5G PHY网卡芯片；特斯拉放弃AI4.5芯片研发；玻纳刻获超10亿元融资",
+      "published_at": null,
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-03T23:24:26",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "特斯拉(Tesla)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "0e22f9a463",
+          "url": "https://laoyaoba.com/n/1150988",
+          "title": "【数码】裕太微再推新品——境内首颗集成2.5G PHY网卡芯片（PC端）顺利进入头部客户测试阶段",
+          "title_cn": "行业快报：裕太微推出境内首款集成2.5G PHY网卡芯片；特斯拉放弃AI4.5芯片研发；玻纳刻获超10亿元融资",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
       "post_id": "6b576b133a",
       "dedup_key": "55f14c10201a",
       "source": "aijiwei",
@@ -7131,12 +7181,21 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-11-19T02:34:36.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "96a4fa4e96",
+          "url": "https://laoyaoba.com/n/1151335",
+          "title": "黄仁勋参院听证再谈对华芯片出口：与中国脱钩等于让出半个世界",
+          "title_cn": "黄仁勋参院听证再谈对华芯片出口：与中国脱钩等于让出半个世界",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
