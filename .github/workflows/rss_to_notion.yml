@@ -71,6 +71,16 @@ on:
         required: false
         type: string
         default: ''
+      xueqiu_sync:
+        description: '同步 A 股相关文章到雪球：auto（默认，有 cookie 就发）/ dry（只生成不发布）/ off（本次跳过）'
+        required: false
+        type: string
+        default: 'auto'
+      xueqiu_limit:
+        description: '雪球单次最多发几条（默认 2，主号建议不超过 2）'
+        required: false
+        type: string
+        default: '2'
 
 jobs:
   run-script:
@@ -223,6 +233,35 @@ jobs:
       - name: Build risk feed
         if: always()
         run: python export_risk_feed.py
+
+      # A 股相关文章 → 雪球短帖。未配置 XUEQIU_COOKIE 时静默跳过。
+      # 去重记录写在 risk_events/xueqiu_posted.json，由下面的 commit 步骤回写仓库。
+      - name: Sync to Xueqiu
+        if: always()
+        continue-on-error: true
+        env:
+          XUEQIU_COOKIE: ${{ secrets.XUEQIU_COOKIE }}
+          XUEQIU_SESSION_TOKEN: ${{ secrets.XUEQIU_SESSION_TOKEN }}
+          XQ_MODE: ${{ github.event.inputs.xueqiu_sync }}
+          XQ_LIMIT: ${{ github.event.inputs.xueqiu_limit }}
+          # 摘要复用抓取链路同一套模型配置（Gemini 优先，限流切智谱）
+          ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
+          LLM_MODE: fallback
+          LLM_PROVIDER_ORDER: ${{ vars.LLM_PROVIDER_ORDER || 'gemini,zhipu,compat' }}
+        run: |
+          MODE="${XQ_MODE:-auto}"
+          LIMIT="${XQ_LIMIT:-2}"
+          if [ -z "$XUEQIU_COOKIE" ] && [ "$MODE" != "dry" ]; then
+            echo "跳过雪球同步：未配置 Secret XUEQIU_COOKIE"
+            exit 0
+          fi
+          case "$MODE" in
+            off) echo "本次跳过雪球同步（xueqiu_sync=off）" ;;
+            dry) python jiclaw_xueqiu.py --dry-run --limit "$LIMIT" ;;
+            *)   python jiclaw_xueqiu.py --limit "$LIMIT" ;;
+          esac
 
       - name: Push to SEISMIQ
         # 汇总完成后推；推送失败不影响抓取与 JSONL 落盘，靠 continue-on-error 兜底。
