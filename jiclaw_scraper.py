@@ -2470,6 +2470,79 @@ def scrape_architectlabs(url: str, limit: int = 10) -> list[dict]:
     return results[:limit]
 
 
+def scrape_minimax(url: str, limit: int = 10) -> list[dict]:
+    """爬取 MiniMax 官方 Research/Blog 列表（minimax.io/blog）。
+
+    该站无 RSS（/feed 返回的是 HTML 页面而不是 XML），是 Next.js 站，
+    但列表页 HTML 里直接渲染了全部研究条目，无需 Playwright：
+    - 条目：a[class*='BlogList_card']（类名带 CSS Modules hash，用前缀匹配）
+    - 卡片文本形如 "{标题} {YYYY-MM-DD} Learn More >"，日期直接从文本里正则取
+    - 链接：a 的 href（相对路径 /blog/xxx）
+
+    这是 MiniMax 发布新模型/技术报告的一手信源（M4 技术报告首发在这里），
+    价值在于抢「国产算力适配」这类消息的源头，而不是等中文媒体二手转述。
+
+    Args:
+        url: 博客列表页 URL
+        limit: 获取文章数量上限
+    """
+    import re
+
+    from bs4 import BeautifulSoup
+
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+    }
+    results = []
+
+    try:
+        response = requests.get(url, headers=headers, timeout=25)
+        if response.status_code != 200:
+            print(f"  请求失败，状态码：{response.status_code}")
+            return []
+        soup = BeautifulSoup(response.text, "html.parser")
+    except Exception as e:
+        print(f"  请求/解析失败：{type(e).__name__}: {str(e)[:100]}")
+        return []
+
+    cards = soup.select("a[class*='BlogList_card'][href^='/blog/']")
+    print(f"  找到 {len(cards)} 个条目")
+
+    base = "https://www.minimax.io"
+    for card in cards[:limit]:
+        text = card.get_text(" ", strip=True)
+        href = card.get("href", "")
+        if not text or not href:
+            continue
+
+        date_match = re.search(r"(\d{4}-\d{2}-\d{2})", text)
+        date_text = date_match.group(1) if date_match else ""
+
+        # 卡片文本是 "{标题} {日期} Learn More >"，截掉日期及其后的尾巴
+        title = text.split(date_text)[0] if date_text else text
+        title = re.sub(r"\s*(Learn More\s*>?|NEW)\s*$", "", title).strip()
+        if not title:
+            continue
+
+        link = href if href.startswith("http") else base + href
+
+        results.append({
+            "title": title,
+            "link": link,
+            "summary": title,
+            "published": date_text,
+            "published_date": normalize_date(date_text, "%Y-%m-%d") or date_text,
+        })
+
+    results.sort(key=lambda i: i.get("published_date") or "", reverse=True)
+    print(f"  解析出 {len(results)} 条文章")
+    return results[:limit]
+
+
 # 爬虫函数映射表
 SCRAPER_FUNCTIONS = {
     "semi-insights": scrape_semi_insights,
@@ -2492,6 +2565,7 @@ SCRAPER_FUNCTIONS = {
     "usbdev": scrape_usbdev,
     "arm": scrape_arm,
     "architectlabs": scrape_architectlabs,
+    "minimax": scrape_minimax,
 }
 
 

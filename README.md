@@ -559,6 +559,21 @@ Frostbite / Redwood 这类"AI 端到端设计芯片"的一手发布源。该站�
 直接渲染，用 `scraper:architectlabs` 抓 `a.group.block` 下的 `h3` 标题与 `time` 日期。
 博客更新极慢（2026 全年 4 篇），主要价值是抢首发。
 
+## MiniMax 官方 Research 博客（scraper）
+
+MiniMax 发新模型、发技术报告的一手信源。`www.minimax.io/blog` 没有可用 RSS
+（`/feed` 返回的是 HTML 页面而非 XML），但列表页直接渲染，用 `scraper:minimax`
+抓 `a[class*='BlogList_card']`——卡片文本形如 `{标题} 2026-12-04 Learn More >`，
+日期用正则从文本里取，类名带 CSS Modules hash 所以用前缀匹配。
+
+这正是「MiniMax M4 首次用昇腾 950DT / 真武 M890 跑推理」那条消息的源头：
+2026-12-04 官方发布 78 页技术报告，中文媒体（智能纪元AGI、全天候科技、
+律动BlockBeats）当天跟进，公众号里的"刷屏"稿基本都是二手转述。
+`get_website_name()` 把 `minimax.io` 映射成 "MiniMax"。
+
+> 这类「国产算力适配大模型」的消息，源头是模型公司自己的发布，而不是芯片/供应链媒体，
+> 所以之前的订阅结构（全是硬件侧）会漏。同理可补的还有智谱、月之暗面、阿里通义等官方博客。
+
 > RSSHub 的 feed 标题取自首篇文章的第一作者，合著稿件可能显示成别人
 > （Debby Wu 的 feed 曾显示 `Bloomberg - Molly Schuetz`）；条目本身正确，不影响入库。
 >

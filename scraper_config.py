@@ -188,4 +188,12 @@ SCRAPER_CONFIG = {
         # 博客更新极慢（2026 全年仅 4 篇），抓取成本几乎为零。
         "date_format": "%B %d, %Y",  # 日期格式：November 18, 2026
     },
+    "minimax": {
+        "name": "MiniMax Research",
+        "url": "https://www.minimax.io/blog",
+        # Next.js 站，/feed 返回 HTML 不是 XML，无可用 RSS；
+        # 列表页渲染 a[class*='BlogList_card']，卡片文本内含 "2026-12-04" 形式的日期。
+        # 一手信源：MiniMax 新模型/技术报告都首发在这里。
+        "date_format": "%Y-%m-%d",  # 日期格式：2026-12-04
+    },
 }

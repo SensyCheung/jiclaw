@@ -1886,6 +1886,8 @@ def get_website_name(feed_url: str) -> str:
         "hnrss.org": "Hacker News",
         # Ken Shirriff 的芯片逆向工程博客：Blogger 平台，域名本身没辨识度
         "righto.com": "Ken Shirriff's Blog",
+        # MiniMax 官方 Research 博客：新模型/技术报告一手信源
+        "minimax.io": "MiniMax",
     }
 
     # 自定义 RSSHub：域名本身没有辨识度，按路由前缀还原真实媒体名
