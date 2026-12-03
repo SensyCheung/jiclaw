@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-03T17:26:21+00:00",
-  "count": 171,
+  "generated_at": "2026-12-03T18:13:03+00:00",
+  "count": 172,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -2118,6 +2118,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-03T17:26:21+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/markets/automotive/product/55422835/electronic-design-melexis-hall-effect-switch-targets-seat-belts-and-more",
+      "title": "Feature-Rich Hall-Effect Switch Targets Seat Belts and More",
+      "image_count": 4,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-03T18:13:03+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
       "auto_publish": true
