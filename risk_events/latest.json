@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T14:26:19+00:00",
-  "count": 175,
+  "generated_at": "2026-12-03T15:26:54+00:00",
+  "count": 176,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -6478,6 +6478,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "bf910d23d5",
+      "dedup_key": "ba8403d92987",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+      "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
+      "title_cn": "加拿大皇家骑警突袭不知情房主家中，发现朝鲜笔记本电脑农场",
+      "published_at": "2026-12-03T13:52:31.000Z",
+      "llm": "zhipu:GLM-4.7-Flash",
+      "ingested_at": "2026-12-03T15:15:45",
+      "is_risk_event": true,
+      "event_type": "other",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": "素里市一处联排别墅",
+      "country_region": "加拿大",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2026-04-28",
+      "sources": [
+        {
+          "post_id": "bf910d23d5",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+          "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
+          "title_cn": "加拿大皇家骑警突袭不知情房主家中，发现朝鲜笔记本电脑农场",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-03T13:52:31.000Z",
+          "llm": "zhipu:GLM-4.7-Flash"
+        }
+      ],
+      "event_types": [
+        "other"
+      ],
+      "source_count": 1,
+      "primary_event_type": "other"
     },
     {
       "post_id": "8a429aeabf",
