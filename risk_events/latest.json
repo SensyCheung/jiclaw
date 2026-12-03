@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T21:25:33+00:00",
-  "count": 177,
+  "generated_at": "2026-12-03T22:21:30+00:00",
+  "count": 178,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -735,12 +735,21 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-03T02:12:51.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "6a115b3ec3",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+          "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
+          "title_cn": "美国众议院中国问题特别委员会声称英伟达与中国政府达成了秘密协议",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-03T14:29:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "litigation"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "litigation"
     },
     {
@@ -7515,6 +7524,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "6eca18cd0f",
+      "dedup_key": "8c6c89c10dca",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1151100",
+      "title": "【产业资本快讯】意法半导体宣布收购葡萄牙光子芯片企业PICadvanced 加码AI光连接赛道",
+      "title_cn": "【产业资本快讯】意法半导体宣布收购葡萄牙光子芯片企业PICadvanced 加码AI光连接赛道",
+      "published_at": null,
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-03T22:21:16",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "other",
+      "entity": "意法半导体(STMicroelectronics), PICadvanced",
+      "site": null,
+      "country_region": "葡萄牙",
+      "lat": null,
+      "lon": null,
+      "severity": 0.0,
+      "affected_products": [],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "6eca18cd0f",
+          "url": "https://laoyaoba.com/n/1151100",
+          "title": "【产业资本快讯】意法半导体宣布收购葡萄牙光子芯片企业PICadvanced 加码AI光连接赛道",
+          "title_cn": "【产业资本快讯】意法半导体宣布收购葡萄牙光子芯片企业PICadvanced 加码AI光连接赛道",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     }
   ]
 }
