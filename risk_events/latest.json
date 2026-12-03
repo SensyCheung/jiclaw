@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T22:21:30+00:00",
-  "count": 178,
+  "generated_at": "2026-12-03T23:14:49+00:00",
+  "count": 179,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,44 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "ed59ca9a6d",
+      "dedup_key": "c07f481a3251",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1151326",
+      "title": "加码上游光芯片布局 剑桥科技拟15.2亿元受让苏州鼎芯20%股权 设业绩对赌 交易尚待永鼎股份股东会审议",
+      "title_cn": "加码上游光芯片布局，剑桥科技拟15.2亿元受让苏州鼎芯20%股权，设业绩对赌，交易尚待永鼎股份股东会审议",
+      "published_at": null,
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-03T23:14:40",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "financial",
+      "entity": "剑桥科技, 苏州鼎芯光电科技有限公司(Suzhou Dingxin Optoelectronics Technology), 江苏永鼎股份有限公司(Yongding Shares)",
+      "site": "中国苏州",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-04",
+      "sources": [
+        {
+          "post_id": "ed59ca9a6d",
+          "url": "https://laoyaoba.com/n/1151326",
+          "title": "加码上游光芯片布局 剑桥科技拟15.2亿元受让苏州鼎芯20%股权 设业绩对赌 交易尚待永鼎股份股东会审议",
+          "title_cn": "加码上游光芯片布局，剑桥科技拟15.2亿元受让苏州鼎芯20%股权，设业绩对赌，交易尚待永鼎股份股东会审议",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
+    },
     {
       "post_id": "a8a7ad3800",
       "dedup_key": "60e7a1cd099e",
@@ -67,6 +105,55 @@
         "geopolitical"
       ],
       "source_count": 3,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "8dc8f5fa78",
+      "dedup_key": "537773fc14ea",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion",
+      "title": "Nvidia’s Huang Vows to ‘Get to the Bottom’ of Chip Diversion",
+      "title_cn": "英伟达黄仁勋誓言要“彻底查清”芯片流向问题",
+      "published_at": "2026-12-03T02:46:31.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-03T04:10:01",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-03",
+      "sources": [
+        {
+          "post_id": "8dc8f5fa78",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion",
+          "title": "Nvidia’s Huang Vows to ‘Get to the Bottom’ of Chip Diversion",
+          "title_cn": "英伟达黄仁勋誓言要“彻底查清”芯片流向问题",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+          "published_at": "2026-12-03T02:46:31.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "6d899b638a",
+          "url": "https://www.theinformation.com/articles/jensen-huangs-shifting-answers-leave-nvidias-export-compliance-doubt",
+          "title": "Jensen Huang’s Shifting Answers Leave Nvidia’s Export Compliance in Doubt",
+          "title_cn": "黄仁勋语焉不详的回答令英伟达的出口合规性备受质疑",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-03T22:47:06.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
@@ -146,46 +233,6 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
-    },
-    {
-      "post_id": "8dc8f5fa78",
-      "dedup_key": "537773fc14ea",
-      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion",
-      "title": "Nvidia’s Huang Vows to ‘Get to the Bottom’ of Chip Diversion",
-      "title_cn": "英伟达黄仁勋誓言要“彻底查清”芯片流向问题",
-      "published_at": "2026-12-03T02:46:31.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-03T04:10:01",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "英伟达(NVIDIA)",
-      "site": null,
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.3,
-      "affected_products": [
-        "AI chip"
-      ],
-      "occurred_at": "2026-12-03",
-      "sources": [
-        {
-          "post_id": "8dc8f5fa78",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion",
-          "title": "Nvidia’s Huang Vows to ‘Get to the Bottom’ of Chip Diversion",
-          "title_cn": "英伟达黄仁勋誓言要“彻底查清”芯片流向问题",
-          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
-          "published_at": "2026-12-03T02:46:31.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 1,
-      "primary_event_type": "export_control"
     },
     {
       "post_id": "54d60bb451",
