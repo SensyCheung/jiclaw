@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-03T02:08:25+00:00",
-  "count": 154,
+  "generated_at": "2026-12-03T04:08:00+00:00",
+  "count": 155,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -1916,6 +1916,18 @@
       "discovered_at": "2026-12-03T02:08:25+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space/",
+      "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
+      "image_count": 5,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-03T04:08:00+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]

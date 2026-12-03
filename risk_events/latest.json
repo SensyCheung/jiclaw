@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T03:17:10+00:00",
-  "count": 169,
+  "generated_at": "2026-12-03T04:16:22+00:00",
+  "count": 170,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -82,6 +82,46 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-02T16:29:58.000Z",
           "llm": "zhipu:GLM-4.7-Flash"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "8dc8f5fa78",
+      "dedup_key": "537773fc14ea",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion",
+      "title": "Nvidia’s Huang Vows to ‘Get to the Bottom’ of Chip Diversion",
+      "title_cn": "英伟达黄仁勋誓言要“彻底查清”芯片流向问题",
+      "published_at": "2026-12-03T02:46:31.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-03T04:10:01",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-03",
+      "sources": [
+        {
+          "post_id": "8dc8f5fa78",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion",
+          "title": "Nvidia’s Huang Vows to ‘Get to the Bottom’ of Chip Diversion",
+          "title_cn": "英伟达黄仁勋誓言要“彻底查清”芯片流向问题",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+          "published_at": "2026-12-03T02:46:31.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
