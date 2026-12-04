@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T11:18:28+00:00",
-  "count": 186,
+  "generated_at": "2026-12-04T15:34:58+00:00",
+  "count": 187,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -281,6 +281,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "878be91ce0",
+      "dedup_key": "b062c7a7dbdd",
+      "source": "https://rss.itmedia.co.jp/rss/2.0/monoist.xml",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+      "title_cn": "横河电机将生产调度软件 Flexsche 子公司化，基于二十多年的合作",
+      "published_at": "2026-12-04T06:59:56.000Z",
+      "llm": "zhipu:GLM-4.7-Flash",
+      "ingested_at": "2026-12-04T15:25:05",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "financial",
+      "entity": "横河电机",
+      "site": null,
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2026-12-03",
+      "sources": [
+        {
+          "post_id": "878be91ce0",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+          "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+          "title_cn": "横河电机将生产调度软件 Flexsche 子公司化，基于二十多年的合作",
+          "source": "https://rss.itmedia.co.jp/rss/2.0/monoist.xml",
+          "published_at": "2026-12-04T06:59:56.000Z",
+          "llm": "zhipu:GLM-4.7-Flash"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "54d60bb451",
