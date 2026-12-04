@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T03:18:16+00:00",
-  "count": 182,
+  "generated_at": "2026-12-04T05:29:27+00:00",
+  "count": 183,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -5974,6 +5974,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "ec5aeee199",
+      "dedup_key": "e7f0b6f01d96",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1151516",
+      "title": "千里科技11月整车销量5499辆，新能源汽车销量217辆",
+      "title_cn": "千里科技11月整车销量5499辆，新能源汽车销量217辆",
+      "published_at": null,
+      "llm": "zhipu:GLM-4.7-Flash",
+      "ingested_at": "2026-12-04T05:27:41",
+      "is_risk_event": true,
+      "event_type": "other",
+      "hazard_class": "market",
+      "entity": "千里科技",
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "汽车整车",
+        "新能源汽车"
+      ],
+      "occurred_at": "2026-11",
+      "sources": [
+        {
+          "post_id": "ec5aeee199",
+          "url": "https://laoyaoba.com/n/1151516",
+          "title": "千里科技11月整车销量5499辆，新能源汽车销量217辆",
+          "title_cn": "千里科技11月整车销量5499辆，新能源汽车销量217辆",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "zhipu:GLM-4.7-Flash"
+        }
+      ],
+      "event_types": [
+        "other"
+      ],
+      "source_count": 1,
+      "primary_event_type": "other"
     },
     {
       "post_id": "b863d71b9a",
