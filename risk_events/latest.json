@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T15:34:58+00:00",
+  "generated_at": "2026-12-04T17:28:00+00:00",
   "count": 187,
   "feed": {
     "max_age_days": 90,
@@ -136,13 +136,23 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-03T20:59:57.000Z",
           "llm": "zhipu:GLM-4.7-Flash"
+        },
+        {
+          "post_id": "b0e6af31d4",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
+          "title": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
+          "title_cn": "美国参议员在严厉听证会上就芯片走私问题质问黄仁勋",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-04T14:16:15.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "export_control",
-        "geopolitical"
+        "geopolitical",
+        "litigation"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "export_control"
     },
     {
