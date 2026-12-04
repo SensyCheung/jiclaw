@@ -196,4 +196,35 @@ SCRAPER_CONFIG = {
         # 一手信源：MiniMax 新模型/技术报告都首发在这里。
         "date_format": "%Y-%m-%d",  # 日期格式：2026-12-04
     },
+    "zhipu": {
+        "name": "Z.ai (智谱)",
+        "url": "https://www.zhipuai.cn/blog",
+        # 官网是 Next.js RSC 流式数据，HTML 里拿不到文章链接；改走 CMS API
+        # /api/articles，含 title_zh / createAt / externalUrl_en / content_zh(Lexical)。
+        # z.ai 正文页对静态抓取返回空，正文用 API 里的 Lexical JSON 兜底。
+        "date_format": "%Y-%m-%d",  # createAt：2026-11-22T16:00:00.000Z
+    },
+    "kimi": {
+        "name": "Kimi Research (Moonshot AI)",
+        "url": "https://www.kimi.com/en/blog",
+        # 列表页 HTML 直出：.cards-list .menu-card 内 a[href^='/en/blog/']、
+        # h2/h3 标题、p.card-date 日期。featured 槽位是重复条目，取 cards-list 避开。
+        "date_format": "%Y-%m-%d",  # 日期：2026-10-24
+    },
+    "qwen": {
+        "name": "Qwen (阿里通义)",
+        "url": "https://qwen.ai/blog",
+        # qwen.ai 是纯 SPA；qwenlm.github.io/blog/index.xml 虽可用但停在 2025-09。
+        # 走前端同款 API /api/v2/article/retrieval?type=qwen_ai&language=en-US，
+        # 41 篇含完整 content HTML，正文抽成纯文本放 summary 兜底。
+        "date_format": "%Y-%m-%d",  # extra.date：2026-11-16T04:00:00+08:00
+    },
+    "deepseek": {
+        "name": "DeepSeek",
+        "url": "https://www.deepseek.com/zh/news/",
+        # 列表页 HTML 直出 a[href^='/news/']，卡片内 h2 标题、
+        # .text-ds-description 日期、p.ds-text-body-sm 摘要。
+        # 页面未声明 charset，必须按 utf-8 解（否则中文全乱码）。
+        "date_format": "%Y-%m-%d",  # 日期：2026 年 9 月 10 日 → 2026-09-10
+    },
 }

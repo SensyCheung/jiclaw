@@ -572,7 +572,25 @@ MiniMax 发新模型、发技术报告的一手信源。`www.minimax.io/blog` �
 `get_website_name()` 把 `minimax.io` 映射成 "MiniMax"。
 
 > 这类「国产算力适配大模型」的消息，源头是模型公司自己的发布，而不是芯片/供应链媒体，
-> 所以之前的订阅结构（全是硬件侧）会漏。同理可补的还有智谱、月之暗面、阿里通义等官方博客。
+> 所以之前的订阅结构（全是硬件侧）会漏。
+
+## 其余国产大模型官方源（scraper）
+
+和 MiniMax 同一逻辑，补了四家模型公司的**一手发布源**：
+
+| scraper | 源 | 抓取方式 | 备注 |
+|---|---|---|---|
+| `scraper:zhipu` | 智谱 / Z.ai | 官网 CMS API `/api/articles` | 页面是 Next.js RSC 流式数据，HTML 拿不到链接；正文是 Lexical JSON，抽成纯文本放 summary |
+| `scraper:kimi` | 月之暗面 Kimi | `kimi.com/en/blog` HTML | `.cards-list .menu-card` 内取标题/日期/链接，featured 槽位是重复条目要避开 |
+| `scraper:qwen` | 阿里通义 Qwen | `qwen.ai/api/v2/article/retrieval` | blog 是纯 SPA；`qwenlm.github.io/blog/index.xml` 虽有 RSS 但停在 2025-09，已弃用 |
+| `scraper:deepseek` | DeepSeek | `deepseek.com/zh/news/` HTML | 页面未声明 charset，须显式按 utf-8 解，否则中文全乱码 |
+
+一个共性坑：**这些站的文章正文页对静态抓取常常拿不到内容**（SPA / RSC 数据都在 script 里）。
+所以 scraper 在列表阶段就把 API 返回的正文（Lexical JSON / content HTML）抽成纯文本写进
+`summary`；主流程 `fetch_article_content` 返回空时会回退到它，摘要质量不受影响。
+
+这四家 + MiniMax 都不加标题预过滤——内容是大模型发布而非芯片产业，若加进
+`TITLE_PRESCREEN_SITES` 会被判成 non-semiconductor 全部跳过。
 
 > RSSHub 的 feed 标题取自首篇文章的第一作者，合著稿件可能显示成别人
 > （Debby Wu 的 feed 曾显示 `Bloomberg - Molly Schuetz`）；条目本身正确，不影响入库。

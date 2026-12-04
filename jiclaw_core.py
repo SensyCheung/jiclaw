@@ -646,7 +646,12 @@ def fetch_article_content(url: str) -> str:
         try:
             resp = requests.get(url, headers=headers, timeout=15)
             resp.raise_for_status()
-            html = resp.text
+            # DeepSeek 页面没在响应头声明 charset，requests 按 ISO-8859-1 解，
+            # 中文正文全变乱码。这里显式按 utf-8 解（与其他源的 resp.text 等价）。
+            if "deepseek.com" in url:
+                html = resp.content.decode("utf-8", errors="replace")
+            else:
+                html = resp.text
             # 正文抓取已经拿到完整 HTML，顺手把 og:image 和正文配图数
             # 一起记下来，写库时不必再为这两个元信息发请求。
             remember_og_image(url, html)
@@ -2027,6 +2032,12 @@ def get_website_name(feed_url: str) -> str:
         "righto.com": "Ken Shirriff's Blog",
         # MiniMax 官方 Research 博客：新模型/技术报告一手信源
         "minimax.io": "MiniMax",
+        # 国产大模型厂商一手信源（与 MiniMax 同属「模型公司自己发布」这条线）
+        "zhipuai.cn": "Z.ai (智谱)",
+        "z.ai": "Z.ai (智谱)",
+        "kimi.com": "Kimi (Moonshot AI)",
+        "qwen.ai": "Qwen",
+        "deepseek.com": "DeepSeek",
     }
 
     # 自定义 RSSHub：域名本身没有辨识度，按路由前缀还原真实媒体名

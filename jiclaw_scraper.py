@@ -2543,6 +2543,261 @@ def scrape_minimax(url: str, limit: int = 10) -> list[dict]:
     return results[:limit]
 
 
+def _lexical_plain_text(node, out):
+    """递归抽取 Payload CMS Lexical 富文本 JSON 里的所有 text 节点。"""
+    if isinstance(node, dict):
+        if isinstance(node.get("text"), str):
+            out.append(node["text"])
+        for value in node.values():
+            _lexical_plain_text(value, out)
+    elif isinstance(node, list):
+        for value in node:
+            _lexical_plain_text(value, out)
+
+
+def scrape_zhipu(url: str, limit: int = 10) -> list[dict]:
+    """爬取智谱 / Z.ai 官方博客（走官网 CMS API，不解析 Next.js 流式 HTML）。
+
+    - API: https://www.zhipuai.cn/api/articles?limit=N
+    - 字段: title_zh / title_en / createAt / externalUrl_en / content_zh(Lexical JSON)
+    - 官网页面 self.__next_f.push 里是 RSC 转义数据，直接解析 HTML 拿不到链接，
+      所以走 API；正文是 Lexical JSON，用 _lexical_plain_text 抽成纯文本塞进 summary，
+      因为 z.ai 文章页对静态抓取返回空正文（SPA），主流程会回退到这个 summary。
+    - 没有 externalUrl_en 的条目跳过（无法构造可靠链接，宁缺毋滥）。
+    """
+    api = "https://www.zhipuai.cn/api/articles"
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+    }
+    try:
+        resp = requests.get(api, params={"limit": max(limit * 2, 30)},
+                            headers=headers, timeout=25)
+        docs = resp.json().get("docs", []) if resp.status_code == 200 else []
+    except Exception as e:
+        print(f"  请求/解析失败：{type(e).__name__}: {str(e)[:100]}")
+        return []
+
+    results = []
+    for doc in docs:
+        if doc.get("category") != "blog":
+            continue
+        link = doc.get("externalUrl_en") or ""
+        if not link.startswith("http"):
+            continue
+        title = doc.get("title_zh") or doc.get("title_en") or ""
+        if not title:
+            continue
+
+        texts = []
+        _lexical_plain_text(doc.get("content_zh") or doc.get("content_en"), texts)
+        body = " ".join(t.strip() for t in texts if t.strip())[:8000]
+
+        date_raw = str(doc.get("createAt") or "")[:10]
+        results.append({
+            "title": title,
+            "link": link,
+            "summary": body or title,
+            "published": date_raw,
+            "published_date": normalize_date(date_raw, "%Y-%m-%d") or date_raw,
+        })
+        if len(results) >= limit:
+            break
+
+    results.sort(key=lambda i: i.get("published_date") or "", reverse=True)
+    print(f"  解析出 {len(results)} 条文章")
+    return results[:limit]
+
+
+def scrape_kimi(url: str, limit: int = 10) -> list[dict]:
+    """爬取月之暗面 Kimi 研究博客（kimi.com/en/blog）。
+
+    - 列表页 HTML 直接渲染：`.cards-list .menu-card` 是正文卡片，
+      `.blog-featured-card-slot` 里是同一条的重复 featured，取 cards-list 可避开。
+    - 卡片内：`a[href^='/en/blog/']` 链接、h2/h3 标题、`p.card-date` 日期（YYYY-MM-DD）。
+    - 文章页正文静态可抓，无需 Playwright。
+    """
+    from bs4 import BeautifulSoup
+
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+    }
+    try:
+        resp = requests.get(url, headers=headers, timeout=25)
+        if resp.status_code != 200:
+            print(f"  请求失败，状态码：{resp.status_code}")
+            return []
+        soup = BeautifulSoup(resp.text, "html.parser")
+    except Exception as e:
+        print(f"  请求/解析失败：{type(e).__name__}: {str(e)[:100]}")
+        return []
+
+    cards = soup.select(".cards-list .menu-card")
+    print(f"  找到 {len(cards)} 个条目")
+
+    base = "https://www.kimi.com"
+    results = []
+    for card in cards[:limit]:
+        a = card.find("a", href=lambda h: h and h.startswith("/en/blog/"))
+        if not a:
+            continue
+        heading = card.find(["h2", "h3", "h4"])
+        title = heading.get_text(" ", strip=True) if heading else (a.get("aria-label") or "")
+        date_tag = card.select_one(".card-date")
+        date_text = date_tag.get_text(" ", strip=True) if date_tag else ""
+        if not title:
+            continue
+
+        href = a["href"]
+        link = href if href.startswith("http") else base + href
+        results.append({
+            "title": title,
+            "link": link,
+            "summary": title,
+            "published": date_text,
+            "published_date": normalize_date(date_text, "%Y-%m-%d") or date_text,
+        })
+
+    results.sort(key=lambda i: i.get("published_date") or "", reverse=True)
+    print(f"  解析出 {len(results)} 条文章")
+    return results[:limit]
+
+
+def scrape_qwen(url: str, limit: int = 10) -> list[dict]:
+    """爬取阿里通义千问官方博客（走 qwen.ai 文章 API）。
+
+    - qwen.ai/blog 是纯 SPA，静态 HTML 里没有文章链接；qwenlm.github.io 的
+      index.xml 虽然可用但停在 2025-09，已不适合做信源。
+    - 从前端 bundle 找到 API: /api/v2/article/retrieval?type=qwen_ai&language=...
+      返回 41 篇，字段 title / path / content(完整 HTML) / extra.date。
+    - 文章页 `https://qwen.ai/blog?id={path}` 有 SSR，但通用正文抽取拿不到，
+      所以这里把 content 抽成纯文本放 summary，主流程抓不到正文时会回退用它。
+    - 取 en-US 版本：标题已是英文，和库里其他英文源一致，title_cn 由 LLM 翻。
+    """
+    from bs4 import BeautifulSoup
+
+    api = "https://qwen.ai/api/v2/article/retrieval"
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+        "Referer": "https://qwen.ai/blog",
+    }
+    try:
+        resp = requests.get(
+            api, params={"type": "qwen_ai", "language": "en-US"},
+            headers=headers, timeout=25,
+        )
+        articles = (resp.json().get("data") or {}).get("articles", []) if resp.status_code == 200 else []
+    except Exception as e:
+        print(f"  请求/解析失败：{type(e).__name__}: {str(e)[:100]}")
+        return []
+
+    def _date_of(a):
+        return str((a.get("extra") or {}).get("date") or "")[:10]
+
+    results = []
+    for a in sorted(articles, key=_date_of, reverse=True)[:limit]:
+        path = a.get("path") or ""
+        title = a.get("title") or ""
+        if not path or not title:
+            continue
+        html = a.get("content") or ""
+        if html:
+            soup = BeautifulSoup(html, "html.parser")
+            for tag in soup(["script", "style", "nav", "header", "footer"]):
+                tag.decompose()
+            body = soup.get_text(" ", strip=True)[:8000]
+        else:
+            body = (a.get("extra") or {}).get("introduction") or title
+
+        date_text = _date_of(a)
+        results.append({
+            "title": title,
+            "link": f"https://qwen.ai/blog?id={path}",
+            "summary": body or title,
+            "published": date_text,
+            "published_date": normalize_date(date_text, "%Y-%m-%d") or date_text,
+        })
+
+    print(f"  解析出 {len(results)} 条文章")
+    return results[:limit]
+
+
+def scrape_deepseek(url: str, limit: int = 10) -> list[dict]:
+    """爬取 DeepSeek 官网研究与动态（www.deepseek.com/zh/news/）。
+
+    - 列表页 HTML 直接渲染：`a.ds-news-hero-card` / 其他 `/news/xxx/` 链接。
+      卡片内 h2 是标题、`.ds-text-description` 是日期、`p.ds-text-body-sm` 是摘要。
+    - 页面没声明 charset，requests 会误判成 ISO-8859-1，必须显式按 utf-8 解码，
+      否则正文全是乱码（同 jiclaw_core.fetch_article_content 里的对应修复）。
+    - 只收带日期的条目：页面下方还有几个无日期的旧模型导航卡，不是新动态。
+    """
+    import re
+
+    from bs4 import BeautifulSoup
+
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+    }
+    try:
+        resp = requests.get(url, headers=headers, timeout=25)
+        if resp.status_code != 200:
+            print(f"  请求失败，状态码：{resp.status_code}")
+            return []
+        soup = BeautifulSoup(resp.content.decode("utf-8", errors="replace"),
+                             "html.parser")
+    except Exception as e:
+        print(f"  请求/解析失败：{type(e).__name__}: {str(e)[:100]}")
+        return []
+
+    base = "https://www.deepseek.com"
+    results, seen = [], set()
+    for a in soup.find_all("a", href=True):
+        href = a["href"]
+        if not href.startswith("/news/") or href in ("/news/",) or href in seen:
+            continue
+        seen.add(href)
+
+        heading = a.find("h2") or a.find("h3")
+        title = heading.get_text(" ", strip=True) if heading else ""
+        desc = a.select_one("p.ds-text-body-sm")
+        summary = desc.get_text(" ", strip=True) if desc else title
+
+        date_tag = a.select_one(".text-ds-description")
+        date_text = date_tag.get_text(" ", strip=True) if date_tag else ""
+        m = re.search(r"(20\d\d)\s*年\s*(\d+)\s*月\s*(\d+)\s*日", date_text)
+        if not m or not title:
+            continue
+        date_iso = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+
+        results.append({
+            "title": title,
+            "link": base + href,
+            "summary": summary,
+            "published": date_iso,
+            "published_date": normalize_date(date_iso, "%Y-%m-%d") or date_iso,
+        })
+        if len(results) >= limit:
+            break
+
+    print(f"  解析出 {len(results)} 条文章")
+    return results[:limit]
+
+
 # 爬虫函数映射表
 SCRAPER_FUNCTIONS = {
     "semi-insights": scrape_semi_insights,
@@ -2566,6 +2821,10 @@ SCRAPER_FUNCTIONS = {
     "arm": scrape_arm,
     "architectlabs": scrape_architectlabs,
     "minimax": scrape_minimax,
+    "zhipu": scrape_zhipu,
+    "kimi": scrape_kimi,
+    "qwen": scrape_qwen,
+    "deepseek": scrape_deepseek,
 }
 
 
