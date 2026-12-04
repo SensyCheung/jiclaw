@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T00:19:26+00:00",
+  "generated_at": "2026-12-04T01:27:58+00:00",
   "count": 181,
   "feed": {
     "max_age_days": 90,
@@ -6939,12 +6939,21 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-11-10T10:41:09.000Z",
           "llm": "gemini:gemma-4-31b-it"
+        },
+        {
+          "post_id": "15a6ddd350",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+          "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
+          "title_cn": "英伟达在 GTC 华盛顿发布新款 AI 模型，包括 Nemotron 4 Super 和类 Jev 的决策模型",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-03T12:29:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
