@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T05:29:27+00:00",
+  "generated_at": "2026-12-04T06:19:02+00:00",
   "count": 183,
   "feed": {
     "max_age_days": 90,
@@ -770,6 +770,15 @@
           "source": "aijiwei",
           "published_at": null,
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "675b0ba20f",
+          "url": "https://laoyaoba.com/n/1151542",
+          "title": "集微时评｜黄仁勋事件之后，国模国算进入关键时刻",
+          "title_cn": "集微时评｜黄仁勋事件之后，国模国算进入关键时刻",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -777,7 +786,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 4
+      "source_count": 5
     },
     {
       "post_id": "985f96addc",
