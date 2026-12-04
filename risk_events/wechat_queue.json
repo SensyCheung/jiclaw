@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-04T07:08:44+00:00",
-  "count": 179,
+  "generated_at": "2026-12-04T11:09:18+00:00",
+  "count": 181,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -2214,6 +2214,30 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-12-04T07:08:44+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+      "title": "OKW customises its Art-Case plastic enclosures",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-04T11:09:12+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+      "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+      "image_count": 3,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-04T11:09:18+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true

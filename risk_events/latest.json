@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T10:17:35+00:00",
-  "count": 185,
+  "generated_at": "2026-12-04T11:18:28+00:00",
+  "count": 186,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -1019,12 +1019,21 @@
           "source": "https://www.electronicsweekly.com/feed/",
           "published_at": "2026-12-03T06:15:26.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "5ca63810c6",
+          "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+          "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+          "title_cn": "最热门阅读 – Nuvacore 融资、Terafab 故障、三星机器人",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-04T10:06:51.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "capacity_disruption"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "capacity_disruption"
     },
     {
@@ -6731,6 +6740,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "52ab801bbb",
+      "dedup_key": "ec34fe4d2dbd",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
+      "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
+      "title_cn": "中国卫星公司在向伊朗出售卫星前，曾使用 16 张 NVIDIA A800 GPU 训练军事侦察 AI",
+      "published_at": "2026-12-04T10:29:56.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-04T11:09:39",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "长光卫星技术有限公司",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [],
+      "occurred_at": "2026-05",
+      "sources": [
+        {
+          "post_id": "52ab801bbb",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
+          "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
+          "title_cn": "中国卫星公司在向伊朗出售卫星前，曾使用 16 张 NVIDIA A800 GPU 训练军事侦察 AI",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-04T10:29:56.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "9eca65d24f",
