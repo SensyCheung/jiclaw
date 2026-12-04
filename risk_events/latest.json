@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T01:27:58+00:00",
-  "count": 181,
+  "generated_at": "2026-12-04T03:18:16+00:00",
+  "count": 182,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -159,7 +159,7 @@
       "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": "英伟达(NVIDIA)",
-      "site": null,
+      "site": "美国",
       "country_region": "美国",
       "lat": null,
       "lon": null,
@@ -186,12 +186,22 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-03T22:47:06.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "b2546c2e8f",
+          "url": "https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral",
+          "title": "Sen. Warren Says Nvidia CEO ‘Demonstrably Lied’ to Congress, Seeks Criminal Referral",
+          "title_cn": "美国参议员沃伦称英伟达 CEO 向国会“公然撒谎”，寻求刑事转介",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-04T02:09:45.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
-        "export_control"
+        "export_control",
+        "litigation"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
@@ -808,6 +818,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "94d2ce37d3",
+      "dedup_key": "98d299873bbe",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+      "title": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
+      "title_cn": "美国国会正逐步推进针对中国 AI 芯片的更严厉限制措施",
+      "published_at": "2026-12-04T00:55:39.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-04T03:13:47",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "94d2ce37d3",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+          "title": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
+          "title_cn": "美国国会正逐步推进针对中国 AI 芯片的更严厉限制措施",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+          "published_at": "2026-12-04T00:55:39.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "4d97b84606",
