@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T08:16:36+00:00",
-  "count": 184,
+  "generated_at": "2026-12-04T10:17:35+00:00",
+  "count": 185,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -6969,6 +6969,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "520a9bfa18",
+      "dedup_key": "ce32ef6427f1",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1151657",
+      "title": "豪威集团拟84.29亿元收购镭芯光电 打通AI光互联产业链",
+      "title_cn": "豪威集团拟84.29亿元收购镭芯光电 打通AI光互联产业链",
+      "published_at": null,
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-04T10:17:26",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "market",
+      "entity": "豪威集团, 镭芯光电",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "光芯片",
+        "激光器芯片"
+      ],
+      "occurred_at": "2024-12-04",
+      "sources": [
+        {
+          "post_id": "520a9bfa18",
+          "url": "https://laoyaoba.com/n/1151657",
+          "title": "豪威集团拟84.29亿元收购镭芯光电 打通AI光互联产业链",
+          "title_cn": "豪威集团拟84.29亿元收购镭芯光电 打通AI光互联产业链",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "82b3c18940",
