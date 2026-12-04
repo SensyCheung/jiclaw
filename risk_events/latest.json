@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T17:28:00+00:00",
-  "count": 187,
+  "generated_at": "2026-12-04T23:17:36+00:00",
+  "count": 190,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -85,6 +85,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "1363b5f1cc",
+      "dedup_key": "5c455e536e71",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
+      "title_cn": "NVIDIA 二次推迟季度财务报告提交，称内部控制存在“重大缺陷”",
+      "published_at": "2026-12-04T22:34:35.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-04T23:08:58",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "NVIDIA",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-04",
+      "sources": [
+        {
+          "post_id": "1363b5f1cc",
+          "url": "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+          "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
+          "title_cn": "NVIDIA 二次推迟季度财务报告提交，称内部控制存在“重大缺陷”",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-04T22:34:35.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
     },
     {
       "post_id": "a8a7ad3800",
@@ -2205,6 +2243,48 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "956bebdadf",
+      "dedup_key": "27977990660f",
+      "source": "https://newsletter.semianalysis.com/feed",
+      "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+      "title_cn": "没有红线：黄仁勋回归，但一切都变了",
+      "published_at": "2026-12-04T22:19:26.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-04T23:14:29",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA, 中芯国际(SMIC), 长江存储(YMTC), 长鑫存储(CXMT), 华为(Huawei), SK海力士(SK Hynix), 三星(Samsung)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.9,
+      "affected_products": [
+        "GPU",
+        "DRAM",
+        "NAND"
+      ],
+      "occurred_at": "2026-11-19",
+      "sources": [
+        {
+          "post_id": "956bebdadf",
+          "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+          "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+          "title_cn": "没有红线：黄仁勋回归，但一切都变了",
+          "source": "https://newsletter.semianalysis.com/feed",
+          "published_at": "2026-12-04T22:19:26.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "533158de8a",
@@ -7143,6 +7223,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "947704e641",
+      "dedup_key": "425060e7ce57",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1152142",
+      "title": "振华风光：封装测试主要配套自有产品仅存部分代工",
+      "title_cn": "振华风光：封装测试主要配套自有产品，仅存部分代工",
+      "published_at": null,
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-04T23:17:33",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "振华风光(Zhenhua Fengguang)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "模拟集成电路"
+      ],
+      "occurred_at": "2024-12",
+      "sources": [
+        {
+          "post_id": "947704e641",
+          "url": "https://laoyaoba.com/n/1152142",
+          "title": "振华风光：封装测试主要配套自有产品仅存部分代工",
+          "title_cn": "振华风光：封装测试主要配套自有产品，仅存部分代工",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "3b56eead25",
