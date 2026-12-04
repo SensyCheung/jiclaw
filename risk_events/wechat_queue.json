@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-04T18:12:41+00:00",
-  "count": 192,
+  "generated_at": "2026-12-04T20:09:26+00:00",
+  "count": 194,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -2372,6 +2372,30 @@
       "discovered_at": "2026-12-04T18:12:41+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/",
+      "title": "Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster",
+      "image_count": 8,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-04T20:09:06+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/embedded/article/55423196/electronic-design-7-raspberry-pi-alternatives-for-2026",
+      "title": "7 Raspberry Pi Alternatives for 2026",
+      "image_count": 11,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-04T20:09:26+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
       "auto_publish": true
     }
   ]
