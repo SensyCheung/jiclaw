@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T23:24:56+00:00",
-  "count": 180,
+  "generated_at": "2026-12-04T00:19:26+00:00",
+  "count": 181,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,44 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "76b134e9ac",
+      "dedup_key": "4f64a63e2bbf",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories",
+      "title": "Bipartisan Jensen Huang Pile-On Undermines Nvidia Conspiracy Theories",
+      "title_cn": "两党对黄仁勋的施压动摇了关于英伟达的阴谋论",
+      "published_at": "2026-12-04T00:02:35.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-04T00:11:45",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(Nvidia)",
+      "site": "美国华盛顿",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-04",
+      "sources": [
+        {
+          "post_id": "76b134e9ac",
+          "url": "https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories",
+          "title": "Bipartisan Jensen Huang Pile-On Undermines Nvidia Conspiracy Theories",
+          "title_cn": "两党对黄仁勋的施压动摇了关于英伟达的阴谋论",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-04T00:02:35.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
     {
       "post_id": "ed59ca9a6d",
       "dedup_key": "c07f481a3251",
