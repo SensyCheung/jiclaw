@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T00:17:43+00:00",
+  "generated_at": "2026-12-05T03:17:00+00:00",
   "count": 191,
   "feed": {
     "max_age_days": 90,
@@ -5095,6 +5095,15 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-02T16:30:45.000Z",
           "llm": "zhipu:GLM-4.7-Flash"
+        },
+        {
+          "post_id": "5f727f7025",
+          "url": "https://laoyaoba.com/n/1151688",
+          "title": "【一周IC快报】黄仁勋国会证词曝光！大量英伟达GPU遭抛售；科技巨头转向国产芯片；三星裁员1万人",
+          "title_cn": "【一周IC快报】黄仁勋国会证词曝光！大量英伟达GPU遭抛售；科技巨头转向国产芯片；三星裁员1万人",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -5102,7 +5111,7 @@
         "litigation",
         "other"
       ],
-      "source_count": 18,
+      "source_count": 19,
       "primary_event_type": "export_control"
     },
     {
