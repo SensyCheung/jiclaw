@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T14:16:29+00:00",
+  "generated_at": "2026-12-05T17:20:59+00:00",
   "count": 196,
   "feed": {
     "max_age_days": 90,
@@ -1987,7 +1987,7 @@
       "country_region": "美国",
       "lat": null,
       "lon": null,
-      "severity": 0.8,
+      "severity": 0.9,
       "affected_products": [],
       "occurred_at": "2026-11-24",
       "sources": [
@@ -5852,7 +5852,7 @@
       "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": "Nvidia, Megaspeed",
-      "site": null,
+      "site": "美国加利福尼亚州北区联邦地区法院",
       "country_region": "美国",
       "lat": null,
       "lon": null,
@@ -5886,6 +5886,15 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-11-28T17:20:50.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "8294b9955b",
+          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+          "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+          "title_cn": "作者指控 NVIDIA 播种盗版书籍并与 Adobe 分享",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-11-29T16:24:21.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -5893,7 +5902,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 3
+      "source_count": 4
     },
     {
       "post_id": "336ee16b57",

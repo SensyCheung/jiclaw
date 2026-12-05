@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-05T15:08:57+00:00",
-  "count": 199,
+  "generated_at": "2026-12-05T17:10:56+00:00",
+  "count": 200,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 3,
@@ -2454,6 +2454,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-05T15:08:57+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
+      "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
+      "image_count": 24,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-05T17:10:56+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
