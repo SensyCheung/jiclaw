@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T06:16:49+00:00",
-  "count": 192,
+  "generated_at": "2026-12-05T08:16:17+00:00",
+  "count": 193,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -47,6 +47,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "a67d3f3af1",
+      "dedup_key": "3757f76b10c0",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/ATjxWD012Wk/debby-wu/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+      "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+      "title_cn": "NVIDIA 在美国合规审查中标记中国台湾芯片出货情况",
+      "published_at": "2026-12-05T07:25:25.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-05T08:11:05",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA",
+      "site": "中国台湾",
+      "country_region": "中国台湾",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-05",
+      "sources": [
+        {
+          "post_id": "a67d3f3af1",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+          "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+          "title_cn": "NVIDIA 在美国合规审查中标记中国台湾芯片出货情况",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/ATjxWD012Wk/debby-wu/rss",
+          "published_at": "2026-12-05T07:25:25.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "ed59ca9a6d",
