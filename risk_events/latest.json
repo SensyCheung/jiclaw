@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T08:16:17+00:00",
-  "count": 193,
+  "generated_at": "2026-12-05T10:19:58+00:00",
+  "count": 194,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -1167,6 +1167,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "5649d69c46",
+      "dedup_key": "880229b25892",
+      "source": "https://rss.etnews.com/06.xml",
+      "url": "https://www.etnews.com/20261205000074",
+      "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+      "title_cn": "三星史上最大并购案即将落地：拟收购美国冷却系统企业 Modine Manufacturing",
+      "published_at": "2026-12-05T05:34:17.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-05T10:08:17",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "market",
+      "entity": "三星电子(Samsung Electronics), Modine Manufacturing",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "5649d69c46",
+          "url": "https://www.etnews.com/20261205000074",
+          "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+          "title_cn": "三星史上最大并购案即将落地：拟收购美国冷却系统企业 Modine Manufacturing",
+          "source": "https://rss.etnews.com/06.xml",
+          "published_at": "2026-12-05T05:34:17.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "b6a88aad16",
