@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T10:19:58+00:00",
-  "count": 194,
+  "generated_at": "2026-12-05T11:17:27+00:00",
+  "count": 195,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7861,6 +7861,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "918e7bcbe1",
+      "dedup_key": "1a112b6a03e9",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1152247",
+      "title": "台积电：晶圆产能已无额外分配空间，设备交付不足制约扩产",
+      "title_cn": "台积电：晶圆产能已无额外分配空间，设备交付不足制约扩产",
+      "published_at": null,
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-05T11:17:18",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "台积电(TSMC), ASML, 应用材料(Applied Materials), 泛林集团(Lam Research)",
+      "site": "美国及全球晶圆厂",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "成熟制程",
+        "先进制程"
+      ],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "918e7bcbe1",
+          "url": "https://laoyaoba.com/n/1152247",
+          "title": "台积电：晶圆产能已无额外分配空间，设备交付不足制约扩产",
+          "title_cn": "台积电：晶圆产能已无额外分配空间，设备交付不足制约扩产",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "dd9ac9e304",
