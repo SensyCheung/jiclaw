@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T23:17:36+00:00",
-  "count": 190,
+  "generated_at": "2026-12-05T00:17:43+00:00",
+  "count": 191,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -115,6 +115,44 @@
           "title_cn": "NVIDIA 二次推迟季度财务报告提交，称内部控制存在“重大缺陷”",
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-04T22:34:35.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "6ad38c6e98",
+      "dedup_key": "dbb7ac04ea45",
+      "source": "https://hnrss.org/newest?q=nvidia&points=50",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "title_cn": "英伟达(NVIDIA)因内部控制存在重大缺陷推迟季度报告",
+      "published_at": "2026-12-04T22:12:36.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-05T00:13:37",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "英伟达(NVIDIA)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-04",
+      "sources": [
+        {
+          "post_id": "6ad38c6e98",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+          "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+          "title_cn": "英伟达(NVIDIA)因内部控制存在重大缺陷推迟季度报告",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-12-04T22:12:36.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
