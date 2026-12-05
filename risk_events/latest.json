@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T03:17:00+00:00",
-  "count": 191,
+  "generated_at": "2026-12-05T05:20:01+00:00",
+  "count": 192,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,44 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "4053e32988",
+      "dedup_key": "6d2f5559e526",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+      "title": "Nvidia filing delay raises new questions for chip group",
+      "title_cn": "英伟达财报延期引发对芯片行业的质疑",
+      "published_at": "2026-12-05T02:50:16.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-05T05:15:43",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "英伟达(Nvidia)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-05",
+      "sources": [
+        {
+          "post_id": "4053e32988",
+          "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+          "title": "Nvidia filing delay raises new questions for chip group",
+          "title_cn": "英伟达财报延期引发对芯片行业的质疑",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-05T02:50:16.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
+    },
     {
       "post_id": "76b134e9ac",
       "dedup_key": "4f64a63e2bbf",
@@ -903,14 +941,24 @@
           "source": "aijiwei",
           "published_at": null,
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "e0cba4f0f0",
+          "url": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
+          "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales",
+          "title_cn": "黄仁勋称特朗普曾要求获得英伟达在华芯片销售额的 50%",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-05T04:27:14.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control",
+        "geopolitical",
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 5
+      "source_count": 6
     },
     {
       "post_id": "985f96addc",
