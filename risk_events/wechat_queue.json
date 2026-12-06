@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-06T15:09:25+00:00",
-  "count": 204,
+  "generated_at": "2026-12-06T16:08:54+00:00",
+  "count": 206,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 3,
@@ -2514,6 +2514,30 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-06T15:09:25+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/ceo-interviews/376916-ceo-interview-with-niroj-sri-of-helppli/",
+      "title": "CEO Interview with Niroj Sri of Helppli",
+      "image_count": 1,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-06T16:08:26+00:00",
+      "profile_id": "semiwiki",
+      "template": "T2_text_analysis",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
+      "title": "Edifier Hecate G5 Max review: Battery for weeks",
+      "image_count": 18,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-06T16:08:54+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
