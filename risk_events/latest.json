@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T14:20:30+00:00",
-  "count": 199,
+  "generated_at": "2026-12-06T17:16:22+00:00",
+  "count": 200,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -8384,6 +8384,44 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-11-19T10:00:32.000Z",
           "llm": "zhipu:GLM-4.7-Flash"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "75fb5a6b58",
+      "dedup_key": "76d6befb2a42",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+      "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+      "title_cn": "尽管受到制裁，至少有 300 家公司向俄罗斯输送了价值 1.08 亿美元的 NVIDIA GPU",
+      "published_at": "2026-12-06T16:06:48.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-06T17:08:52",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA, 德州仪器(Texas Instruments), 安森美半导体(ON Semiconductor), 亚德诺半导体(Analog Devices), 英飞凌(Infineon Technologies)",
+      "site": null,
+      "country_region": "俄罗斯",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "75fb5a6b58",
+          "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+          "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+          "title_cn": "尽管受到制裁，至少有 300 家公司向俄罗斯输送了价值 1.08 亿美元的 NVIDIA GPU",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-06T16:06:48.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
