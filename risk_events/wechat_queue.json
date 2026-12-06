@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-06T13:08:37+00:00",
-  "count": 201,
+  "generated_at": "2026-12-06T14:10:52+00:00",
+  "count": 202,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 3,
@@ -2478,6 +2478,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-06T13:08:37+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake",
+      "title": "Homemade Pentium Pro-class PC released for Xilinx FPGA users",
+      "image_count": 7,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-06T14:10:52+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
