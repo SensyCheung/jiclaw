@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T21:18:57+00:00",
+  "generated_at": "2026-12-06T04:19:57+00:00",
   "count": 198,
   "feed": {
     "max_age_days": 90,
@@ -5315,6 +5315,15 @@
           "source": "aijiwei",
           "published_at": null,
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "c76efd9f46",
+          "url": "https://laoyaoba.com/n/1152281",
+          "title": "英伟达加强中国台湾AI服务器出口审查！外媒曝仁宝、华硕遭要求暂停出货",
+          "title_cn": "英伟达加强中国台湾AI服务器出口审查！外媒曝仁宝、华硕遭要求暂停出货",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -5322,7 +5331,7 @@
         "litigation",
         "other"
       ],
-      "source_count": 19,
+      "source_count": 20,
       "primary_event_type": "export_control"
     },
     {
