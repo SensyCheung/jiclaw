@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T22:20:21+00:00",
+  "generated_at": "2026-12-06T23:19:54+00:00",
   "count": 201,
   "feed": {
     "max_age_days": 90,
@@ -1284,12 +1284,21 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-05T20:13:29.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "b60c514e4d",
+          "url": "https://www.theinformation.com/articles/nvidias-worsening-weakness",
+          "title": "Nvidia’s Worsening Weakness",
+          "title_cn": "英伟达日益加剧的疲软",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-06T23:01:08.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "earnings"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "earnings"
     },
     {
