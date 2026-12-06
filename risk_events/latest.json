@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T18:20:08+00:00",
+  "generated_at": "2026-12-06T22:20:21+00:00",
   "count": 201,
   "feed": {
     "max_age_days": 90,
@@ -1145,7 +1145,7 @@
       "country_region": "美国",
       "lat": null,
       "lon": null,
-      "severity": 0.6,
+      "severity": 0.7,
       "affected_products": [
         "GPU",
         "AI chip"
@@ -1160,12 +1160,22 @@
           "source": "https://www.trendforce.com/feed/Semiconductors.html",
           "published_at": "2026-12-04T07:27:18.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "9365393c5c",
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "title_cn": "卢特尼克对NVIDIA调查的干预程度之深，令其下属不得不联系联邦调查局",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-12-06T20:21:30.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
-        "export_control"
+        "export_control",
+        "litigation"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
