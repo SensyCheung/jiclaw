@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T17:16:22+00:00",
-  "count": 200,
+  "generated_at": "2026-12-06T18:20:08+00:00",
+  "count": 201,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,44 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "5a8b27cf5b",
+      "dedup_key": "b96674015c8d",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
+      "title": "America must not turn its chip controls on allies",
+      "title_cn": "美国绝不能将芯片管制矛头指向盟友",
+      "published_at": "2026-12-06T16:00:02.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-06T18:16:47",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "ASML",
+      "site": null,
+      "country_region": "荷兰",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-06",
+      "sources": [
+        {
+          "post_id": "5a8b27cf5b",
+          "url": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
+          "title": "America must not turn its chip controls on allies",
+          "title_cn": "美国绝不能将芯片管制矛头指向盟友",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-06T16:00:02.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
     {
       "post_id": "4053e32988",
       "dedup_key": "6d2f5559e526",
