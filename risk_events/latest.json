@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T11:18:22+00:00",
-  "count": 208,
+  "generated_at": "2026-12-07T12:20:18+00:00",
+  "count": 209,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -288,6 +288,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "cb118c1e05",
+      "dedup_key": "1e6b51684110",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
+      "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
+      "title_cn": "“记住他的脸”：台积电领袖在公开场合将ASML、泛林集团和应用材料公司的CEO们置于全球算力短缺的风口浪尖",
+      "published_at": "2026-12-07T12:03:08.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-07T12:09:23",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": "台积电(TSMC), ASML, 应用材料, 泛林集团",
+      "site": "Fab 21",
+      "country_region": "中国台湾",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "成熟制程",
+        "芯片制造设备"
+      ],
+      "occurred_at": "2026-12-04",
+      "sources": [
+        {
+          "post_id": "cb118c1e05",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
+          "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
+          "title_cn": "“记住他的脸”：台积电领袖在公开场合将ASML、泛林集团和应用材料公司的CEO们置于全球算力短缺的风口浪尖",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-07T12:03:08.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "1363b5f1cc",
