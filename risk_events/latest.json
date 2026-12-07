@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T02:20:28+00:00",
-  "count": 202,
+  "generated_at": "2026-12-07T03:16:52+00:00",
+  "count": 203,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7710,6 +7710,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "b88c7bdf3d",
+      "dedup_key": "3ca69f16f628",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1152406",
+      "title": "中国拟将键合3D NAND设计技术纳入出口限制，专利许可同步纳入管理",
+      "title_cn": "中国拟将键合3D NAND设计技术纳入出口限制，专利许可同步纳入管理",
+      "published_at": null,
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-07T03:16:43",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "三星电子(Samsung)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "NAND",
+        "DRAM"
+      ],
+      "occurred_at": "2024-10",
+      "sources": [
+        {
+          "post_id": "b88c7bdf3d",
+          "url": "https://laoyaoba.com/n/1152406",
+          "title": "中国拟将键合3D NAND设计技术纳入出口限制，专利许可同步纳入管理",
+          "title_cn": "中国拟将键合3D NAND设计技术纳入出口限制，专利许可同步纳入管理",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "3b56eead25",
