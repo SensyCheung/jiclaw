@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-07T15:10:21+00:00",
-  "count": 223,
+  "generated_at": "2026-12-07T16:09:00+00:00",
+  "count": 224,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 3,
@@ -2742,6 +2742,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-07T15:10:21+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/laptops/ultrabooks-ultraportables/hp-omnibook-5-review",
+      "title": "HP OmniBook 5 review: Vibrant 14-inch OLED display and 19+ hours of battery life in a 2.6-pound package",
+      "image_count": 27,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-07T16:09:00+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
