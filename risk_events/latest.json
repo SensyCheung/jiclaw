@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T15:25:27+00:00",
-  "count": 212,
+  "generated_at": "2026-12-07T18:19:35+00:00",
+  "count": 214,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -49,6 +49,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "279c28cb9d",
+      "dedup_key": "36282a82e62c",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
+      "title": "Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall",
+      "title_cn": "美光科技台湾工会领导人针对桃园市政府发起无限期绝食抗议",
+      "published_at": "2026-12-07T15:58:59.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-07T18:09:27",
+      "is_risk_event": true,
+      "event_type": "labor_dispute",
+      "hazard_class": "operational",
+      "entity": "美光科技(Micron)",
+      "site": "桃园厂",
+      "country_region": "中国台湾",
+      "lat": 24.9936,
+      "lon": 121.301,
+      "severity": 0.5,
+      "affected_products": [
+        "DRAM",
+        "memory"
+      ],
+      "occurred_at": "2026-12-07",
+      "sources": [
+        {
+          "post_id": "279c28cb9d",
+          "url": "https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
+          "title": "Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall",
+          "title_cn": "美光科技台湾工会领导人针对桃园市政府发起无限期绝食抗议",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-07T15:58:59.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "labor_dispute"
+      ],
+      "source_count": 1,
+      "primary_event_type": "labor_dispute"
     },
     {
       "post_id": "1b7e0c27f2",
@@ -484,6 +525,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "53803fef9e",
+      "dedup_key": "1433311390bb",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1152859",
+      "title": "产业观察：市场情绪短期波动，豪威84亿“追光”底牌藏在订单里",
+      "title_cn": "产业观察：市场情绪短期波动，豪威84亿“追光”底牌藏在订单里",
+      "published_at": "2026-12-07T14:17:38.000Z",
+      "llm": "gemini:gemini-3.5-flash",
+      "ingested_at": "2026-12-07T18:18:01",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "豪威集团(OmniVision),南京镭芯光电股份有限公司",
+      "site": "南京",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [
+        "光芯片",
+        "CW激光器"
+      ],
+      "occurred_at": "2026-12-04",
+      "sources": [
+        {
+          "post_id": "53803fef9e",
+          "url": "https://laoyaoba.com/n/1152859",
+          "title": "产业观察：市场情绪短期波动，豪威84亿“追光”底牌藏在订单里",
+          "title_cn": "产业观察：市场情绪短期波动，豪威84亿“追光”底牌藏在订单里",
+          "source": "aijiwei",
+          "published_at": "2026-12-07T14:17:38.000Z",
+          "llm": "gemini:gemini-3.5-flash"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "a8a7ad3800",
