@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T07:17:13+00:00",
-  "count": 205,
+  "generated_at": "2026-12-07T09:20:15+00:00",
+  "count": 207,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7750,6 +7750,86 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "f2ca25e8d4",
+      "dedup_key": "f787c2e97d49",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1152569",
+      "title": "三星电子搁置SiC、GaN下一代功率半导体入局计划，核心高管已卸任",
+      "title_cn": "三星电子搁置SiC、GaN下一代功率半导体入局计划，核心高管已卸任",
+      "published_at": null,
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-07T09:19:49",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "三星电子(Samsung)",
+      "site": null,
+      "country_region": "韩国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "成熟制程"
+      ],
+      "occurred_at": "2024-11-24",
+      "sources": [
+        {
+          "post_id": "f2ca25e8d4",
+          "url": "https://laoyaoba.com/n/1152569",
+          "title": "三星电子搁置SiC、GaN下一代功率半导体入局计划，核心高管已卸任",
+          "title_cn": "三星电子搁置SiC、GaN下一代功率半导体入局计划，核心高管已卸任",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "3d00cbc3bb",
+      "dedup_key": "c75de4f75187",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1152545",
+      "title": "三星电子放弃SiC/GaN功率半导体市场，CSS团队核心高管悉数离任",
+      "title_cn": "三星电子放弃SiC/GaN功率半导体市场，CSS团队核心高管悉数离任",
+      "published_at": null,
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-07T09:20:01",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "三星电子(Samsung)",
+      "site": "器兴厂",
+      "country_region": "韩国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "成熟制程"
+      ],
+      "occurred_at": "2024-11",
+      "sources": [
+        {
+          "post_id": "3d00cbc3bb",
+          "url": "https://laoyaoba.com/n/1152545",
+          "title": "三星电子放弃SiC/GaN功率半导体市场，CSS团队核心高管悉数离任",
+          "title_cn": "三星电子放弃SiC/GaN功率半导体市场，CSS团队核心高管悉数离任",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "b88c7bdf3d",
