@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T12:20:18+00:00",
-  "count": 209,
+  "generated_at": "2026-12-07T13:23:12+00:00",
+  "count": 210,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7909,6 +7909,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "595a519d6e",
+      "dedup_key": "401b86892674",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval",
+      "title": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab",
+      "title_cn": "中国拟议的出口规则威胁到三星和SK海力士据称与国内顶尖闪存制造商达成的专利许可协议",
+      "published_at": "2026-12-07T13:02:44.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-07T13:09:32",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "长江存储(YMTC), 三星(Samsung), SK海力士(SK Hynix)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "NAND",
+        "SSD"
+      ],
+      "occurred_at": "2024-10-16",
+      "sources": [
+        {
+          "post_id": "595a519d6e",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval",
+          "title": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab",
+          "title_cn": "中国拟议的出口规则威胁到三星和SK海力士据称与国内顶尖闪存制造商达成的专利许可协议",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-07T13:02:44.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "b88c7bdf3d",

@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-07T11:09:26+00:00",
-  "count": 217,
+  "generated_at": "2026-12-07T13:09:39+00:00",
+  "count": 220,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 3,
@@ -2670,6 +2670,42 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-07T11:09:26+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/congatecs-conga-pc300-pico-itx-sbc-targets-industrial-edge-ai-2026-12/",
+      "title": "Congatec’s conga-PC300 Pico-ITX SBC targets industrial edge AI",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-07T13:08:54+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval",
+      "title": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-07T13:09:29+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+      "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
+      "image_count": 4,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-07T13:09:39+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
