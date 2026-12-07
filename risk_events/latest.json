@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T14:20:17+00:00",
-  "count": 211,
+  "generated_at": "2026-12-07T15:25:27+00:00",
+  "count": 212,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -125,6 +125,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "8bdb43ba47",
+      "dedup_key": "5f715bad27fc",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/corsair-pulls-liquid-cooler-from-retail-after-costly-damaging-leaks-highlighted-on-social-media-drips-from-nautilus-ii-aio-estimated-to-have-ruined-usd2-000-of-components-in-one-users-system",
+      "title": "Corsair pulls liquid cooler from retail after costly damaging leaks highlighted on social media",
+      "title_cn": "九州风神 DeepCool 因社交媒体曝光的昂贵损坏性泄漏而从零售渠道撤下液冷散热器",
+      "published_at": "2026-12-07T14:22:42.000Z",
+      "llm": "zhipu:GLM-4.7-Flash",
+      "ingested_at": "2026-12-07T15:12:44",
+      "is_risk_event": true,
+      "event_type": "other",
+      "hazard_class": "operational",
+      "entity": "九州风神 DeepCool",
+      "site": "全球",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [
+        "Nautilus II AIO",
+        "Liquid Cooler"
+      ],
+      "occurred_at": "2026-12-07",
+      "sources": [
+        {
+          "post_id": "8bdb43ba47",
+          "url": "https://www.tomshardware.com/pc-components/liquid-cooling/corsair-pulls-liquid-cooler-from-retail-after-costly-damaging-leaks-highlighted-on-social-media-drips-from-nautilus-ii-aio-estimated-to-have-ruined-usd2-000-of-components-in-one-users-system",
+          "title": "Corsair pulls liquid cooler from retail after costly damaging leaks highlighted on social media",
+          "title_cn": "九州风神 DeepCool 因社交媒体曝光的昂贵损坏性泄漏而从零售渠道撤下液冷散热器",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-07T14:22:42.000Z",
+          "llm": "zhipu:GLM-4.7-Flash"
+        }
+      ],
+      "event_types": [
+        "other"
+      ],
+      "source_count": 1,
+      "primary_event_type": "other"
     },
     {
       "post_id": "5a8b27cf5b",
