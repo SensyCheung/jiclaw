@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T18:19:35+00:00",
+  "generated_at": "2026-12-07T22:19:57+00:00",
   "count": 214,
   "feed": {
     "max_age_days": 90,
@@ -1317,6 +1317,15 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-05T04:27:14.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "b8cb997f52",
+          "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges",
+          "title": "Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year",
+          "title_cn": "据报道，一名投资者就黄仁勋的复职起诉英伟达，称其向董事会隐瞒了一年",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-07T22:00:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -1325,7 +1334,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 6
+      "source_count": 7
     },
     {
       "post_id": "985f96addc",
