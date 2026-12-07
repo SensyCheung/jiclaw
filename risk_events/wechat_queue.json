@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-07T10:09:09+00:00",
-  "count": 214,
+  "generated_at": "2026-12-07T11:09:26+00:00",
+  "count": 217,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 3,
@@ -2634,6 +2634,42 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-07T10:09:09+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/earth-observation-satellite-market-to-reach-6-9-billion-by-2034-2026-12/",
+      "title": "Earth Observation satellite market to reach $6.9 billion by 2034",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-07T11:09:01+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/what-caught-your-eye-asml-interests-terafab-prototype-beecore-robotics-2026-12/",
+      "title": "What caught your eye? ASML interests, Terafab prototype, BEECORE robotics",
+      "image_count": 3,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-07T11:09:16+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media",
+      "title": "Japanese researchers use AI to discover new materials for 60TB+ hard drives in just 14 experiments",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-07T11:09:26+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true

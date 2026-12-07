@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T09:20:15+00:00",
-  "count": 207,
+  "generated_at": "2026-12-07T11:18:22+00:00",
+  "count": 208,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -49,6 +49,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "1b7e0c27f2",
+      "dedup_key": "8b06b9f39ea8",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/what-caught-your-eye-asml-interests-terafab-prototype-beecore-robotics-2026-12/",
+      "title": "What caught your eye? ASML interests, Terafab prototype, BEECORE robotics",
+      "title_cn": "你注意到了什么？ASML利益、Terafab原型机、BEECORE机器人",
+      "published_at": "2026-12-07T10:06:32.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-07T11:09:18",
+      "is_risk_event": true,
+      "event_type": "geopolitical",
+      "hazard_class": "regulatory",
+      "entity": "ASML, 特斯拉(Tesla), 英特尔(Intel)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12-07",
+      "sources": [
+        {
+          "post_id": "1b7e0c27f2",
+          "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/what-caught-your-eye-asml-interests-terafab-prototype-beecore-robotics-2026-12/",
+          "title": "What caught your eye? ASML interests, Terafab prototype, BEECORE robotics",
+          "title_cn": "你注意到了什么？ASML利益、Terafab原型机、BEECORE机器人",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-07T10:06:32.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "geopolitical"
+      ],
+      "source_count": 1,
+      "primary_event_type": "geopolitical"
     },
     {
       "post_id": "5a8b27cf5b",
