@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T04:17:32+00:00",
-  "count": 204,
+  "generated_at": "2026-12-07T07:17:13+00:00",
+  "count": 205,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,46 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "d768b5d37b",
+      "dedup_key": "ba36c9d61264",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/news/business/hynix-abandons-45bn-new-york-fab-plan-2026-12/",
+      "title": "Hynix abandons $45bn New York fab plan",
+      "title_cn": "SK海力士放弃450亿美元的纽约晶圆厂计划",
+      "published_at": "2026-12-07T06:13:48.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-07T07:08:45",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "regulatory",
+      "entity": "SK海力士(SK Hynix), Solidigm",
+      "site": "纽约",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "NAND"
+      ],
+      "occurred_at": "2026-12-07",
+      "sources": [
+        {
+          "post_id": "d768b5d37b",
+          "url": "https://www.electronicsweekly.com/news/business/hynix-abandons-45bn-new-york-fab-plan-2026-12/",
+          "title": "Hynix abandons $45bn New York fab plan",
+          "title_cn": "SK海力士放弃450亿美元的纽约晶圆厂计划",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-07T06:13:48.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
     {
       "post_id": "5a8b27cf5b",
       "dedup_key": "b96674015c8d",
