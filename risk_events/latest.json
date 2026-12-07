@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T13:23:12+00:00",
-  "count": 210,
+  "generated_at": "2026-12-07T14:20:17+00:00",
+  "count": 211,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -87,6 +87,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "geopolitical"
+    },
+    {
+      "post_id": "256a016885",
+      "dedup_key": "ba367f94caf1",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+      "title": "Nvidia shares fall 5% in pre-market trading after delay to quarterly report",
+      "title_cn": "英伟达在季度报告延迟后盘前交易股价下跌5%",
+      "published_at": "2026-12-07T12:39:36.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-07T14:14:28",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "英伟达(NVIDIA)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-07",
+      "sources": [
+        {
+          "post_id": "256a016885",
+          "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+          "title": "Nvidia shares fall 5% in pre-market trading after delay to quarterly report",
+          "title_cn": "英伟达在季度报告延迟后盘前交易股价下跌5%",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-07T12:39:36.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
     },
     {
       "post_id": "5a8b27cf5b",
