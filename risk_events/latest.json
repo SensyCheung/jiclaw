@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T03:16:52+00:00",
-  "count": 203,
+  "generated_at": "2026-12-07T04:17:32+00:00",
+  "count": 204,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -8208,6 +8208,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "33c615873e",
+      "dedup_key": "05965df7e106",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1152421",
+      "title": "无视美国制裁！1.08亿美元英伟达GPU流入俄罗斯",
+      "title_cn": "无视美国制裁！1.08亿美元英伟达GPU流入俄罗斯",
+      "published_at": null,
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-07T04:17:29",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA), 英特尔(Intel), AMD, 德州仪器(TI), 安森美(onsemi), 英飞凌(Infineon)",
+      "site": null,
+      "country_region": "俄罗斯",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "GPU"
+      ],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "33c615873e",
+          "url": "https://laoyaoba.com/n/1152421",
+          "title": "无视美国制裁！1.08亿美元英伟达GPU流入俄罗斯",
+          "title_cn": "无视美国制裁！1.08亿美元英伟达GPU流入俄罗斯",
+          "source": "aijiwei",
+          "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "dd9ac9e304",
