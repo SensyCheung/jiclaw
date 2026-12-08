@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T05:22:16+00:00",
+  "generated_at": "2026-12-08T08:19:29+00:00",
   "count": 219,
   "feed": {
     "max_age_days": 90,
@@ -3137,12 +3137,21 @@
           "source": "aijiwei",
           "published_at": "2026-11-19T23:18:10.000Z",
           "llm": "zhipu:GLM-4.7-Flash"
+        },
+        {
+          "post_id": "d195ae940a",
+          "url": "https://laoyaoba.com/n/1153207",
+          "title": "台积电暂缓对部分中国大陆客户出货 BIS新规波及ASIC产业链",
+          "title_cn": "台积电暂缓对部分中国大陆客户出货 BIS新规波及ASIC产业链",
+          "source": "aijiwei",
+          "published_at": "2026-12-08T07:20:50.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
