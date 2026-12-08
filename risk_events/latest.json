@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:21:10+00:00",
+  "generated_at": "2026-12-08T21:19:17+00:00",
   "count": 225,
   "feed": {
     "max_age_days": 90,
@@ -1567,6 +1567,15 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-07T22:00:00.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "301e3a9002",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
+          "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
+          "title_cn": "台湾起诉书揭露：64台英伟达 B300 服务器经由日本走私至中国",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-08T20:59:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -1575,7 +1584,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 7
+      "source_count": 8
     },
     {
       "post_id": "bac23ddd7c",
@@ -9012,12 +9021,21 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-08T02:43:59.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "cfbd0922b6",
+          "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+          "title": "Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
+          "title_cn": "英伟达与北京签署“秘密协议”，直至上周才向美国披露",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-12-07T16:51:16.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "export_control"
     },
     {
