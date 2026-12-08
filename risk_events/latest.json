@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T02:23:51+00:00",
+  "generated_at": "2026-12-08T03:19:11+00:00",
   "count": 218,
   "feed": {
     "max_age_days": 90,
@@ -8700,12 +8700,21 @@
           "source": "aijiwei",
           "published_at": null,
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "5ede775f93",
+          "url": "https://www.theinformation.com/briefings/nvidia-ceo-general-counsel-diverge-chip-export-compliance-details",
+          "title": "Nvidia CEO, General Counsel Diverge On Chip Export Compliance Details",
+          "title_cn": "英伟达CEO与总法律顾问在芯片出口合规细节上存在分歧",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-08T02:43:59.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
