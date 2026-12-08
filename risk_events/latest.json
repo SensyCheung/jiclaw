@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T03:19:11+00:00",
-  "count": 218,
+  "generated_at": "2026-12-08T05:22:16+00:00",
+  "count": 219,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,55 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "5c1b95303b",
+      "dedup_key": "963777f36e3d",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+      "title": "Chinese smugglers reroute AI chips through Europe",
+      "title_cn": "中国走私者通过欧洲重新转运AI芯片",
+      "published_at": "2026-12-08T05:00:28.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-08T05:15:35",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-08",
+      "sources": [
+        {
+          "post_id": "5c1b95303b",
+          "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+          "title": "Chinese smugglers reroute AI chips through Europe",
+          "title_cn": "中国走私者通过欧洲重新转运AI芯片",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-08T05:00:28.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "fa8b187aef",
+          "url": "https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1",
+          "title": "Chinese chip smugglers look to Europe",
+          "title_cn": "中国芯片走私者将目光投向欧洲",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-08T04:59:59.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 2,
+      "primary_event_type": "export_control"
+    },
     {
       "post_id": "d768b5d37b",
       "dedup_key": "ba36c9d61264",
