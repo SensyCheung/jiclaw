@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-07T22:08:37+00:00",
-  "count": 229,
+  "generated_at": "2026-12-08T02:09:16+00:00",
+  "count": 230,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -2816,6 +2816,18 @@
       "discovered_at": "2026-12-07T22:08:37+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/diodes-from-thomson-houston-2026-12/",
+      "title": "Diodes from Thomson-Houston",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-08T02:09:16+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
       "auto_publish": true
     }
   ]

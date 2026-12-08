@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T00:27:40+00:00",
-  "count": 217,
+  "generated_at": "2026-12-08T02:23:51+00:00",
+  "count": 218,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7351,6 +7351,48 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "4b013ad1fc",
+      "dedup_key": "149ed9f76316",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1153039",
+      "title": "光刻胶交期拉长、价格上调：全球供需趋紧与国产替代窗口开启",
+      "title_cn": "Photoresist Lead Times Extend and Prices Rise: Global Supply and Demand Tighten and Domestic Substitution Window Opens",
+      "published_at": "2026-12-08T01:49:25.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-08T02:23:48",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": "JSR, 东京应化, 信越化学",
+      "site": null,
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "ArF",
+        "KrF",
+        "EUV"
+      ],
+      "occurred_at": "2026-10",
+      "sources": [
+        {
+          "post_id": "4b013ad1fc",
+          "url": "https://laoyaoba.com/n/1153039",
+          "title": "光刻胶交期拉长、价格上调：全球供需趋紧与国产替代窗口开启",
+          "title_cn": "Photoresist Lead Times Extend and Prices Rise: Global Supply and Demand Tighten and Domestic Substitution Window Opens",
+          "source": "aijiwei",
+          "published_at": "2026-12-08T01:49:25.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "111d718e1e",
