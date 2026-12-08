@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T12:19:30+00:00",
-  "count": 221,
+  "generated_at": "2026-12-08T16:23:38+00:00",
+  "count": 222,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -1540,6 +1540,66 @@
       "source_count": 7
     },
     {
+      "post_id": "bac23ddd7c",
+      "dedup_key": "189ed57f276b",
+      "source": "https://www.trendforce.com/feed/Semiconductors.html",
+      "url": "https://www.trendforce.com/presscenter/news/20261204-13338.html",
+      "title": "Tighter US Chip Export Controls and Midterm Election Outcomes Introduce Uncertainties in Data Center Construction, Weighing on AI Supply Chain Growth, Says TrendForce",
+      "title_cn": "TrendForce：美国芯片出口管制收紧与中期选举结果为数据中心建设带来不确定性，拖累 AI 供应链增长",
+      "published_at": "2026-12-04T07:27:18.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-04T08:08:57",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA, AMD, ByteDance, Baidu, Alibaba, Tencent, Google, Amazon, Meta, Microsoft",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU",
+        "AI chip"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "bac23ddd7c",
+          "url": "https://www.trendforce.com/presscenter/news/20261204-13338.html",
+          "title": "Tighter US Chip Export Controls and Midterm Election Outcomes Introduce Uncertainties in Data Center Construction, Weighing on AI Supply Chain Growth, Says TrendForce",
+          "title_cn": "TrendForce：美国芯片出口管制收紧与中期选举结果为数据中心建设带来不确定性，拖累 AI 供应链增长",
+          "source": "https://www.trendforce.com/feed/Semiconductors.html",
+          "published_at": "2026-12-04T07:27:18.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "9365393c5c",
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "title_cn": "卢特尼克对NVIDIA调查的干预程度之深，令其下属不得不联系联邦调查局",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-12-06T20:21:30.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "05c19434be",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
+          "title": "Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia",
+          "title_cn": "随着Nvidia停止向东南亚发货，中国走私者转向欧洲",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-08T13:59:59.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control",
+        "litigation"
+      ],
+      "source_count": 3,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "985f96addc",
       "dedup_key": "9b5dc4cbaf56",
       "source": "aijiwei",
@@ -1617,57 +1677,6 @@
         "export_control"
       ],
       "source_count": 1,
-      "primary_event_type": "export_control"
-    },
-    {
-      "post_id": "bac23ddd7c",
-      "dedup_key": "189ed57f276b",
-      "source": "https://www.trendforce.com/feed/Semiconductors.html",
-      "url": "https://www.trendforce.com/presscenter/news/20261204-13338.html",
-      "title": "Tighter US Chip Export Controls and Midterm Election Outcomes Introduce Uncertainties in Data Center Construction, Weighing on AI Supply Chain Growth, Says TrendForce",
-      "title_cn": "TrendForce：美国芯片出口管制收紧与中期选举结果为数据中心建设带来不确定性，拖累 AI 供应链增长",
-      "published_at": "2026-12-04T07:27:18.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-04T08:08:57",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "NVIDIA, AMD, ByteDance, Baidu, Alibaba, Tencent, Google, Amazon, Meta, Microsoft",
-      "site": null,
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.7,
-      "affected_products": [
-        "GPU",
-        "AI chip"
-      ],
-      "occurred_at": "2026-12",
-      "sources": [
-        {
-          "post_id": "bac23ddd7c",
-          "url": "https://www.trendforce.com/presscenter/news/20261204-13338.html",
-          "title": "Tighter US Chip Export Controls and Midterm Election Outcomes Introduce Uncertainties in Data Center Construction, Weighing on AI Supply Chain Growth, Says TrendForce",
-          "title_cn": "TrendForce：美国芯片出口管制收紧与中期选举结果为数据中心建设带来不确定性，拖累 AI 供应链增长",
-          "source": "https://www.trendforce.com/feed/Semiconductors.html",
-          "published_at": "2026-12-04T07:27:18.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "9365393c5c",
-          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-          "title_cn": "卢特尼克对NVIDIA调查的干预程度之深，令其下属不得不联系联邦调查局",
-          "source": "https://hnrss.org/newest?q=nvidia&points=50",
-          "published_at": "2026-12-06T20:21:30.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "export_control",
-        "litigation"
-      ],
-      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
@@ -7605,6 +7614,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "labor_dispute"
+    },
+    {
+      "post_id": "a9d65433bd",
+      "dedup_key": "6df686464b98",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram",
+      "title": "AI data centers will add an average of $300 to the cost of new cars next year",
+      "title_cn": "由于AI数据中心需求，明年新车成本平均将增加300美元",
+      "published_at": "2026-12-08T13:57:42.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-08T16:12:27",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "other",
+      "entity": "斯巴鲁(Subaru)",
+      "site": "拉斐特工厂",
+      "country_region": "美国",
+      "lat": 40.3792,
+      "lon": -86.8617,
+      "severity": 0.4,
+      "affected_products": [
+        "DRAM",
+        "Semiconductor"
+      ],
+      "occurred_at": "2026-10",
+      "sources": [
+        {
+          "post_id": "a9d65433bd",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram",
+          "title": "AI data centers will add an average of $300 to the cost of new cars next year",
+          "title_cn": "由于AI数据中心需求，明年新车成本平均将增加300美元",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-08T13:57:42.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "d34e7df2b7",
