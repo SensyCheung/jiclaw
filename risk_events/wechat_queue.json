@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-08T02:09:16+00:00",
-  "count": 230,
+  "generated_at": "2026-12-08T07:12:00+00:00",
+  "count": 233,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -2826,6 +2826,42 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-12-08T02:09:16+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/phasecraft-wins-proqure-algorithm-v-2026-12/",
+      "title": "Phasecraft secures six partnerships with ProQure contract winners",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-08T07:11:47+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/compound-driving-physical-ai-2026-12/",
+      "title": "Compound semis driving Physical AI",
+      "image_count": 1,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-08T07:11:52+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/october-semi-sales-up-150-yoy-2026-12/",
+      "title": "October semi sales up 150% YoY",
+      "image_count": 10,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-08T07:12:00+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true
