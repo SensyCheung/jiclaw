@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T23:19:52+00:00",
-  "count": 215,
+  "generated_at": "2026-12-08T00:27:40+00:00",
+  "count": 217,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -49,6 +49,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "b9dabd5d85",
+      "dedup_key": "7bc299276ccf",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1153001",
+      "title": "卡塔尔不去了！荷兰贸易部长改赴华盛顿 力阻美国扩大管制ASML",
+      "title_cn": "卡塔尔不去了！荷兰贸易部长改赴华盛顿 力阻美国扩大管制ASML",
+      "published_at": "2026-12-07T23:23:35.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-08T00:25:43",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "阿斯麦(ASML)",
+      "site": null,
+      "country_region": "荷兰",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "光刻机"
+      ],
+      "occurred_at": "2026-12-07",
+      "sources": [
+        {
+          "post_id": "b9dabd5d85",
+          "url": "https://laoyaoba.com/n/1153001",
+          "title": "卡塔尔不去了！荷兰贸易部长改赴华盛顿 力阻美国扩大管制ASML",
+          "title_cn": "卡塔尔不去了！荷兰贸易部长改赴华盛顿 力阻美国扩大管制ASML",
+          "source": "aijiwei",
+          "published_at": "2026-12-07T23:23:35.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "279c28cb9d",
@@ -166,6 +206,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "ba83fa95a8",
+      "dedup_key": "9386571f678e",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
+      "title": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
+      "title_cn": "英伟达因担忧芯片走私问题叫停部分超微电脑订单",
+      "published_at": "2026-12-07T23:23:35.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-08T00:12:11",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA), 超微电脑(Super Micro Computer)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-07",
+      "sources": [
+        {
+          "post_id": "ba83fa95a8",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
+          "title": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
+          "title_cn": "英伟达因担忧芯片走私问题叫停部分超微电脑订单",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+          "published_at": "2026-12-07T23:23:35.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "8bdb43ba47",
@@ -1622,12 +1700,22 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-02T20:59:58.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "4ac8dc072c",
+          "url": "https://laoyaoba.com/n/1153004",
+          "title": "AMD 收购 Robotec.ai 补强机器人仿真技术栈",
+          "title_cn": "AMD 收购 Robotec.ai 补强机器人仿真技术栈",
+          "source": "aijiwei",
+          "published_at": "2026-12-07T23:23:35.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
-        "supply_shortage"
+        "supply_shortage",
+        "mna"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "supply_shortage"
     },
     {
