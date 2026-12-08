@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-08T12:10:52+00:00",
-  "count": 239,
+  "generated_at": "2026-12-08T14:17:14+00:00",
+  "count": 240,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 3,
@@ -2934,6 +2934,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-08T12:10:52+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
+      "title": "Facebook owner Meta abandons use of NDAs for AI data center building",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-08T14:17:14+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
