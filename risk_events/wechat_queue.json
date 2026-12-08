@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-08T21:10:16+00:00",
-  "count": 245,
+  "generated_at": "2026-12-08T23:08:48+00:00",
+  "count": 247,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -3008,6 +3008,30 @@
       "discovered_at": "2026-12-08T21:10:16+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/marvell-is-now-selling-its-own-active-electrical-cables/",
+      "title": "Marvell is Now Selling Its Own Active Electrical Cables",
+      "image_count": 7,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-08T23:08:33+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/resources/products-and-solutions/article/55423896/electronic-design-lees-geek-holiday-gift-picks-for-2026",
+      "title": "Lee’s Geek Holiday Gift Picks for 2026",
+      "image_count": 23,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-08T23:08:48+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
       "auto_publish": true
     }
   ]

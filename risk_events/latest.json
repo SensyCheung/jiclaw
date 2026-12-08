@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T22:18:03+00:00",
-  "count": 228,
+  "generated_at": "2026-12-08T23:16:53+00:00",
+  "count": 229,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -139,6 +139,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "719c00c194",
+      "dedup_key": "3a112735869e",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1153664",
+      "title": "紫光国微：收购瑞能半导体100%股权处于交易所问询审核阶段",
+      "title_cn": "紫光国微：收购瑞能半导体100%股权处于交易所问询审核阶段",
+      "published_at": "2026-12-08T17:16:45.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-08T23:16:50",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "market",
+      "entity": "紫光国微(Unigroup Guoxin Microelectronics), 瑞能半导体(WeEn Semiconductors)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-08",
+      "sources": [
+        {
+          "post_id": "719c00c194",
+          "url": "https://laoyaoba.com/n/1153664",
+          "title": "紫光国微：收购瑞能半导体100%股权处于交易所问询审核阶段",
+          "title_cn": "紫光国微：收购瑞能半导体100%股权处于交易所问询审核阶段",
+          "source": "aijiwei",
+          "published_at": "2026-12-08T17:16:45.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "155448fd0e",
