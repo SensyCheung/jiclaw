@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T21:19:17+00:00",
-  "count": 225,
+  "generated_at": "2026-12-08T22:18:03+00:00",
+  "count": 228,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,46 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "771e426930",
+      "dedup_key": "378a0d62489e",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+      "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
+      "title_cn": "中国电子企业首席执行官因涉嫌与 Megaspeed 合作资助走私 NVIDIA 芯片被起诉",
+      "published_at": "2026-12-08T21:29:59.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-08T22:10:00",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA, Supermicro",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-08",
+      "sources": [
+        {
+          "post_id": "771e426930",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+          "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
+          "title_cn": "中国电子企业首席执行官因涉嫌与 Megaspeed 合作资助走私 NVIDIA 芯片被起诉",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-08T21:29:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
     {
       "post_id": "5c1b95303b",
       "dedup_key": "963777f36e3d",
@@ -58,6 +98,47 @@
       ],
       "source_count": 2,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "31e35f207a",
+      "dedup_key": "01773b73923c",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/articles/nvidia-investigations-complete-guide",
+      "title": "The Nvidia Investigations: A Complete Guide",
+      "title_cn": "英伟达调查全指南",
+      "published_at": "2026-12-08T21:39:33.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-08T22:10:21",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA), 超微电脑(Supermicro), Megaspeed",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "GPU",
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-08",
+      "sources": [
+        {
+          "post_id": "31e35f207a",
+          "url": "https://www.theinformation.com/articles/nvidia-investigations-complete-guide",
+          "title": "The Nvidia Investigations: A Complete Guide",
+          "title_cn": "英伟达调查全指南",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-08T21:39:33.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "155448fd0e",
@@ -2101,6 +2182,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "e8c0c9f21f",
+      "dedup_key": "a3648f62ed60",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/doj-files-new-indictment-super-micro-co-founder-megaspeed-executive",
+      "title": "DOJ Files New Indictment Against Super Micro Co-Founder and Megaspeed Executive",
+      "title_cn": "美国司法部对超微电脑联合创始人及 Megaspeed 高管提起新指控",
+      "published_at": "2026-12-08T22:01:41.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-08T22:10:17",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "超微电脑(Super Micro), Megaspeed",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "e8c0c9f21f",
+          "url": "https://www.theinformation.com/briefings/doj-files-new-indictment-super-micro-co-founder-megaspeed-executive",
+          "title": "DOJ Files New Indictment Against Super Micro Co-Founder and Megaspeed Executive",
+          "title_cn": "美国司法部对超微电脑联合创始人及 Megaspeed 高管提起新指控",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-08T22:01:41.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "fdbbd99f1e",
