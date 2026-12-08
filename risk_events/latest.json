@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T11:17:37+00:00",
-  "count": 220,
+  "generated_at": "2026-12-08T12:19:30+00:00",
+  "count": 221,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -58,6 +58,44 @@
       ],
       "source_count": 2,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "155448fd0e",
+      "dedup_key": "f0c9b7ab0f38",
+      "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+      "url": "http://www.businesswire.com/news/home/20261208671613/en/D-Wave-Announces-Agreement-to-Acquire-Davidson-Technologies-Inc./?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+      "title": "D-Wave Announces Agreement to Acquire Davidson Technologies, Inc.",
+      "title_cn": "D-Wave 宣布达成收购 Davidson Technologies, Inc. 的协议",
+      "published_at": "2026-12-08T11:59:59.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-08T12:10:13",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "financial",
+      "entity": "D-Wave Quantum Inc., Davidson Technologies, Inc.",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-08",
+      "sources": [
+        {
+          "post_id": "155448fd0e",
+          "url": "http://www.businesswire.com/news/home/20261208671613/en/D-Wave-Announces-Agreement-to-Acquire-Davidson-Technologies-Inc./?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+          "title": "D-Wave Announces Agreement to Acquire Davidson Technologies, Inc.",
+          "title_cn": "D-Wave 宣布达成收购 Davidson Technologies, Inc. 的协议",
+          "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+          "published_at": "2026-12-08T11:59:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "fcb054b64e",
