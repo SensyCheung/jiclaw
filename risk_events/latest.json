@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T07:19:45+00:00",
+  "generated_at": "2026-12-09T08:19:08+00:00",
   "count": 238,
   "feed": {
     "max_age_days": 90,
@@ -115,7 +115,7 @@
       "event_type": "mna",
       "hazard_class": "market",
       "entity": "三星电子(Samsung Electronics), Modexus Solutions",
-      "site": null,
+      "site": "美国",
       "country_region": "美国",
       "lat": null,
       "lon": null,
@@ -131,12 +131,30 @@
           "source": "https://rss.etnews.com/06.xml",
           "published_at": "2026-12-08T23:12:03.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "bda76bd8fd",
+          "url": "https://www.etnews.com/20261209000179",
+          "title": "[삼성전자, 모덱서스 인수] 칩보다 뜨거운 '열' 전쟁…글로벌 전자·공조 공룡, AI 냉각 쟁탈전",
+          "title_cn": "[三星电子收购Modexus] 比芯片更火热的“热”战……全球电子与空调巨头争夺AI冷却市场",
+          "source": "https://rss.etnews.com/06.xml",
+          "published_at": "2026-12-09T06:59:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "e5590c9112",
+          "url": "https://www.etnews.com/20261209000357",
+          "title": "삼성전자, 美 냉각기업 모덱서스 19조원에 인수…AIDC 냉각 사업에 '통 큰 투자'",
+          "title_cn": "三星电子以19万亿韩元收购美国制冷企业Modexus……对AIDC制冷业务进行“大手笔投资”",
+          "source": "https://rss.etnews.com/06.xml",
+          "published_at": "2026-12-09T05:56:38.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "mna"
       ],
-      "source_count": 1,
+      "source_count": 3,
       "primary_event_type": "mna"
     },
     {
