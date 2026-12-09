@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-09T16:09:38+00:00",
-  "count": 266,
+  "generated_at": "2026-12-09T17:11:00+00:00",
+  "count": 269,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -3260,6 +3260,42 @@
       "discovered_at": "2026-12-09T16:09:38+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/embedded/video/55424077/electronic-design-tiered-ssd-storage-in-a-single-device",
+      "title": "Tiered SSD Storage in a Single Device",
+      "image_count": 5,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-09T17:10:44+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/elektra-after-party-in-picture-form-gallery-2026-12/",
+      "title": "Elektra After-Party in picture form – Gallery",
+      "image_count": 19,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-09T17:10:55+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/elektra-reception-in-picture-form-gallery-2026-12/",
+      "title": "Elektra Reception in picture form – Gallery",
+      "image_count": 33,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-09T17:11:00+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
       "auto_publish": true
     }
   ]
