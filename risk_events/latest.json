@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:21:08+00:00",
-  "count": 244,
+  "generated_at": "2026-12-09T22:22:13+00:00",
+  "count": 247,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -100,6 +100,46 @@
       ],
       "primary_event_type": "export_control",
       "source_count": 2
+    },
+    {
+      "post_id": "3140405348",
+      "dedup_key": "bc139ab61603",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
+      "title": "ASML warns of ‘unintended consequences’ if US passes tighter export controls — Dutch officials vow ‘whatever it takes’ to kill US-proposed DUV and servicing bans",
+      "title_cn": "ASML 警告若美国通过更严格的出口管制将产生“意想不到的后果”——荷兰官员誓言将“不惜一切代价”阻止美国提议的 DUV 及售后服务禁令",
+      "published_at": "2026-12-09T21:59:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-09T22:09:05",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "ASML",
+      "site": null,
+      "country_region": "荷兰",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "成熟制程"
+      ],
+      "occurred_at": "2026-12-09",
+      "sources": [
+        {
+          "post_id": "3140405348",
+          "url": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
+          "title": "ASML warns of ‘unintended consequences’ if US passes tighter export controls — Dutch officials vow ‘whatever it takes’ to kill US-proposed DUV and servicing bans",
+          "title_cn": "ASML 警告若美国通过更严格的出口管制将产生“意想不到的后果”——荷兰官员誓言将“不惜一切代价”阻止美国提议的 DUV 及售后服务禁令",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-09T21:59:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "1d861fed15",
@@ -300,6 +340,44 @@
           "title_cn": "【产业资本快讯】AMD收购机器人仿真技术商Robotec.ai 布局数字孪生赛道",
           "source": "aijiwei",
           "published_at": "2026-12-09T04:48:36.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
+    },
+    {
+      "post_id": "075495ab14",
+      "dedup_key": "2350197c0b2f",
+      "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+      "url": "http://www.businesswire.com/news/home/20261208616654/en/Cohu-Acquires-Oasis-Materials-Expanding-Thermal-Portfolio-and-Securing-Critical-Heater-Supply-for-HPC-Test-Platforms/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+      "title": "Cohu Acquires Oasis Materials, Expanding Thermal Portfolio and Securing Critical Heater Supply for HPC Test Platforms",
+      "title_cn": "Cohu 收购 Oasis Materials，扩展热管理产品组合并确保高性能计算测试平台关键加热器供应",
+      "published_at": "2026-12-09T21:14:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-09T22:08:36",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "market",
+      "entity": "Cohu, Inc., Oasis Materials Company LLC",
+      "site": "加利福尼亚州波威市",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.0,
+      "affected_products": [],
+      "occurred_at": "2026-12-09",
+      "sources": [
+        {
+          "post_id": "075495ab14",
+          "url": "http://www.businesswire.com/news/home/20261208616654/en/Cohu-Acquires-Oasis-Materials-Expanding-Thermal-Portfolio-and-Securing-Critical-Heater-Supply-for-HPC-Test-Platforms/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+          "title": "Cohu Acquires Oasis Materials, Expanding Thermal Portfolio and Securing Critical Heater Supply for HPC Test Platforms",
+          "title_cn": "Cohu 收购 Oasis Materials，扩展热管理产品组合并确保高性能计算测试平台关键加热器供应",
+          "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+          "published_at": "2026-12-09T21:14:58.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
@@ -2419,6 +2497,44 @@
         "earnings"
       ],
       "source_count": 2,
+      "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "8368c57bf5",
+      "dedup_key": "aac18d2cdf10",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
+      "title": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized",
+      "title_cn": "Nvidia承认未遵循个人关系披露政策，Jay Puri与超微电脑高管婚姻受审视",
+      "published_at": "2026-12-09T21:29:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-09T22:09:11",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "Nvidia",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "8368c57bf5",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
+          "title": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized",
+          "title_cn": "Nvidia承认未遵循个人关系披露政策，Jay Puri与超微电脑高管婚姻受审视",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-09T21:29:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
       "primary_event_type": "earnings"
     },
     {
