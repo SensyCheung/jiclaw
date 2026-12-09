@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T13:17:26+00:00",
-  "count": 241,
+  "generated_at": "2026-12-09T15:19:29+00:00",
+  "count": 243,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -2550,6 +2550,84 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "aeaeaaf77d",
+      "dedup_key": "e94adfa75752",
+      "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+      "url": "https://seekingalpha.com/article/4976197-nebius-a-conveyor-belt-of-bad-news?source=feed",
+      "title": "Nebius: A Conveyor Belt Of Bad News",
+      "title_cn": "Nebius：坏消息的传送带",
+      "published_at": "2026-12-09T11:54:22.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-09T15:10:08",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "Nebius Group N.V.",
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "aeaeaaf77d",
+          "url": "https://seekingalpha.com/article/4976197-nebius-a-conveyor-belt-of-bad-news?source=feed",
+          "title": "Nebius: A Conveyor Belt Of Bad News",
+          "title_cn": "Nebius：坏消息的传送带",
+          "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+          "published_at": "2026-12-09T11:54:22.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "0c8292036b",
+      "dedup_key": "2db13d7572e8",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1154145",
+      "title": "NAND现货价格两周下跌约20% 手机、PC需求转弱促厂商抛售库存",
+      "title_cn": "NAND现货价格两周下跌约20% 手机、PC需求转弱促厂商抛售库存",
+      "published_at": "2026-12-09T14:57:11.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-09T15:19:21",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": null,
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "NAND"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "0c8292036b",
+          "url": "https://laoyaoba.com/n/1154145",
+          "title": "NAND现货价格两周下跌约20% 手机、PC需求转弱促厂商抛售库存",
+          "title_cn": "NAND现货价格两周下跌约20% 手机、PC需求转弱促厂商抛售库存",
+          "source": "aijiwei",
+          "published_at": "2026-12-09T14:57:11.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "06299e9a40",

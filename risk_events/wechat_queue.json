@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-09T14:09:31+00:00",
-  "count": 261,
+  "generated_at": "2026-12-09T15:09:01+00:00",
+  "count": 263,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -3200,6 +3200,30 @@
       "discovered_at": "2026-12-09T14:09:31+00:00",
       "profile_id": "semiwiki",
       "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/anthropic-2026-12/",
+      "title": "Anthropic & Garbage",
+      "image_count": 12,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-09T15:08:55+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/elektra-winners-in-picture-form-gallery-2026-12/",
+      "title": "Elektra Winners in picture form – Gallery",
+      "image_count": 17,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-09T15:09:01+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
       "auto_publish": true
     }
   ]
