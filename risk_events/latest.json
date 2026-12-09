@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T16:18:19+00:00",
+  "generated_at": "2026-12-09T19:21:08+00:00",
   "count": 244,
   "feed": {
     "max_age_days": 90,
@@ -363,7 +363,7 @@
       "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": null,
-      "site": null,
+      "site": "美国",
       "country_region": "中国",
       "lat": null,
       "lon": null,
@@ -399,12 +399,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-09T09:14:57.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "d30061b19e",
+          "url": "https://www.theinformation.com/briefings/export-control-bill-restrict-chinese-remote-access-u-s-based-compute",
+          "title": "Export Control Bill Would Restrict Chinese Remote Access to U.S.-Based Compute",
+          "title_cn": "出口管制法案草案拟限制中国远程访问美国算力资源",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-09T18:22:07.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "export_control"
     },
     {
