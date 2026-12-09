@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T12:23:30+00:00",
-  "count": 240,
+  "generated_at": "2026-12-09T13:17:26+00:00",
+  "count": 241,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10234,6 +10234,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "935c8eca5f",
+      "dedup_key": "6b82e9958f81",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1153966",
+      "title": "三星在东得克萨斯州遭遇 SIM IP 触觉技术专利诉讼",
+      "title_cn": "三星在东得克萨斯州遭遇 SIM IP 触觉技术专利诉讼",
+      "published_at": "2026-12-09T10:17:14.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-09T13:17:22",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "三星(Samsung)",
+      "site": "东得克萨斯州",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "935c8eca5f",
+          "url": "https://laoyaoba.com/n/1153966",
+          "title": "三星在东得克萨斯州遭遇 SIM IP 触觉技术专利诉讼",
+          "title_cn": "三星在东得克萨斯州遭遇 SIM IP 触觉技术专利诉讼",
+          "source": "aijiwei",
+          "published_at": "2026-12-09T10:17:14.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "6eca18cd0f",
