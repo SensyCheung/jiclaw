@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-09T01:08:30+00:00",
-  "count": 248,
+  "generated_at": "2026-12-09T02:08:57+00:00",
+  "count": 249,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -3042,6 +3042,18 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-12-09T01:08:30+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-smartphone-vendors-in-q3-2026-12/",
+      "title": "Top Ten Smartphone Vendors In Q3",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-09T02:08:57+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true
