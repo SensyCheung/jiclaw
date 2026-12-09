@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T11:20:25+00:00",
-  "count": 239,
+  "generated_at": "2026-12-09T12:23:30+00:00",
+  "count": 240,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -8802,6 +8802,47 @@
           "source": "aijiwei",
           "published_at": "2026-12-08T14:19:18.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "e04087f0b7",
+      "dedup_key": "5f34c0e8ab59",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
+      "title": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
+      "title_cn": "报道称，卷入英伟达芯片走私丑闻的多名Megaspeed员工向中国情报部门汇报",
+      "published_at": "2026-12-09T11:59:58.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-09T12:12:09",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Megaspeed,英伟达(Nvidia)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip",
+        "GPU"
+      ],
+      "occurred_at": "2025-10",
+      "sources": [
+        {
+          "post_id": "e04087f0b7",
+          "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
+          "title": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
+          "title_cn": "报道称，卷入英伟达芯片走私丑闻的多名Megaspeed员工向中国情报部门汇报",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-09T11:59:58.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
