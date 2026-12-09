@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T00:22:24+00:00",
-  "count": 234,
+  "generated_at": "2026-12-09T01:18:58+00:00",
+  "count": 235,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -49,6 +49,57 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "65c937baf0",
+      "dedup_key": "1b5b707af3a2",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/doj-case-increases-focus-on-what-nvidia-knew-about-beautiful-boss",
+      "title": "DOJ Case Increases Focus on What Nvidia Knew About ‘Beautiful Boss’",
+      "title_cn": "司法部案件促使各方更加关注 NVIDIA 对“Beautiful Boss”的了解程度",
+      "published_at": "2026-12-09T00:38:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-09T01:10:59",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU",
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-09",
+      "sources": [
+        {
+          "post_id": "65c937baf0",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/doj-case-increases-focus-on-what-nvidia-knew-about-beautiful-boss",
+          "title": "DOJ Case Increases Focus on What Nvidia Knew About ‘Beautiful Boss’",
+          "title_cn": "司法部案件促使各方更加关注 NVIDIA 对“Beautiful Boss”的了解程度",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+          "published_at": "2026-12-09T00:38:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "45d54ad9ad",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing",
+          "title": "New Export Controls Put on Fast Track After Jensen Huang Hearing",
+          "title_cn": "Jensen Huang 听证会后，半导体出口管制被提上加速日程",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+          "published_at": "2026-12-09T00:12:15.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control",
+        "litigation"
+      ],
+      "primary_event_type": "export_control",
+      "source_count": 2
     },
     {
       "post_id": "1d861fed15",
