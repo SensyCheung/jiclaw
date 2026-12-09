@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-09T22:08:44+00:00",
-  "count": 272,
+  "generated_at": "2026-12-09T23:08:58+00:00",
+  "count": 274,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 3,
@@ -3330,6 +3330,30 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-09T22:08:44+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/eda/thermal-management/article/55424249/adeia-11-myths-about-direct-to-chip-cooling",
+      "title": "11 Myths About Direct-to-Chip Cooling",
+      "image_count": 5,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-09T23:08:30+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
+      "title": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-09T23:08:58+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true

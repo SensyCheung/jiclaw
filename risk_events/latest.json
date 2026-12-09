@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T22:22:13+00:00",
+  "generated_at": "2026-12-09T23:17:32+00:00",
   "count": 247,
   "feed": {
     "max_age_days": 90,
@@ -64,7 +64,7 @@
       "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": "NVIDIA",
-      "site": null,
+      "site": "中国台湾",
       "country_region": "美国",
       "lat": null,
       "lon": null,
@@ -92,6 +92,24 @@
           "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
           "published_at": "2026-12-09T00:12:15.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "cebd609d30",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+          "title": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+          "title_cn": "Nvidia 警告称涉及单一客户及中国台湾的罚款可能产生“实质性”影响",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+          "published_at": "2026-12-09T21:44:30.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "fc1e357517",
+          "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+          "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+          "title_cn": "Nvidia 称在延期提交的财务文件中披露收到关于 Megaspeed 的传票",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-09T22:29:10.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -99,7 +117,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 2
+      "source_count": 4
     },
     {
       "post_id": "3140405348",
@@ -7778,13 +7796,22 @@
           "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
           "published_at": "2026-11-21T16:59:55.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "0f3d7e7232",
+          "url": "https://www.theinformation.com/briefings/jensen-huang-takes-pay-cut-nvidia-execs-get-additional-compensation",
+          "title": "Jensen Huang Takes a Pay Cut, Other Nvidia Execs Get Additional Compensation",
+          "title_cn": "黄仁勋降薪，其他英伟达高管获得额外薪酬",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-09T22:47:40.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "litigation",
         "earnings"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "litigation"
     },
     {
