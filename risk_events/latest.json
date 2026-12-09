@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T08:19:08+00:00",
+  "generated_at": "2026-12-09T09:20:29+00:00",
   "count": 238,
   "feed": {
     "max_age_days": 90,
@@ -314,12 +314,21 @@
           "source": "https://www.ft.com/semiconductors?format=rss",
           "published_at": "2026-12-08T04:59:59.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "66b58d6867",
+          "url": "https://laoyaoba.com/n/1153884",
+          "title": "锁定芯片、设备和算力！美国2027财年NDAA释放管制新信号",
+          "title_cn": "锁定芯片、设备和算力！美国2027财年NDAA释放管制新信号",
+          "source": "aijiwei",
+          "published_at": "2026-12-09T09:14:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
@@ -1956,6 +1965,15 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-08T20:59:59.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "2304c44e81",
+          "url": "https://seekingalpha.com/article/4975983-nvidia-10-q-delay-wash-out?source=feed",
+          "title": "Nvidia: 10-Q Delay Wash Out",
+          "title_cn": "英伟达：10-Q 延迟 filing 带来的影响",
+          "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+          "published_at": "2026-12-09T01:00:06.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -1964,7 +1982,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 8
+      "source_count": 9
     },
     {
       "post_id": "bac23ddd7c",
@@ -2216,12 +2234,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-02T03:18:15.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "f7f683fbd0",
+          "url": "https://laoyaoba.com/n/1153863",
+          "title": "三星晶圆代工连续四年亏损几成定局 泰勒厂折旧加重2027年获利压力",
+          "title_cn": "三星晶圆代工连续四年亏损几成定局，泰勒厂折旧加重2027年获利压力",
+          "source": "aijiwei",
+          "published_at": "2026-12-09T08:53:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "earnings"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "earnings"
     },
     {
