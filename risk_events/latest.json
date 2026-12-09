@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T01:18:58+00:00",
-  "count": 235,
+  "generated_at": "2026-12-09T05:20:05+00:00",
+  "count": 236,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -130,6 +130,44 @@
           "title_cn": "[2报]三星电子，以145亿美元收购美国“Modexus Solutions”100%股权",
           "source": "https://rss.etnews.com/06.xml",
           "published_at": "2026-12-08T23:12:03.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
+    },
+    {
+      "post_id": "ceda6cd84b",
+      "dedup_key": "469081b3aaf9",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1153778",
+      "title": "【产业资本快讯】AMD收购机器人仿真技术商Robotec.ai 布局数字孪生赛道",
+      "title_cn": "【产业资本快讯】AMD收购机器人仿真技术商Robotec.ai 布局数字孪生赛道",
+      "published_at": "2026-12-09T04:48:36.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-09T05:19:46",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "other",
+      "entity": "AMD",
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.1,
+      "affected_products": [],
+      "occurred_at": "2026-12-09",
+      "sources": [
+        {
+          "post_id": "ceda6cd84b",
+          "url": "https://laoyaoba.com/n/1153778",
+          "title": "【产业资本快讯】AMD收购机器人仿真技术商Robotec.ai 布局数字孪生赛道",
+          "title_cn": "【产业资本快讯】AMD收购机器人仿真技术商Robotec.ai 布局数字孪生赛道",
+          "source": "aijiwei",
+          "published_at": "2026-12-09T04:48:36.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
