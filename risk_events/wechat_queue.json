@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-10T14:09:17+00:00",
-  "count": 284,
+  "generated_at": "2026-12-10T15:08:51+00:00",
+  "count": 286,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -3474,6 +3474,30 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-12-10T14:09:17+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/power/video/55424342/electronic-design-empowering-bms-with-texas-instruments-electrochemical-impedance-spectroscopy",
+      "title": "Electrochemical Impedance Spectroscopy Deepens BMS Insight",
+      "image_count": 5,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-10T15:08:38+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-tech-titan-who-had-a-french-restaurant-2026-12/",
+      "title": "Fable: The Tech Tycoon’s French Restaurant",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-10T15:08:51+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true
