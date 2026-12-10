@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T04:18:12+00:00",
+  "generated_at": "2026-12-10T06:20:57+00:00",
   "count": 248,
   "feed": {
     "max_age_days": 90,
@@ -2207,6 +2207,55 @@
       "source_count": 9
     },
     {
+      "post_id": "94d2ce37d3",
+      "dedup_key": "98d299873bbe",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+      "title": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
+      "title_cn": "美国国会正逐步推进针对中国 AI 芯片的更严厉限制措施",
+      "published_at": "2026-12-04T00:55:39.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-04T03:13:47",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "94d2ce37d3",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+          "title": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
+          "title_cn": "美国国会正逐步推进针对中国 AI 芯片的更严厉限制措施",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+          "published_at": "2026-12-04T00:55:39.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "66afa01fb6",
+          "url": "https://laoyaoba.com/n/1154346",
+          "title": "集微时评｜美国国会四项涉华半导体和AI管制法案有哪些关注点？",
+          "title_cn": "集微时评｜美国国会四项涉华半导体和AI管制法案有哪些关注点？",
+          "source": "aijiwei",
+          "published_at": "2026-12-10T06:06:51.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 2,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "bac23ddd7c",
       "dedup_key": "189ed57f276b",
       "source": "https://www.trendforce.com/feed/Semiconductors.html",
@@ -2345,46 +2394,6 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
-    },
-    {
-      "post_id": "94d2ce37d3",
-      "dedup_key": "98d299873bbe",
-      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
-      "title": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
-      "title_cn": "美国国会正逐步推进针对中国 AI 芯片的更严厉限制措施",
-      "published_at": "2026-12-04T00:55:39.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-04T03:13:47",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": null,
-      "site": null,
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.7,
-      "affected_products": [
-        "AI chip"
-      ],
-      "occurred_at": "2026-12",
-      "sources": [
-        {
-          "post_id": "94d2ce37d3",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
-          "title": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
-          "title_cn": "美国国会正逐步推进针对中国 AI 芯片的更严厉限制措施",
-          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
-          "published_at": "2026-12-04T00:55:39.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 1,
-      "primary_event_type": "export_control"
     },
     {
       "post_id": "27c346d766",
