@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T06:20:57+00:00",
-  "count": 248,
+  "generated_at": "2026-12-10T10:21:12+00:00",
+  "count": 249,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -8973,6 +8973,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "other"
+    },
+    {
+      "post_id": "01509c3a06",
+      "dedup_key": "63b190cd092d",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1154439",
+      "title": "集微咨询发布《2026年电子树脂行业研究报告》，解码AI算力驱动下的国产替代新机遇",
+      "title_cn": "集微咨询发布《2026年电子树脂行业研究报告》，解码AI算力驱动下的国产替代新机遇",
+      "published_at": "2026-12-10T08:18:07.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-10T10:20:26",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "natural",
+      "entity": "英伟达(NVIDIA)",
+      "site": "朱拜勒工业区",
+      "country_region": "沙特阿拉伯",
+      "lat": 27.0117,
+      "lon": 49.6583,
+      "severity": 0.7,
+      "affected_products": [
+        "AI服务器"
+      ],
+      "occurred_at": "2026-04",
+      "sources": [
+        {
+          "post_id": "01509c3a06",
+          "url": "https://laoyaoba.com/n/1154439",
+          "title": "集微咨询发布《2026年电子树脂行业研究报告》，解码AI算力驱动下的国产替代新机遇",
+          "title_cn": "集微咨询发布《2026年电子树脂行业研究报告》，解码AI算力驱动下的国产替代新机遇",
+          "source": "aijiwei",
+          "published_at": "2026-12-10T08:18:07.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "8a429aeabf",
