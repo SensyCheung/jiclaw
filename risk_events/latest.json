@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T15:31:22+00:00",
-  "count": 253,
+  "generated_at": "2026-12-10T16:27:44+00:00",
+  "count": 254,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -90,6 +90,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "8c9f9b4eb4",
+      "dedup_key": "7aa43586eaef",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
+      "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
+      "title_cn": "1.07亿美元诉讼称Anthropic CEO Dario Amodei承认授权使用通过种子下载的音乐来训练AI",
+      "published_at": "2026-12-10T14:20:41.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-10T16:12:35",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Anthropic",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12-10",
+      "sources": [
+        {
+          "post_id": "8c9f9b4eb4",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
+          "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
+          "title_cn": "1.07亿美元诉讼称Anthropic CEO Dario Amodei承认授权使用通过种子下载的音乐来训练AI",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-10T14:20:41.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "65c937baf0",
