@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T19:19:45+00:00",
+  "generated_at": "2026-12-10T20:16:03+00:00",
   "count": 256,
   "feed": {
     "max_age_days": 90,
@@ -123,12 +123,21 @@
           "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
           "published_at": "2026-12-10T18:44:57.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "fedf994e30",
+          "url": "https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling",
+          "title": "Nvidia Proposes Major Business Model Change to Keep Lid on Chip Smuggling",
+          "title_cn": "NVIDIA 提议重大商业模式变更以遏制芯片走私",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-10T19:39:49.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
