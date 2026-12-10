@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T11:23:48+00:00",
+  "generated_at": "2026-12-10T12:19:48+00:00",
   "count": 250,
   "feed": {
     "max_age_days": 90,
@@ -4217,6 +4217,66 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "1f2a9a5965",
+      "dedup_key": "b934397c0cec",
+      "source": "aijiwei",
+      "url": "http://www.semi-insights.com/s/bdt/15/51175.shtml",
+      "title": "美国加强出口管制 外媒：台积电、三星暂停部分对华芯片出货",
+      "title_cn": "海外算力管制再升级，东方算芯以全国产供应链构筑算力安全底座",
+      "published_at": "2026-11-19T23:18:10.000Z",
+      "llm": "zhipu:GLM-4.7-Flash",
+      "ingested_at": "2026-11-20T00:17:29",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美国商务部工业与安全局(BIS)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "Processor",
+        "Consumer Electronics",
+        "Smartphones"
+      ],
+      "occurred_at": "2026-11-19",
+      "sources": [
+        {
+          "post_id": "1f2a9a5965",
+          "url": "https://laoyaoba.com/n/1143804",
+          "title": "美国加强出口管制 外媒：台积电、三星暂停部分对华芯片出货",
+          "title_cn": "美国加强出口管制 外媒：台积电、三星暂停部分对华芯片出货",
+          "source": "aijiwei",
+          "published_at": "2026-11-19T23:18:10.000Z",
+          "llm": "zhipu:GLM-4.7-Flash"
+        },
+        {
+          "post_id": "0471a5b711",
+          "url": "http://www.semi-insights.com/s/bdt/15/51175.shtml",
+          "title": "海外算力管制再升级，东方算芯以全国产供应链构筑算力安全底座",
+          "title_cn": "海外算力管制再升级，东方算芯以全国产供应链构筑算力安全底座",
+          "source": "semi-insights",
+          "published_at": "2026-11-26T04:56:38.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "9d6a7cc0df",
+          "url": "https://laoyaoba.com/n/1154002",
+          "title": "算力“云闸”落下、集采门槛抬升，谁能接住国产替代的“泼天富贵”？",
+          "title_cn": "算力“云闸”落下、集采门槛抬升，谁能接住国产替代的“泼天富贵”？",
+          "source": "aijiwei",
+          "published_at": "2026-12-10T01:19:38.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 3,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "95dad0d19d",
       "dedup_key": "d9a8048da430",
       "source": "semi-insights",
@@ -4294,57 +4354,6 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
-    },
-    {
-      "post_id": "1f2a9a5965",
-      "dedup_key": "b934397c0cec",
-      "source": "aijiwei",
-      "url": "http://www.semi-insights.com/s/bdt/15/51175.shtml",
-      "title": "美国加强出口管制 外媒：台积电、三星暂停部分对华芯片出货",
-      "title_cn": "海外算力管制再升级，东方算芯以全国产供应链构筑算力安全底座",
-      "published_at": "2026-11-19T23:18:10.000Z",
-      "llm": "zhipu:GLM-4.7-Flash",
-      "ingested_at": "2026-11-20T00:17:29",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "美国商务部工业与安全局(BIS)",
-      "site": "美国",
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.5,
-      "affected_products": [
-        "Processor",
-        "Consumer Electronics",
-        "Smartphones"
-      ],
-      "occurred_at": "2026-11-19",
-      "sources": [
-        {
-          "post_id": "1f2a9a5965",
-          "url": "https://laoyaoba.com/n/1143804",
-          "title": "美国加强出口管制 外媒：台积电、三星暂停部分对华芯片出货",
-          "title_cn": "美国加强出口管制 外媒：台积电、三星暂停部分对华芯片出货",
-          "source": "aijiwei",
-          "published_at": "2026-11-19T23:18:10.000Z",
-          "llm": "zhipu:GLM-4.7-Flash"
-        },
-        {
-          "post_id": "0471a5b711",
-          "url": "http://www.semi-insights.com/s/bdt/15/51175.shtml",
-          "title": "海外算力管制再升级，东方算芯以全国产供应链构筑算力安全底座",
-          "title_cn": "海外算力管制再升级，东方算芯以全国产供应链构筑算力安全底座",
-          "source": "semi-insights",
-          "published_at": "2026-11-26T04:56:38.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 2,
-      "primary_event_type": "export_control"
     },
     {
       "post_id": "2d6f3fd44f",
