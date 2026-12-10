@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T12:19:48+00:00",
-  "count": 250,
+  "generated_at": "2026-12-10T14:22:47+00:00",
+  "count": 252,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -437,6 +437,46 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-08T21:29:59.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "a59a7e0cde",
+      "dedup_key": "d1c10627a3e2",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute",
+      "title": "Congress Moves to Cut Off Chinese Access to U.S.-Based AI Compute",
+      "title_cn": "美国国会采取行动切断中国对美国本土AI算力的访问",
+      "published_at": "2026-12-10T14:00:56.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-10T14:10:40",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美国国会(U.S. Congress)",
+      "site": "华盛顿",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-08",
+      "sources": [
+        {
+          "post_id": "a59a7e0cde",
+          "url": "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute",
+          "title": "Congress Moves to Cut Off Chinese Access to U.S.-Based AI Compute",
+          "title_cn": "美国国会采取行动切断中国对美国本土AI算力的访问",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-10T14:00:56.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
         }
       ],
       "event_types": [
@@ -9711,6 +9751,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "692eb54b93",
+      "dedup_key": "9482426a178e",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
+      "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
+      "title_cn": "英伟达走私案举报人称，其在提出出口管制担忧一个月后被超微公司解雇",
+      "published_at": "2026-12-10T13:22:51.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-10T14:10:18",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "超微公司(Supermicro)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "692eb54b93",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
+          "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
+          "title_cn": "英伟达走私案举报人称，其在提出出口管制担忧一个月后被超微公司解雇",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-10T13:22:51.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "012db1f0c2",
