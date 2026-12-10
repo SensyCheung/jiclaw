@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T16:27:44+00:00",
-  "count": 254,
+  "generated_at": "2026-12-10T17:22:35+00:00",
+  "count": 255,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -42,6 +42,47 @@
           "source": "aijiwei",
           "published_at": "2026-12-08T23:21:45.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "c34ad2fa91",
+      "dedup_key": "e10789d555b5",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
+      "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
+      "title_cn": "英伟达警告因向中国台湾客户出货可能面临出口管制罚款",
+      "published_at": "2026-12-10T16:19:14.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-10T17:12:52",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(Nvidia)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "GPU",
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-10",
+      "sources": [
+        {
+          "post_id": "c34ad2fa91",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
+          "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
+          "title_cn": "英伟达警告因向中国台湾客户出货可能面临出口管制罚款",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-10T16:19:14.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
