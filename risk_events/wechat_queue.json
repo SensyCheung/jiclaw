@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-10T09:08:26+00:00",
-  "count": 279,
+  "generated_at": "2026-12-10T11:13:10+00:00",
+  "count": 282,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -3416,6 +3416,42 @@
       "discovered_at": "2026-12-10T09:08:26+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/distribution/digikey-launches-its-annual-digiwish-holiday-giveaway-2026-12/",
+      "title": "DigiKey launches its annual DigiWish Holiday Giveaway",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-10T11:12:07+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/sponsored-content-ai-hardware-growth-and-new-changes-in-component-supply-chains-focus-on-electronica-2026-2026-12/",
+      "title": "Sponsored Content: AI Hardware Growth and New Changes in Component Supply Chains: Focus on electronica 2026",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-10T11:12:14+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/buying-used-pc-hardware-can-save-you-money-amid-rising-prices-heres-how-to-avoid-costly-mistakes",
+      "title": "Buying used PC hardware can save you money amid rising prices — here's how to avoid costly mistakes",
+      "image_count": 4,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-10T11:13:10+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]

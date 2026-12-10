@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T10:21:12+00:00",
-  "count": 249,
+  "generated_at": "2026-12-10T11:23:48+00:00",
+  "count": 250,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -2371,8 +2371,8 @@
       "entity": "Rapidus",
       "site": "日本",
       "country_region": "日本",
-      "lat": null,
-      "lon": null,
+      "lat": 42.8229,
+      "lon": 141.6508,
       "severity": 0.7,
       "affected_products": [
         "2nm"
@@ -2387,12 +2387,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-03T03:11:21.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "3eb7065592",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+          "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+          "title_cn": "Rapidus 联手 NVIDIA 挑战台积电 —— 这家日本背书的初创公司将专注于速度而非产能",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-10T10:59:57.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
         }
       ],
       "event_types": [
         "capacity_disruption"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "capacity_disruption"
     },
     {
@@ -10525,6 +10534,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "f54c404d65",
+      "dedup_key": "ce71cc2b5fa4",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-s-huang-to-be-pressed-by-congress-on-chinese-spying-risks",
+      "title": "Nvidia’s Huang to Be Pressed by Congress on Chinese Spying Risks",
+      "title_cn": "英伟达黄仁勋将因涉华间谍风险面临美国国会质询",
+      "published_at": "2026-12-10T10:59:57.000Z",
+      "llm": "gemini:gemini-3.5-flash",
+      "ingested_at": "2026-12-10T11:20:02",
+      "is_risk_event": true,
+      "event_type": "geopolitical",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(Nvidia)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "f54c404d65",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-s-huang-to-be-pressed-by-congress-on-chinese-spying-risks",
+          "title": "Nvidia’s Huang to Be Pressed by Congress on Chinese Spying Risks",
+          "title_cn": "英伟达黄仁勋将因涉华间谍风险面临美国国会质询",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+          "published_at": "2026-12-10T10:59:57.000Z",
+          "llm": "gemini:gemini-3.5-flash"
+        }
+      ],
+      "event_types": [
+        "geopolitical"
+      ],
+      "source_count": 1,
+      "primary_event_type": "geopolitical"
     },
     {
       "post_id": "8d93d8f57c",
