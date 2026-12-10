@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T22:23:29+00:00",
-  "count": 257,
+  "generated_at": "2026-12-10T23:17:07+00:00",
+  "count": 258,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -176,6 +176,44 @@
         "export_control"
       ],
       "source_count": 2,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "ec4c2c6258",
+      "dedup_key": "7cd29e6a5555",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1154690",
+      "title": "【热点】两大半导体设备项目，落户湖北；",
+      "title_cn": "【热点】两大半导体设备项目，落户湖北；神光光学掩模版石英基板坯片及高精密光学器件加工项目签约落户滁州",
+      "published_at": "2026-12-10T23:07:28.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-10T23:16:52",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "商务部",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-10",
+      "sources": [
+        {
+          "post_id": "ec4c2c6258",
+          "url": "https://laoyaoba.com/n/1154690",
+          "title": "【热点】两大半导体设备项目，落户湖北；",
+          "title_cn": "【热点】两大半导体设备项目，落户湖北；神光光学掩模版石英基板坯片及高精密光学器件加工项目签约落户滁州",
+          "source": "aijiwei",
+          "published_at": "2026-12-10T23:07:28.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
       "primary_event_type": "export_control"
     },
     {
