@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T20:16:03+00:00",
-  "count": 256,
+  "generated_at": "2026-12-10T22:23:29+00:00",
+  "count": 257,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -49,6 +49,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "b96c747829",
+      "dedup_key": "12f0560f48ec",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization",
+      "title": "Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms",
+      "title_cn": "由于足球流媒体公司的投诉，Cloudflare 将从比利时撤除 1.1.1.1 DNS 解析器",
+      "published_at": "2026-12-10T21:29:57.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-10T22:11:11",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Cloudflare",
+      "site": "比利时",
+      "country_region": "比利时",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2027-01-02",
+      "sources": [
+        {
+          "post_id": "b96c747829",
+          "url": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization",
+          "title": "Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms",
+          "title_cn": "由于足球流媒体公司的投诉，Cloudflare 将从比利时撤除 1.1.1.1 DNS 解析器",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-10T21:29:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "c34ad2fa91",
