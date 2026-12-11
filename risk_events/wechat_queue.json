@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-11T11:08:54+00:00",
+  "generated_at": "2026-12-11T12:09:58+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.tomshardware.com/maker-stem/contractor-builds-ethernet-cable-untwisting-machine-after-facing-100-000-cat6-termination-job-modified-milwaukee-hackzall-straightens-cables-in-under-two-seconds",
-      "title": "Contractor turns a Milwaukee Hackzall into a portable Ethernet untwister after facing job requiring 50,000 custom Cat6 cables",
-      "image_count": 3,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-14T14:48:31+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.servethehome.com/amd-launches-epyc-embedded-9006-venice-gets-an-early-start-in-embedded/",
-      "title": "AMD Launches EPYC Embedded 9006: Venice Gets an Early Start in Embedded",
-      "image_count": 9,
-      "site": "servethehome.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-14T19:44:17+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/u-s-treasury-secretary-questions-whether-nvidia-knowingly-sold-ai-gpus-to-shell-companies-says-company-itself-is-responsible-i-think-it-is-important-that-anyone-at-the-company-there-be-held-accountable-for-that",
       "title": "U.S. Treasury Secretary questions whether Nvidia knowingly sold AI GPUs to shell companies, says company itself is responsible",
@@ -3666,6 +3642,30 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-11T11:08:54+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/raytheon-completes-radar-manufacturing-facility-expansion-for-ltamds-2026-12/",
+      "title": "Raytheon completes radar manufacturing facility expansion for LTAMDS",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-11T12:09:35+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/ddr5/testing-memory-speeds-on-the-ryzen-9-9900x-and-ryzen-7-9800x3d-from-jedec-to-8000-mt-s-is-buying-faster-ram-worth-it",
+      "title": "Testing memory speeds on the Ryzen 9 9900X and Ryzen 7 9800X3D – from JEDEC to 8000 MT/s, is buying faster RAM worth it?",
+      "image_count": 34,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-11T12:09:58+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T11:16:59+00:00",
-  "count": 263,
+  "generated_at": "2026-12-11T12:17:54+00:00",
+  "count": 265,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -125,6 +125,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "38948e8c8e",
+      "dedup_key": "c79492d495ea",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1155180",
+      "title": "中国将反制美国芯片和AI限制",
+      "title_cn": "中国将反制美国芯片和AI限制",
+      "published_at": "2026-12-11T11:58:46.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-11T12:17:52",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美国国会",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "GPU",
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-11",
+      "sources": [
+        {
+          "post_id": "38948e8c8e",
+          "url": "https://laoyaoba.com/n/1155180",
+          "title": "中国将反制美国芯片和AI限制",
+          "title_cn": "中国将反制美国芯片和AI限制",
+          "source": "aijiwei",
+          "published_at": "2026-12-11T11:58:46.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "c34ad2fa91",
@@ -2995,6 +3036,47 @@
           "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
           "published_at": "2026-12-09T06:29:58.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "637739b75a",
+      "dedup_key": "1fb0e8d8a879",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
+      "title": "With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online",
+      "title_cn": "随着闪存价格下跌，SSD价格有望更加便宜 —— 现货价格的骤降将与更多产能上线相互碰撞",
+      "published_at": "2026-12-11T11:59:56.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-11T12:09:56",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "SK海力士(SK Hynix), Solidigm",
+      "site": "纽约",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "NAND",
+        "SSD"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "637739b75a",
+          "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
+          "title": "With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online",
+          "title_cn": "随着闪存价格下跌，SSD价格有望更加便宜 —— 现货价格的骤降将与更多产能上线相互碰撞",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-11T11:59:56.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
