@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-10T22:10:38+00:00",
-  "count": 294,
+  "generated_at": "2026-12-11T01:08:52+00:00",
+  "count": 295,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -3596,6 +3596,18 @@
       "discovered_at": "2026-12-10T22:10:38+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/intel-arc-pro-b70-review-fighting-for-workstation-inference/",
+      "title": "Intel Arc Pro B70 Review: Fighting For Workstation Inference",
+      "image_count": 9,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-11T01:08:52+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]
