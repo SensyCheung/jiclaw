@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T18:17:09+00:00",
-  "count": 266,
+  "generated_at": "2026-12-11T20:19:36+00:00",
+  "count": 267,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -159,6 +159,44 @@
           "source": "aijiwei",
           "published_at": "2026-12-11T11:58:46.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "5af545e55d",
+      "dedup_key": "1c21cb0173a6",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+      "title": "US to Impose Export Curbs on Technology for Quantum Computing",
+      "title_cn": "美国将对量子计算技术实施出口管制",
+      "published_at": "2026-12-11T19:31:51.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-11T20:16:24",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-11",
+      "sources": [
+        {
+          "post_id": "5af545e55d",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+          "title": "US to Impose Export Curbs on Technology for Quantum Computing",
+          "title_cn": "美国将对量子计算技术实施出口管制",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+          "published_at": "2026-12-11T19:31:51.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
