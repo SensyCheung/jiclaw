@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T12:17:54+00:00",
+  "generated_at": "2026-12-11T13:18:45+00:00",
   "count": 265,
   "feed": {
     "max_age_days": 90,
@@ -181,11 +181,11 @@
       "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": "英伟达(Nvidia)",
-      "site": null,
+      "site": "美国华盛顿特区",
       "country_region": "美国",
       "lat": null,
       "lon": null,
-      "severity": 0.6,
+      "severity": 0.7,
       "affected_products": [
         "GPU",
         "AI chip"
@@ -209,12 +209,21 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-11T01:00:31.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "9d148cb0de",
+          "url": "https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang",
+          "title": "Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing",
+          "title_cn": "立法者表示在另一次闭门听证会后，黄仁勋不应继续担任英伟达首席执行官",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-11T12:26:56.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
