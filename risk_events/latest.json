@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T15:17:33+00:00",
+  "generated_at": "2026-12-11T18:17:09+00:00",
   "count": 266,
   "feed": {
     "max_age_days": 90,
@@ -218,12 +218,21 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-11T12:26:56.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "5ac9edfd77",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+          "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
+          "title_cn": "英伟达(NVIDIA)将通过向区域云服务商租赁先进 AI 芯片而非直接销售的方式，以打击芯片走私",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-11T17:49:50.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "export_control"
     },
     {

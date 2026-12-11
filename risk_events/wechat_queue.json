@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-11T17:08:19+00:00",
+  "generated_at": "2026-12-11T18:08:33+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,42 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/blogs/ed-eyes-a-glamorous-chinese-spy-2026-11/",
-      "title": "Ed Eyes A Glamorous Chinese Spy",
-      "image_count": 9,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-11-16T04:58:31+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.imec-int.com/en/press/imec-sets-rd-activities-hokkaido-strengthen-japans-next-generation-semiconductor-and",
-      "title": "Imec sets up R&D activities in Hokkaido to strengthen Japan's next-generation semiconductor and photonics ecosystem",
-      "image_count": 14,
-      "site": "imec-int.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-11-16T05:06:12+00:00",
-      "profile_id": "imec",
-      "template": "T3_press_release",
-      "auto_publish": true
-    },
-    {
-      "url": "http://idw-online.de/en/news880960",
-      "title": "SUSTAIN-6G Public Webinar to Explore How Sustainability Can Shape the Design of Future 6G Systems",
-      "image_count": 4,
-      "site": "idw-online.de",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-16T23:14:54+00:00",
-      "profile_id": "research_university",
-      "template": "T9_research_note",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/technologies/embedded/machine-learning/article/55419309/chipagents-why-ai-driven-chip-design-requires-physics-aware-co-optimization",
       "title": "Why AI-Driven Chip Design Requires Physics-Aware Co-Optimization",
@@ -3666,6 +3630,42 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-11T17:08:19+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/sponsored/article/55423228/how-semiconductor-design-choices-enable-humanoid-robots-to-scale",
+      "title": "How Semiconductor Design Choices Enable Humanoid Robots to Scale",
+      "image_count": 6,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-11T18:08:23+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/sponsored/podcast/55422349/podcast-design-more-reliable-humanoid-robot-systems",
+      "title": "Podcast: Design More Reliable Humanoid Robot Systems",
+      "image_count": 6,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-11T18:08:29+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/sponsored/video/55422544/video-design-more-reliable-humanoid-robot-systems",
+      "title": "Video: Design More Reliable Humanoid Robot Systems",
+      "image_count": 4,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-11T18:08:33+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
       "auto_publish": true
