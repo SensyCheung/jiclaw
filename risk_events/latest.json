@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T07:19:32+00:00",
-  "count": 261,
+  "generated_at": "2026-12-11T09:17:56+00:00",
+  "count": 262,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -633,6 +633,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "56d9d06f83",
+      "dedup_key": "b79ffd504c6b",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1155000",
+      "title": "内存市场供需格局生变！TrendForce：NAND Flash现货价格单周暴跌20.46%",
+      "title_cn": "内存市场供需格局生变！TrendForce：NAND Flash现货价格单周暴跌20.46%",
+      "published_at": "2026-12-11T08:50:53.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-11T09:17:11",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": null,
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "NAND",
+        "DRAM"
+      ],
+      "occurred_at": "2026-12-09",
+      "sources": [
+        {
+          "post_id": "56d9d06f83",
+          "url": "https://laoyaoba.com/n/1155000",
+          "title": "内存市场供需格局生变！TrendForce：NAND Flash现货价格单周暴跌20.46%",
+          "title_cn": "内存市场供需格局生变！TrendForce：NAND Flash现货价格单周暴跌20.46%",
+          "source": "aijiwei",
+          "published_at": "2026-12-11T08:50:53.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
     },
     {
       "post_id": "9e08687df6",
