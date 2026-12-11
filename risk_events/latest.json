@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T01:18:54+00:00",
-  "count": 259,
+  "generated_at": "2026-12-11T04:17:19+00:00",
+  "count": 260,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -137,6 +137,47 @@
       ],
       "source_count": 2,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "641355bb4e",
+      "dedup_key": "aaf1496f3406",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1154890",
+      "title": "电科芯片部分募投项目延期至2027年12月",
+      "title_cn": "电科芯片部分募投项目延期至2027年12月",
+      "published_at": "2026-12-11T03:18:35.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-11T04:17:08",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "regulatory",
+      "entity": "电科芯片, 重庆西南集成电路设计有限责任公司, 深圳市瑞晶实业有限公司",
+      "site": "重庆, 深圳",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "通信基站芯片",
+        "电源管理芯片"
+      ],
+      "occurred_at": "2026-12-10",
+      "sources": [
+        {
+          "post_id": "641355bb4e",
+          "url": "https://laoyaoba.com/n/1154890",
+          "title": "电科芯片部分募投项目延期至2027年12月",
+          "title_cn": "电科芯片部分募投项目延期至2027年12月",
+          "source": "aijiwei",
+          "published_at": "2026-12-11T03:18:35.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "2991e9241e",
