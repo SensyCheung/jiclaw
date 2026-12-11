@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-11T18:08:33+00:00",
+  "generated_at": "2026-12-11T21:08:25+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicdesign.com/technologies/embedded/machine-learning/article/55419309/chipagents-why-ai-driven-chip-design-requires-physics-aware-co-optimization",
-      "title": "Why AI-Driven Chip Design Requires Physics-Aware Co-Optimization",
-      "image_count": 7,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-16T23:15:28+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/technologies/embedded/article/55419235/sitime-evolution-of-timekeeping-from-pendulum-clocks-to-mems-oscillators",
       "title": "Evolution of Timekeeping: From Pendulum Clocks to MEMS Oscillators",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-11T18:08:33+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/",
+      "title": "Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget",
+      "image_count": 7,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-11T21:08:25+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]
