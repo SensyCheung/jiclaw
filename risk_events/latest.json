@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T13:18:45+00:00",
-  "count": 265,
+  "generated_at": "2026-12-11T15:17:33+00:00",
+  "count": 266,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -3085,6 +3085,44 @@
           "title_cn": "随着闪存价格下跌，SSD价格有望更加便宜 —— 现货价格的骤降将与更多产能上线相互碰撞",
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-11T11:59:56.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "4bf3469a49",
+      "dedup_key": "db190839b294",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
+      "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection",
+      "title_cn": "由于电网连接存在不确定性，德克萨斯州400兆瓦AI数据中心暂停建设",
+      "published_at": "2026-12-11T14:22:09.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-11T15:09:45",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "Rowan Digital Infrastructure",
+      "site": "天普",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "4bf3469a49",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
+          "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection",
+          "title_cn": "由于电网连接存在不确定性，德克萨斯州400兆瓦AI数据中心暂停建设",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-11T14:22:09.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
