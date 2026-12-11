@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T09:17:56+00:00",
-  "count": 262,
+  "generated_at": "2026-12-11T11:16:59+00:00",
+  "count": 263,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,44 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "106874b433",
+      "dedup_key": "6d695f9458c2",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
+      "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
+      "title_cn": "最热门文章 – Elektra奖得主、台积电工厂、空中客车与东芝",
+      "published_at": "2026-12-11T10:06:33.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-11T11:08:43",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "financial",
+      "entity": "Nscale",
+      "site": "西弗吉尼亚州",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2027-03",
+      "sources": [
+        {
+          "post_id": "106874b433",
+          "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
+          "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
+          "title_cn": "最热门文章 – Elektra奖得主、台积电工厂、空中客车与东芝",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-11T10:06:33.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
     {
       "post_id": "27db783a5a",
       "dedup_key": "7709d399399d",
