@@ -1,8 +1,8 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-11T02:08:52+00:00",
-  "count": 296,
+  "generated_at": "2026-12-11T07:09:01+00:00",
+  "count": 299,
   "config_snapshot": {
     "publish_enabled": true,
     "min_image_count": 4,
@@ -3618,6 +3618,42 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-12-11T02:08:52+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/jensen-huangs-statement-to-us-house-intelligence-committee-2026-12/",
+      "title": "Congressmen dissatisfied with Jensen Huang’s appearance before US House Intelligence Committee",
+      "image_count": 12,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-11T07:08:42+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/50m-boost-for-scaling-inference-lab-2026-12/",
+      "title": "£50m boost for Scaling Inference Lab",
+      "image_count": 12,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-11T07:08:50+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/16000-humanoid-robots-sold-in-q3-2026-12/",
+      "title": "16,000 humanoid robots sold in Q3",
+      "image_count": 12,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-11T07:09:01+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true
