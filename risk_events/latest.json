@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T20:19:36+00:00",
-  "count": 267,
+  "generated_at": "2026-12-11T23:17:12+00:00",
+  "count": 268,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -204,6 +204,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "ef1f111d87",
+      "dedup_key": "efc35c743375",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1155568",
+      "title": "富乐德两项半导体陶瓷基板募投项目延期1年 涉及募资金额5.6亿元",
+      "title_cn": "富乐德两项半导体陶瓷基板募投项目延期1年 涉及募资金额5.6亿元",
+      "published_at": "2026-12-11T16:16:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-11T23:17:09",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "富乐德",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "陶瓷基板"
+      ],
+      "occurred_at": "2026-12-11",
+      "sources": [
+        {
+          "post_id": "ef1f111d87",
+          "url": "https://laoyaoba.com/n/1155568",
+          "title": "富乐德两项半导体陶瓷基板募投项目延期1年 涉及募资金额5.6亿元",
+          "title_cn": "富乐德两项半导体陶瓷基板募投项目延期1年 涉及募资金额5.6亿元",
+          "source": "aijiwei",
+          "published_at": "2026-12-11T16:16:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "c34ad2fa91",
