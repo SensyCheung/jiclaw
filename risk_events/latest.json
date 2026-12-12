@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T06:17:36+00:00",
+  "generated_at": "2026-12-12T08:19:10+00:00",
   "count": 273,
   "feed": {
     "max_age_days": 90,
@@ -159,12 +159,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-11T23:28:34.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "ebf7de30a4",
+          "url": "https://laoyaoba.com/n/1155242",
+          "title": "【头条】机构：Q3晶圆代工厂商Top10总产值增至609亿美元，晶合集成排名第八",
+          "title_cn": "机构：Q3晶圆代工厂商Top10总产值增至609亿美元，晶合集成排名第八",
+          "source": "aijiwei",
+          "published_at": "2026-12-12T07:36:47.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
@@ -3448,7 +3457,7 @@
       "llm": "gemini:gemini-3.1-flash-lite",
       "ingested_at": "2026-12-05T10:08:17",
       "is_risk_event": true,
-      "event_type": "mna",
+      "event_type": "capacity_disruption",
       "hazard_class": "market",
       "entity": "三星电子(Samsung Electronics), Modine Manufacturing",
       "site": null,
@@ -3456,7 +3465,9 @@
       "lat": null,
       "lon": null,
       "severity": 0.5,
-      "affected_products": [],
+      "affected_products": [
+        "NAND"
+      ],
       "occurred_at": "2026-12",
       "sources": [
         {
@@ -3467,13 +3478,23 @@
           "source": "https://rss.etnews.com/06.xml",
           "published_at": "2026-12-05T05:34:17.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "afa3dbd273",
+          "url": "https://www.tweaktown.com/news/115241/samsung-sk-hynix-and-micron-reportedly-reconsider-nand-expansion-plans-as-prices-tumble/index.html",
+          "title": "Samsung, SK hynix, and Micron reportedly reconsider NAND expansion plans as prices tumble",
+          "title_cn": "据报道，由于价格下跌，三星、SK海力士(SK Hynix)和美光科技(Micron)正在重新考虑 NAND 扩产计划",
+          "source": "tweaktown",
+          "published_at": "2026-12-12T02:17:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
+        "capacity_disruption",
         "mna"
       ],
-      "source_count": 1,
-      "primary_event_type": "mna"
+      "primary_event_type": "capacity_disruption",
+      "source_count": 2
     },
     {
       "post_id": "8368c57bf5",
