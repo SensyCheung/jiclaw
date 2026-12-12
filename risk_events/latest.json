@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T08:19:10+00:00",
-  "count": 273,
+  "generated_at": "2026-12-12T11:16:58+00:00",
+  "count": 274,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -180,16 +180,16 @@
       "post_id": "9f283130bb",
       "dedup_key": "5cc487a97711",
       "source": "https://www.theinformation.com/feed",
-      "url": "https://www.theinformation.com/briefings/trump-administration-announces-export-restrictions-quantum-technologies",
+      "url": "https://laoyaoba.com/n/1155658",
       "title": "Trump Administration Announces Export Restrictions on Quantum Technologies",
-      "title_cn": "特朗普政府宣布对量子技术实施出口限制",
+      "title_cn": "美国扩大量子计算与先进半导体出口管制，背面供电软件技术首次纳入",
       "published_at": "2026-12-11T23:12:29.000Z",
       "llm": "gemini:gemini-3.1-flash-lite",
       "ingested_at": "2026-12-12T00:11:24",
       "is_risk_event": true,
       "event_type": "export_control",
       "hazard_class": "regulatory",
-      "entity": "美国商务部(U.S. Commerce Department)",
+      "entity": "美国商务部工业与安全局(BIS)",
       "site": "美国",
       "country_region": "美国",
       "lat": null,
@@ -210,12 +210,21 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-11T23:12:29.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "4c220c5810",
+          "url": "https://laoyaoba.com/n/1155658",
+          "title": "美国扩大量子计算与先进半导体出口管制，背面供电软件技术首次纳入",
+          "title_cn": "美国扩大量子计算与先进半导体出口管制，背面供电软件技术首次纳入",
+          "source": "aijiwei",
+          "published_at": "2026-12-12T10:45:14.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
@@ -3788,6 +3797,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "3cebf42102",
+      "dedup_key": "bd1e266abe59",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1155665",
+      "title": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+      "title_cn": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+      "published_at": "2026-12-12T11:13:14.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-12T11:16:20",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "三星(Samsung), 台积电(TSMC), 特斯拉(Tesla)",
+      "site": "泰勒厂, 奥斯汀厂",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "成熟制程"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "3cebf42102",
+          "url": "https://laoyaoba.com/n/1155665",
+          "title": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+          "title_cn": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+          "source": "aijiwei",
+          "published_at": "2026-12-12T11:13:14.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "06299e9a40",
