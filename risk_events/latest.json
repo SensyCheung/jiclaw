@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T11:16:58+00:00",
+  "generated_at": "2026-12-12T12:17:14+00:00",
   "count": 274,
   "feed": {
     "max_age_days": 90,
@@ -3544,6 +3544,55 @@
       "primary_event_type": "earnings"
     },
     {
+      "post_id": "3cebf42102",
+      "dedup_key": "bd1e266abe59",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1155665",
+      "title": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+      "title_cn": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+      "published_at": "2026-12-12T11:13:14.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-12T11:16:20",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "三星(Samsung), 台积电(TSMC), 特斯拉(Tesla)",
+      "site": "泰勒厂, 奥斯汀厂",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "成熟制程"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "3cebf42102",
+          "url": "https://laoyaoba.com/n/1155665",
+          "title": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+          "title_cn": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+          "source": "aijiwei",
+          "published_at": "2026-12-12T11:13:14.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "80c9111e0f",
+          "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+          "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+          "title_cn": "埃隆·马斯克的 TeraFab 和台积电(TSMC)试图从三星(Samsung)的德州工厂挖角芯片工程师",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-12T11:04:55.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 2,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
       "post_id": "b6a88aad16",
       "dedup_key": "cd6146937afc",
       "source": "https://www.tomshardware.com/feeds.xml",
@@ -3797,46 +3846,6 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
-    },
-    {
-      "post_id": "3cebf42102",
-      "dedup_key": "bd1e266abe59",
-      "source": "aijiwei",
-      "url": "https://laoyaoba.com/n/1155665",
-      "title": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
-      "title_cn": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
-      "published_at": "2026-12-12T11:13:14.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-12T11:16:20",
-      "is_risk_event": true,
-      "event_type": "capacity_disruption",
-      "hazard_class": "operational",
-      "entity": "三星(Samsung), 台积电(TSMC), 特斯拉(Tesla)",
-      "site": "泰勒厂, 奥斯汀厂",
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.4,
-      "affected_products": [
-        "成熟制程"
-      ],
-      "occurred_at": "2026-12",
-      "sources": [
-        {
-          "post_id": "3cebf42102",
-          "url": "https://laoyaoba.com/n/1155665",
-          "title": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
-          "title_cn": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
-          "source": "aijiwei",
-          "published_at": "2026-12-12T11:13:14.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "capacity_disruption"
-      ],
-      "source_count": 1,
-      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "06299e9a40",
