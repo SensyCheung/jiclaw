@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T00:19:14+00:00",
+  "generated_at": "2026-12-12T02:17:39+00:00",
   "count": 272,
   "feed": {
     "max_age_days": 90,
@@ -3256,12 +3256,21 @@
           "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
           "published_at": "2026-12-09T06:29:58.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "6e6409e070",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/12/news010.html",
+          "title": "半導体装置市場は28年に2790億ドルへ　Rapidusはチップレット披露",
+          "title_cn": "半导体设备市场28年将达2790亿美元，Rapidus展示芯片렛",
+          "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
+          "published_at": "2026-12-12T00:59:55.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "capacity_disruption"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "capacity_disruption"
     },
     {
