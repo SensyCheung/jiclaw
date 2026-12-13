@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T16:21:42+00:00",
-  "count": 277,
+  "generated_at": "2026-12-13T18:20:30+00:00",
+  "count": 278,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -375,6 +375,44 @@
           "title_cn": "富乐德两项半导体陶瓷基板募投项目延期1年 涉及募资金额5.6亿元",
           "source": "aijiwei",
           "published_at": "2026-12-11T16:16:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "d7226dfcc1",
+      "dedup_key": "7ed35903a55f",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1155850",
+      "title": "东微半导终止2026年度可转债发行 上交所决定终止审核",
+      "title_cn": "东微半导终止2026年度可转债发行，上交所决定终止审核",
+      "published_at": "2026-12-13T17:48:06.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-13T18:20:15",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "financial",
+      "entity": "苏州东微半导体股份有限公司(Suzhou Orient Semiconductor)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12-11",
+      "sources": [
+        {
+          "post_id": "d7226dfcc1",
+          "url": "https://laoyaoba.com/n/1155850",
+          "title": "东微半导终止2026年度可转债发行 上交所决定终止审核",
+          "title_cn": "东微半导终止2026年度可转债发行，上交所决定终止审核",
+          "source": "aijiwei",
+          "published_at": "2026-12-13T17:48:06.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],

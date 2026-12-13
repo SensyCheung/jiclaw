@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-13T17:08:51+00:00",
+  "generated_at": "2026-12-13T18:08:31+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 1,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.imec-int.com/en/press/imec-finland-espoo-rd-center-opens-accelerate-integrated-photonics-and-optical-system",
-      "title": "Imec Finland, Espoo R&D center, opens to accelerate integrated photonics and optical-system innovation for future AI and computing systems",
-      "image_count": 1,
-      "site": "imec-int.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-11-18T16:32:54+00:00",
-      "profile_id": "imec",
-      "template": "T3_press_release",
-      "auto_publish": true
-    },
     {
       "url": "https://www.servethehome.com/bull-shows-intel-xeon-diamond-rapids-package-at-sc26/",
       "title": "Bull Shows Intel Xeon Diamond Rapids Package at SC26",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-13T17:08:51+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/ceo-interviews/377305-ceo-interview-with-margot-blouin-of-cadstrom/",
+      "title": "CEO Interview with Margot Blouin of Cadstrom",
+      "image_count": 1,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-13T18:08:31+00:00",
+      "profile_id": "semiwiki",
+      "template": "T2_text_analysis",
       "auto_publish": true
     }
   ]
