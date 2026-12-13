@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T07:21:12+00:00",
-  "count": 276,
+  "generated_at": "2026-12-13T12:22:11+00:00",
+  "count": 277,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -3676,6 +3676,46 @@
       ],
       "source_count": 3,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "f5cac8da84",
+      "dedup_key": "78c5d312be30",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+      "title_cn": "被删除的 GitHub 错误报告指出百度可能使用 6,144 颗受限的 Nvidia B300 GPU 训练 AI 模型",
+      "published_at": "2026-12-13T12:04:54.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-13T12:11:12",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "百度(Baidu), Nvidia",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "GPU"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "f5cac8da84",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+          "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+          "title_cn": "被删除的 GitHub 错误报告指出百度可能使用 6,144 颗受限的 Nvidia B300 GPU 训练 AI 模型",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-13T12:04:54.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "b6a88aad16",
