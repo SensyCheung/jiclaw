@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-13T18:08:31+00:00",
+  "generated_at": "2026-12-13T23:08:08+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 1,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.servethehome.com/bull-shows-intel-xeon-diamond-rapids-package-at-sc26/",
-      "title": "Bull Shows Intel Xeon Diamond Rapids Package at SC26",
-      "image_count": 11,
-      "site": "servethehome.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-18T23:18:42+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/technologies/industrial/article/55419966/sabic-protecting-power-distribution-in-ai-data-centers",
       "title": "Protecting Power Distribution in AI Data Centers",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-13T18:08:31+00:00",
       "profile_id": "semiwiki",
       "template": "T2_text_analysis",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/framework-wireless-touchpad-keyboard-quick-look/",
+      "title": "Framework Wireless Touchpad Keyboard Quick Look",
+      "image_count": 14,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-13T23:08:08+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]
