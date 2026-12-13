@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-13T01:08:04+00:00",
+  "generated_at": "2026-12-13T08:08:08+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.servethehome.com/nvidia-announces-rubin-hpc-science-focused-server-gpu-to-arrive-in-2028/",
-      "title": "NVIDIA Announces Rubin HPC: Science-Focused Server GPU to Arrive in 2028",
-      "image_count": 4,
-      "site": "servethehome.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-17T23:45:51+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/technologies/industrial/motion-control/article/55419666/performance-motion-devices-a-movable-fab-precise-motion-control-for-chip-manufacturing",
       "title": "A Movable Fab: Precise Motion Control for Chip Manufacturing",
@@ -3669,6 +3657,18 @@
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
+    },
+    {
+      "url": "https://www.etnews.com/20261211000095",
+      "title": "HP·레노버, 연말 PC 가격 또 올린다…메모리發 인상 장기화",
+      "image_count": 4,
+      "site": "etnews.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-13T08:08:08+00:00",
+      "profile_id": "asia_industry",
+      "template": "T4_news_brief",
+      "auto_publish": false
     }
   ]
 }
