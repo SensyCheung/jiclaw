@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T12:22:11+00:00",
+  "generated_at": "2026-12-13T16:21:42+00:00",
   "count": 277,
   "feed": {
     "max_age_days": 90,
@@ -5302,12 +5302,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-08T07:20:50.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "b9106b9a88",
+          "url": "https://laoyaoba.com/n/1155843",
+          "title": "【一周IC快报】中国将反制美国芯片和AI限制！台积电对华“断供”4nm智驾芯片；95岁张忠谋最新演讲；黄仁勋年薪砍至1美元",
+          "title_cn": "【一周IC快报】中国将反制美国芯片和AI限制！台积电对华“断供”4nm智驾芯片；95岁张忠谋最新演讲；黄仁勋年薪砍至1美元",
+          "source": "aijiwei",
+          "published_at": "2026-12-13T14:21:33.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "export_control"
     },
     {
