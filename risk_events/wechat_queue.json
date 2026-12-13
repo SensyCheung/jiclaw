@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-12T17:08:35+00:00",
+  "generated_at": "2026-12-13T01:08:04+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicdesign.com/blog/inside-electronics/podcast/55419489/electronic-design-celebrating-71-years-of-ideas-for-design",
-      "title": "Celebrating 71 Years of Ideas for Design",
-      "image_count": 13,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-17T16:57:33+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.servethehome.com/nvidia-announces-rubin-hpc-science-focused-server-gpu-to-arrive-in-2028/",
       "title": "NVIDIA Announces Rubin HPC: Science-Focused Server GPU to Arrive in 2028",
@@ -3666,6 +3654,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-12T17:08:35+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/dynatron-j23-2u-amd-sp7-cooler-quick-look/",
+      "title": "Dynatron J23 2U AMD SP7 Cooler Quick Look",
+      "image_count": 11,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-13T01:08:04+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
