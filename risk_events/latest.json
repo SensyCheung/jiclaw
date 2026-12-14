@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T22:17:10+00:00",
-  "count": 289,
+  "generated_at": "2026-12-14T23:21:29+00:00",
+  "count": 290,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -254,6 +254,44 @@
       ],
       "source_count": 2,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "cd527f0bad",
+      "dedup_key": "a9fab026d769",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1156372",
+      "title": "【退出】杨士宁，退出长江存储董事!",
+      "title_cn": "【退出】杨士宁，退出长江存储董事！",
+      "published_at": "2026-12-14T22:59:12.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-14T23:21:09",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "天微电子",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [],
+      "occurred_at": "2026-12-14",
+      "sources": [
+        {
+          "post_id": "cd527f0bad",
+          "url": "https://laoyaoba.com/n/1156372",
+          "title": "【退出】杨士宁，退出长江存储董事!",
+          "title_cn": "【退出】杨士宁，退出长江存储董事！",
+          "source": "aijiwei",
+          "published_at": "2026-12-14T22:59:12.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
     },
     {
       "post_id": "e60f8195c7",
