@@ -227,4 +227,22 @@ SCRAPER_CONFIG = {
         # 页面未声明 charset，必须按 utf-8 解（否则中文全乱码）。
         "date_format": "%Y-%m-%d",  # 日期：2026 年 9 月 10 日 → 2026-09-10
     },
+    "mofcom": {
+        "name": "中国商务部",
+        "url": "https://aqygzj.mofcom.gov.cn/flzc/gzjgfxwj/",
+        # 安全与管制局「规章及规范性文件」栏目：出口管制管控名单/关注名单的
+        # 新增与移出、反制措施的**一手发布源**。列表页本身 JS 渲染，
+        # 实际数据走 jpaas 静态发布 API；文章正文是静态 HTML（div#zoom.art-con）。
+        "api_url": "https://aqygzj.mofcom.gov.cn/api-gateway/jpaas-publish-server/front/page/build/unit",
+        "api_params": {
+            "parseType": "bulidstatic",
+            "webId": "b28941ad4e064442856787562c9a4961",
+            "tplSetId": "DDBav9QvwJVbs9iznQVmO",
+            "pageType": "column",
+            "tagId": "信息列表",
+            "editType": "null",
+            "pageId": "79d6d2c4e44d458180d37dd4f0996645",
+        },
+        "date_format": "%Y-%m-%d",  # 日期格式：2026-12-14
+    },
 }

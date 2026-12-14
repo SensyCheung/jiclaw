@@ -2798,6 +2798,96 @@ def scrape_deepseek(url: str, limit: int = 10) -> list[dict]:
     return results[:limit]
 
 
+def scrape_mofcom(url: str, limit: int = 10) -> list[dict]:
+    """爬取中国商务部·安全与管制局「规章及规范性文件」（aqygzj.mofcom.gov.cn）。
+
+    这是中国出口管制管控名单/关注名单增删、反制措施的**一手发布源**
+    （如 2026 年第 68 号公告将德国辛德豪瑟材料移出管控名单）。国内媒体全部转载自它。
+
+    - 列表页 /flzc/gzjgfxwj/ 本身是 JS 渲染的空壳，真正的数据由 jpaas
+      静态发布 API 返回 JSON，正文在 resp["data"]["html"] 里是一段 <ul>。
+    - 文章页正文是静态 HTML：div#zoom.art-con，可直接被 fetch_article_content 解析。
+    - 只收带 [YYYY-MM-DD] 日期的条目，靠日期识别列表项而非依赖易变 class。
+    """
+    cfg = SCRAPER_CONFIG.get("mofcom", {})
+    api_url = cfg.get("api_url") or ""
+    params = dict(cfg.get("api_params") or {})
+    base = "https://aqygzj.mofcom.gov.cn"
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+        "Referer": url,
+    }
+
+    resp = None
+    for verify in (True, False):
+        try:
+            resp = requests.get(api_url, params=params, headers=headers,
+                                timeout=25, verify=verify)
+            break
+        except Exception as e:
+            # 本地/部分网络经 MITM 代理时证书链校验会失败（SSLV3 handshake failure），
+            # GitHub Actions 直连不需要，但保留 verify=False 兜底提高各环境兼容性。
+            if verify:
+                print(f"  证书校验失败，重试一次（verify=False）：{type(e).__name__}")
+                continue
+            print(f"  列表 API 请求失败：{type(e).__name__}: {str(e)[:100]}")
+            return []
+
+    if resp is None or resp.status_code != 200:
+        print(f"  列表 API 请求失败，状态码：{getattr(resp, 'status_code', None)}")
+        return []
+    try:
+        payload = resp.json()
+        html = (payload.get("data") or {}).get("html") or ""
+        if not html:
+            print("  列表 API 未返回 html 内容")
+            return []
+        soup = BeautifulSoup(html, "html.parser")
+    except Exception as e:
+        print(f"  列表 API 解析失败：{type(e).__name__}: {str(e)[:100]}")
+        return []
+
+    results = []
+    seen = set()
+    for a in soup.select("a[href]"):
+        href = a.get("href", "")
+        if "/art/" not in href or ".html" not in href:
+            continue
+        # 日期在同级 <span>[2026-12-14]</span>，标题用 title 属性最完整
+        li = a.find_parent("li") or a.parent
+        date_text = ""
+        if li:
+            m = re.search(r"(20\d{2}-\d{2}-\d{2})", li.get_text(" ", strip=True))
+            if m:
+                date_text = m.group(1)
+        if not date_text:
+            continue
+
+        title = a.get("title") or a.get_text(" ", strip=True)
+        if not title or href in seen:
+            continue
+        seen.add(href)
+
+        link = urljoin(base, href)
+        # 列表项没有摘要，先用标题兜底；正文由 process 环节抓取 div#zoom.art-con
+        results.append({
+            "title": title.strip(),
+            "link": link,
+            "summary": title.strip(),
+            "published": date_text,
+            "published_date": normalize_date(date_text, "%Y-%m-%d") or date_text,
+        })
+        if len(results) >= limit:
+            break
+
+    print(f"  解析出 {len(results)} 条公告")
+    return results[:limit]
+
+
 # 爬虫函数映射表
 SCRAPER_FUNCTIONS = {
     "semi-insights": scrape_semi_insights,
@@ -2825,6 +2915,7 @@ SCRAPER_FUNCTIONS = {
     "kimi": scrape_kimi,
     "qwen": scrape_qwen,
     "deepseek": scrape_deepseek,
+    "mofcom": scrape_mofcom,
 }
 
 

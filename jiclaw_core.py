@@ -90,6 +90,9 @@ TERM_GLOSSARY = (
     ("SK Hynix", "SK海力士"),
     ("Samsung", "三星"),
     ("Micron", "美光"),
+    # --- 出口管制名单实体：音译名 ↔ 官方英文名，勿逐字硬译 ---
+    ("辛德豪瑟材料", "Sindlhauser Materials（德国公司，ASML 间接供应商）"),
+    ("Sindlhauser Materials", "辛德豪瑟材料（勿音译成「辛德豪泽」等）"),
     # --- 保留原文不译（缩写/代号，硬译反而看不懂）---
     ("CoWoS", "CoWoS（不译）"),
     ("SoIC", "SoIC（不译）"),
@@ -727,6 +730,21 @@ def fetch_site_specific_content(url: str, soup) -> str:
             node = soup.select_one("article")
         if node:
             return node.get_text(separator="\n", strip=True)
+
+    # 中国商务部·安全与管制局公告：正文在 div#zoom.art-con（静态 HTML）。
+    # 公告很短（两三百字），连同文号/发文日期的元信息一起取，正文更完整。
+    if "mofcom.gov.cn" in url:
+        parts = []
+        meta = soup.select_one("div.art-con-gonggao")
+        if meta:
+            parts.append(meta.get_text(separator=" ", strip=True))
+        node = soup.select_one("div#zoom")
+        if not node:
+            node = soup.select_one("div.art-con")
+        if node:
+            parts.append(node.get_text(separator="\n", strip=True))
+        if parts:
+            return "\n".join(parts)
 
     return ""
 
@@ -2038,6 +2056,9 @@ def get_website_name(feed_url: str) -> str:
         "kimi.com": "Kimi (Moonshot AI)",
         "qwen.ai": "Qwen",
         "deepseek.com": "DeepSeek",
+        # 中国商务部·安全与管制局：出口管制管控名单/反制措施一手发布源
+        "aqygzj.mofcom.gov.cn": "中国商务部",
+        "mofcom.gov.cn": "中国商务部",
     }
 
     # 自定义 RSSHub：域名本身没有辨识度，按路由前缀还原真实媒体名
