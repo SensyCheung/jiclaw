@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T18:20:30+00:00",
+  "generated_at": "2026-12-14T00:17:39+00:00",
   "count": 278,
   "feed": {
     "max_age_days": 90,
@@ -3523,6 +3523,73 @@
       "primary_event_type": "capacity_disruption"
     },
     {
+      "post_id": "3cebf42102",
+      "dedup_key": "bd1e266abe59",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1155688",
+      "title": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+      "title_cn": "【突破】中科院团队突破技术，瞄准7nm以下芯片！",
+      "published_at": "2026-12-12T11:13:14.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-12T11:16:20",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "三星电子(Samsung)",
+      "site": "泰勒厂, 奥斯汀厂",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "成熟制程"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "3cebf42102",
+          "url": "https://laoyaoba.com/n/1155665",
+          "title": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+          "title_cn": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
+          "source": "aijiwei",
+          "published_at": "2026-12-12T11:13:14.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "80c9111e0f",
+          "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+          "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+          "title_cn": "埃隆·马斯克的 TeraFab 和台积电(TSMC)试图从三星(Samsung)的德州工厂挖角芯片工程师",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-12T11:04:55.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "16593ee47e",
+          "url": "https://laoyaoba.com/n/1155688",
+          "title": "【突破】中科院团队突破技术，瞄准7nm以下芯片！",
+          "title_cn": "【突破】中科院团队突破技术，瞄准7nm以下芯片！",
+          "source": "aijiwei",
+          "published_at": "2026-12-12T23:32:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "2658818ef6",
+          "url": "https://laoyaoba.com/n/1155839",
+          "title": "【IC】马斯克TeraFab与台积电加入挖角三星德州厂工程师，20万美元底薪报价威胁泰勒厂2027年2nm量产",
+          "title_cn": "【IC】马斯克TeraFab与台积电加入挖角三星德州厂工程师，20万美元底薪报价威胁泰勒厂2027年2nm量产",
+          "source": "aijiwei",
+          "published_at": "2026-12-13T23:17:01.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 4,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
       "post_id": "4d97b84606",
       "dedup_key": "75de84a8ca68",
       "source": "aijiwei",
@@ -3656,64 +3723,6 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
-    },
-    {
-      "post_id": "3cebf42102",
-      "dedup_key": "bd1e266abe59",
-      "source": "aijiwei",
-      "url": "https://laoyaoba.com/n/1155688",
-      "title": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
-      "title_cn": "【突破】中科院团队突破技术，瞄准7nm以下芯片！",
-      "published_at": "2026-12-12T11:13:14.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-12T11:16:20",
-      "is_risk_event": true,
-      "event_type": "capacity_disruption",
-      "hazard_class": "operational",
-      "entity": "三星电子(Samsung)",
-      "site": "泰勒厂, 奥斯汀厂",
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.5,
-      "affected_products": [
-        "成熟制程"
-      ],
-      "occurred_at": "2026-12",
-      "sources": [
-        {
-          "post_id": "3cebf42102",
-          "url": "https://laoyaoba.com/n/1155665",
-          "title": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
-          "title_cn": "三星2纳米良率爬坡期遭遇挖角潮，特斯拉台积电得州高薪抢人",
-          "source": "aijiwei",
-          "published_at": "2026-12-12T11:13:14.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "80c9111e0f",
-          "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
-          "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
-          "title_cn": "埃隆·马斯克的 TeraFab 和台积电(TSMC)试图从三星(Samsung)的德州工厂挖角芯片工程师",
-          "source": "https://www.tomshardware.com/feeds.xml",
-          "published_at": "2026-12-12T11:04:55.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "16593ee47e",
-          "url": "https://laoyaoba.com/n/1155688",
-          "title": "【突破】中科院团队突破技术，瞄准7nm以下芯片！",
-          "title_cn": "【突破】中科院团队突破技术，瞄准7nm以下芯片！",
-          "source": "aijiwei",
-          "published_at": "2026-12-12T23:32:00.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "capacity_disruption"
-      ],
-      "source_count": 3,
-      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "f5cac8da84",
