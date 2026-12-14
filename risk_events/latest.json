@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T12:59:28+00:00",
+  "generated_at": "2026-12-14T13:01:51+00:00",
   "count": 286,
   "feed": {
     "max_age_days": 90,
@@ -268,7 +268,7 @@
       "is_risk_event": true,
       "event_type": "export_control",
       "hazard_class": "regulatory",
-      "entity": "商务部, 辛德豪瑟材料(Sintereuser Materials), 阿斯麦(ASML)",
+      "entity": "商务部, 辛德豪瑟材料(Sindlhauser Materials), 阿斯麦(ASML)",
       "site": "德国",
       "country_region": "德国",
       "lat": null,

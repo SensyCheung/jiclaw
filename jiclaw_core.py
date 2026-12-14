@@ -115,6 +115,9 @@ _TERM_MISCAST_FIXES = (
     (re.compile(r"玄铁(\s*)(M890|超节点)"), r"真武\1\2"),
     # 昇腾（Ascend）950DT；鲲鹏是服务器 CPU，麒麟是手机 SoC，两者都没有 950DT
     (re.compile(r"(?:鲲鹏|麒麟)(\s*)(950DT)"), r"昇腾\1\2"),
+    # 辛德豪瑟材料被 LLM 误音译成 Sintereuser Materials（爱集微稿实测出现）。
+    # Sintereuser 是无意义造词，只可能是 Sindlhauser/Sindlhauser 的错拼，安全纠正。
+    (re.compile(r"Sintereuser(\s+)Materials", re.I), r"Sindlhauser\1Materials"),
 )
 
 
@@ -1910,7 +1913,9 @@ def _normalize_risk_event(ai_data: dict, reference_date: str = None) -> dict:
     risk["hazard_class"] = _normalize_enum(
         raw.get("hazard_class"), _HAZARD_CLASSES, _HAZARD_ALIASES)
 
-    risk["entity"] = _clean_str(raw.get("entity"))
+    # 实体名也过一遍确定性译名纠正（如 Sintereuser Materials → Sindlhauser Materials），
+    # 与标题/摘要共用同一套规则，避免风险事件里出现 LLM 造词。
+    risk["entity"] = _fix_term_miscast(_clean_str(raw.get("entity")))
     risk["site"] = _clean_str(raw.get("site"))
     risk["country_region"] = _clean_str(raw.get("country_region"))
 
