@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T00:17:39+00:00",
-  "count": 278,
+  "generated_at": "2026-12-14T07:17:26+00:00",
+  "count": 279,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -175,6 +175,44 @@
       ],
       "source_count": 2,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "6d20aafadd",
+      "dedup_key": "d2618e6dea92",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1155994",
+      "title": "三星半导体园区禁止使用AI智能眼镜，防止技术外泄",
+      "title_cn": "三星半导体园区禁止使用AI智能眼镜，防止技术外泄",
+      "published_at": "2026-12-14T06:44:05.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-14T07:17:10",
+      "is_risk_event": true,
+      "event_type": "other",
+      "hazard_class": "operational",
+      "entity": "三星电子(Samsung Electronics)",
+      "site": "半导体园区",
+      "country_region": "韩国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2026-12-14",
+      "sources": [
+        {
+          "post_id": "6d20aafadd",
+          "url": "https://laoyaoba.com/n/1155994",
+          "title": "三星半导体园区禁止使用AI智能眼镜，防止技术外泄",
+          "title_cn": "三星半导体园区禁止使用AI智能眼镜，防止技术外泄",
+          "source": "aijiwei",
+          "published_at": "2026-12-14T06:44:05.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "other"
+      ],
+      "source_count": 1,
+      "primary_event_type": "other"
     },
     {
       "post_id": "9f283130bb",
