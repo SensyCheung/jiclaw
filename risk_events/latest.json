@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T21:16:30+00:00",
-  "count": 287,
+  "generated_at": "2026-12-14T22:17:10+00:00",
+  "count": 289,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10,6 +10,44 @@
   },
   "dedup_note": "同簇事件已合并，全部原始来源见 sources；source_count 为报道源数",
   "events": [
+    {
+      "post_id": "032d0ea2f6",
+      "dedup_key": "ef9325ff197f",
+      "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+      "url": "http://www.businesswire.com/news/home/20261214266513/en/Trio-Tech-International-Optimizes-Global-Operating-Footprint-to-Improve-Profitability/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+      "title": "Trio-Tech International Optimizes Global Operating Footprint to Improve Profitability",
+      "title_cn": "Trio-Tech International 优化全球运营布局以提升盈利能力",
+      "published_at": "2026-12-14T21:10:00.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-14T22:09:05",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "Trio-Tech International",
+      "site": "天津厂",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2027-04",
+      "sources": [
+        {
+          "post_id": "032d0ea2f6",
+          "url": "http://www.businesswire.com/news/home/20261214266513/en/Trio-Tech-International-Optimizes-Global-Operating-Footprint-to-Improve-Profitability/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+          "title": "Trio-Tech International Optimizes Global Operating Footprint to Improve Profitability",
+          "title_cn": "Trio-Tech International 优化全球运营布局以提升盈利能力",
+          "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+          "published_at": "2026-12-14T21:10:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
     {
       "post_id": "106874b433",
       "dedup_key": "6d695f9458c2",
@@ -4035,6 +4073,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "d38b4bf761",
+      "dedup_key": "73fd9adcb73a",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/35190016-1800-4f0b-b388-87bffb34d23a?syn-25a6b1a6=1",
+      "title": "$11bn deal exposes battle to consolidate chip supply chain",
+      "title_cn": "110亿美元的收购交易揭示了半导体供应链整合之争",
+      "published_at": "2026-12-14T21:00:07.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-14T22:13:54",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "market",
+      "entity": "三井化学(Mitsui Chemicals), JSR Corporation",
+      "site": "日本",
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "d38b4bf761",
+          "url": "https://www.ft.com/content/35190016-1800-4f0b-b388-87bffb34d23a?syn-25a6b1a6=1",
+          "title": "$11bn deal exposes battle to consolidate chip supply chain",
+          "title_cn": "110亿美元的收购交易揭示了半导体供应链整合之争",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-14T21:00:07.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "b6a88aad16",
