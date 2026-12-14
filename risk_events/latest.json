@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T07:17:26+00:00",
-  "count": 279,
+  "generated_at": "2026-12-14T08:17:38+00:00",
+  "count": 281,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -174,6 +174,82 @@
         "export_control"
       ],
       "source_count": 2,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "e60f8195c7",
+      "dedup_key": "32d2b0159755",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
+      "title": "Key Nvidia China partner cuts financing for chip purchases",
+      "title_cn": "NVIDIA 中国关键合作伙伴削减芯片采购融资",
+      "published_at": "2026-12-14T06:28:40.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-14T08:13:24",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "新华三(H3C)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-14",
+      "sources": [
+        {
+          "post_id": "e60f8195c7",
+          "url": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
+          "title": "Key Nvidia China partner cuts financing for chip purchases",
+          "title_cn": "NVIDIA 中国关键合作伙伴削减芯片采购融资",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-14T06:28:40.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "46642ea4b9",
+      "dedup_key": "994c9f58d555",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1156017",
+      "title": "商务部将ASML供应商辛德豪瑟材料公司移出出口管制管控名单",
+      "title_cn": "商务部将ASML供应商辛德豪瑟材料公司移出出口管制管控名单",
+      "published_at": "2026-12-14T07:53:57.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-14T08:17:12",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "商务部, 辛德豪瑟材料(Sintereuser Materials), 阿斯麦(ASML)",
+      "site": "德国",
+      "country_region": "德国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-14",
+      "sources": [
+        {
+          "post_id": "46642ea4b9",
+          "url": "https://laoyaoba.com/n/1156017",
+          "title": "商务部将ASML供应商辛德豪瑟材料公司移出出口管制管控名单",
+          "title_cn": "商务部将ASML供应商辛德豪瑟材料公司移出出口管制管控名单",
+          "source": "aijiwei",
+          "published_at": "2026-12-14T07:53:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
       "primary_event_type": "export_control"
     },
     {
