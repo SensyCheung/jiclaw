@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T12:19:38+00:00",
-  "count": 283,
+  "generated_at": "2026-12-14T12:59:28+00:00",
+  "count": 286,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -330,6 +330,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "other"
+    },
+    {
+      "post_id": "6969003db2",
+      "dedup_key": "7fbb5509ef04",
+      "source": "mofcom",
+      "url": "https://aqygzj.mofcom.gov.cn/flzc/gzjgfxwj/art/2026/art_2499fd6c7d9c41d9ab2a7b1f99ad37d4.html",
+      "title": "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+      "title_cn": "商务部公告2026年第68号：公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+      "published_at": "2026-12-14T12:57:53.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-14T12:58:00",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "辛德豪瑟材料(Sindlhauser Materials)",
+      "site": "肯普滕",
+      "country_region": "德国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2026-12-14",
+      "sources": [
+        {
+          "post_id": "6969003db2",
+          "url": "https://aqygzj.mofcom.gov.cn/flzc/gzjgfxwj/art/2026/art_2499fd6c7d9c41d9ab2a7b1f99ad37d4.html",
+          "title": "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+          "title_cn": "商务部公告2026年第68号：公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+          "source": "mofcom",
+          "published_at": "2026-12-14T12:57:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "9f283130bb",
@@ -7214,6 +7252,44 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "71d94f635b",
+      "dedup_key": "31ba7a3c63c5",
+      "source": "mofcom",
+      "url": "https://aqygzj.mofcom.gov.cn/flzc/gzjgfxwj/art/2026/art_8c23705c60ee412586404b0c3cdf2836.html",
+      "title": "中华人民共和国商务部令二〇二六年第4号 关于继续暂停对韩华海洋株式会社5家美国相关子公司实施反制措施2个月的决定",
+      "title_cn": "中华人民共和国商务部令二〇二六年第4号 关于继续暂停对韩华海洋株式会社5家美国相关子公司实施反制措施2个月的决定",
+      "published_at": "2026-11-09T12:57:53.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-14T12:58:13",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "韩华海洋株式会社(Hanwha Ocean)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-11-10",
+      "sources": [
+        {
+          "post_id": "71d94f635b",
+          "url": "https://aqygzj.mofcom.gov.cn/flzc/gzjgfxwj/art/2026/art_8c23705c60ee412586404b0c3cdf2836.html",
+          "title": "中华人民共和国商务部令二〇二六年第4号 关于继续暂停对韩华海洋株式会社5家美国相关子公司实施反制措施2个月的决定",
+          "title_cn": "中华人民共和国商务部令二〇二六年第4号 关于继续暂停对韩华海洋株式会社5家美国相关子公司实施反制措施2个月的决定",
+          "source": "mofcom",
+          "published_at": "2026-11-09T12:57:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "72b201fd8c",
       "dedup_key": "e351034ad220",
       "source": "aijiwei",
@@ -9787,6 +9863,47 @@
           "title_cn": "作为美台贸易协议的一部分，中国台湾将限制向中国大陆出口人工智能芯片",
           "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/ATjxWD012Wk/debby-wu/rss",
           "published_at": "2026-10-16T05:49:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "4c98a05b18",
+      "dedup_key": "1f2787aaf0e0",
+      "source": "mofcom",
+      "url": "https://aqygzj.mofcom.gov.cn/flzc/gzjgfxwj/art/2026/art_c99f95ca0cd043829ac9991495fc283c.html",
+      "title": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
+      "title_cn": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
+      "published_at": "2026-10-16T12:57:53.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-14T12:58:29",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "商务部, 科技部",
+      "site": "中国",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "光伏设备",
+        "芯片相关制造技术"
+      ],
+      "occurred_at": "2026-10-16",
+      "sources": [
+        {
+          "post_id": "4c98a05b18",
+          "url": "https://aqygzj.mofcom.gov.cn/flzc/gzjgfxwj/art/2026/art_c99f95ca0cd043829ac9991495fc283c.html",
+          "title": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
+          "title_cn": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
+          "source": "mofcom",
+          "published_at": "2026-10-16T12:57:53.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
