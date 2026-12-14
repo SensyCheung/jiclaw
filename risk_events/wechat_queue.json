@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-14T10:08:35+00:00",
+  "generated_at": "2026-12-14T11:08:41+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-delusional-ceo-2026-11/",
-      "title": "Fable: The Delusional CEO",
-      "image_count": 12,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-11-19T16:30:49+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.servethehome.com/november-2026-top500-new-systems-analysis/",
-      "title": "November 2026 Top500 New Systems Are Few and Far Between",
-      "image_count": 17,
-      "site": "servethehome.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-19T23:25:15+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/technologies/embedded/digital-ics/fpga/article/55420416/electronic-design-electronica-2026-fpga-roundup-eight-demos-boards-and-technologies",
       "title": "8 FPGA Standouts at electronica 2026",
@@ -3666,6 +3642,30 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-14T10:08:35+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/defence-spending-reshapes-the-commercial-satcom-market-novaspace-2026-12/",
+      "title": "Defence spending reshapes the commercial satcom market – Novaspace",
+      "image_count": 9,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-14T11:08:25+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+      "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-14T11:08:41+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
