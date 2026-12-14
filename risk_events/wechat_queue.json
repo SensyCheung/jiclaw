@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-14T11:08:41+00:00",
+  "generated_at": "2026-12-14T12:11:02+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicdesign.com/technologies/embedded/digital-ics/fpga/article/55420416/electronic-design-electronica-2026-fpga-roundup-eight-demos-boards-and-technologies",
-      "title": "8 FPGA Standouts at electronica 2026",
-      "image_count": 13,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-19T23:26:30+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/markets/automotive/article/55420296/electronic-design-toyota-develops-new-hybrid-for-future-multi-pathway-vehicle-platforms",
       "title": "Toyota Develops New Hybrid for Future Multi-Pathway Vehicle Platforms",
@@ -3666,6 +3654,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-14T11:08:41+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/ddr5/corsair-accidentally-sends-customer-usd658-worth-of-ram-instead-of-usd50-light-enhancement-kit-pc-builder-bought-dummy-rgb-lighting-to-spice-up-rig-hits-the-jackpot",
+      "title": "Corsair accidentally sends customer $658 worth of RAM instead of $50 light enhancement kit",
+      "image_count": 4,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-14T12:11:02+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
