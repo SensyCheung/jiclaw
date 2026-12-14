@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-14T01:08:17+00:00",
+  "generated_at": "2026-12-14T02:09:03+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://semiwiki.com/3dic/376374-physics-over-probability-how-agentic-ai-solves-electronic-systems-verification/",
-      "title": "Physics Over Probability: How Agentic AI Solves Electronic Systems Verification",
-      "image_count": 4,
-      "site": "semiwiki.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-18T23:19:26+00:00",
-      "profile_id": "semiwiki",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/souring-datacentre-sentiment-2026-11/",
       "title": "Souring Datacentre Sentiment",
@@ -3666,6 +3654,18 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-12-14T01:08:17+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-taps-the-war-2-2026-12/",
+      "title": "Ed Taps A War Hustle",
+      "image_count": 9,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-14T02:09:03+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true
