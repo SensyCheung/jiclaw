@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-14T18:08:32+00:00",
+  "generated_at": "2026-12-14T19:08:40+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 1,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/one-gigabyte-of-wikipedia-losslessly-compressed-to-105-39mb-with-self-learning-ai-transformer-model-tufazip-needs-two-nvidia-b200-gpus-and-about-a-week-to-compress-or-decompress",
-      "title": "One gigabyte of Wikipedia losslessly compressed to 105.39MB with self-learning AI transformer model",
-      "image_count": 3,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-21T12:10:14+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.tomshardware.com/maker-stem/hardware-hacker-builds-open-source-portable-3-5-inch-floppy-wi-fi-nas-reads-and-shares-old-school-floppies-wirelessly-or-through-direct-connection",
       "title": "Hardware hacker builds open-source portable 3.5-inch floppy Wi-Fi NAS",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-14T18:08:32+00:00",
       "profile_id": "semiwiki",
       "template": "T2_text_analysis",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/gadget-master/consumer-electronics/gamercard-compute-device-evolves-with-raspberry-pi-compute-module-zero-2026-12/",
+      "title": "GamerCard Compute device evolves with Raspberry Pi Compute Module Zero",
+      "image_count": 0,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-14T19:08:40+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
       "auto_publish": true
     }
   ]
