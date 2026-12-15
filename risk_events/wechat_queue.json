@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-15T17:10:42+00:00",
+  "generated_at": "2026-12-15T18:08:43+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/business/from-dec-4th-registration-needed-to-searchvuspto-database-2026-11/",
-      "title": "From Dec 4th registration needed to access USPTO database",
-      "image_count": 13,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-11-24T08:37:23+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.servethehome.com/asus-turbo-radeon-pro-ai-r9700-review/",
-      "title": "ASUS Turbo Radeon AI PRO R9700 Review",
-      "image_count": 9,
-      "site": "servethehome.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-24T19:57:33+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "http://idw-online.de/en/news881437",
       "title": "New Quantum Circuit Design Reduces Resources Required for Quantum Chemistry Algorithms",
@@ -3667,6 +3643,30 @@
       "status": "pending",
       "discovered_at": "2026-12-15T17:10:42+00:00",
       "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/blogs/engineering-life/blog/55425297/electronic-design-growing-list-of-ai-tools-may-bring-a-new-age-of-secrecy",
+      "title": "Growing List of AI Tools May Bring a New Age of Secrecy",
+      "image_count": 6,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-15T18:08:28+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/eda/siemens-eda/377277-building-confidence-in-parasitic-extraction-through-netlist-verification/",
+      "title": "Building confidence in parasitic extraction through netlist verification",
+      "image_count": 4,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-15T18:08:43+00:00",
+      "profile_id": "semiwiki",
       "template": "T1_image_walkthrough",
       "auto_publish": true
     }
