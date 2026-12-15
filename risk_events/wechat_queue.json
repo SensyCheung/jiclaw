@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-15T14:13:22+00:00",
+  "generated_at": "2026-12-15T15:08:57+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/business/uk-space-agency-opens-2026-space-sector-skills-survey-2026-11/",
-      "title": "UK Space Agency opens 2026 Space Sector Skills Survey",
-      "image_count": 1,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-11-23T11:52:11+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.servethehome.com/jensen-is-back-at-nvidia/",
-      "title": "Jensen is BACK at NVIDIA",
-      "image_count": 4,
-      "site": "servethehome.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-23T23:26:19+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/blogs/powerbites/article/55420976/electronic-design-this-week-in-powerbites-sodium-ion-batteries-evolve-v2g-chargers-on-the-horizon-e-aircraft-on-the-rise",
       "title": "This Week in PowerBites: Sodium-Ion Batteries Evolve, e-Aircraft on the Rise, V2G Chargers",
@@ -3668,6 +3644,30 @@
       "discovered_at": "2026-12-15T14:13:22+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/poaching-in-texas-2026-12/",
+      "title": "Poaching In Texas",
+      "image_count": 10,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-15T15:08:51+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/how-tactical-radios-allow-maintaining-command-in-the-fog-of-war-2026-12/",
+      "title": "How tactical radios allow maintaining command in the fog of war",
+      "image_count": 1,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-15T15:08:57+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
       "auto_publish": true
     }
   ]
