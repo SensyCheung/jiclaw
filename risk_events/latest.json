@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T09:24:13+00:00",
-  "count": 293,
+  "generated_at": "2026-12-15T11:21:56+00:00",
+  "count": 294,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -253,6 +253,46 @@
         "export_control"
       ],
       "source_count": 2,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "1efa9c3108",
+      "dedup_key": "0c18a950ba6f",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips",
+      "title": "Nvidia halts China shipment of export-compliant AI chips",
+      "title_cn": "英伟达暂停向中国出货符合出口规定的 AI 芯片",
+      "published_at": "2026-12-15T10:59:14.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-15T11:09:46",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-15",
+      "sources": [
+        {
+          "post_id": "1efa9c3108",
+          "url": "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips",
+          "title": "Nvidia halts China shipment of export-compliant AI chips",
+          "title_cn": "英伟达暂停向中国出货符合出口规定的 AI 芯片",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-15T10:59:14.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
       "primary_event_type": "export_control"
     },
     {
