@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T12:17:50+00:00",
+  "generated_at": "2026-12-15T13:17:17+00:00",
   "count": 294,
   "feed": {
     "max_age_days": 90,
@@ -3724,12 +3724,21 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-10T10:59:57.000Z",
           "llm": "gemini:gemini-3.5-flash-lite"
+        },
+        {
+          "post_id": "0c82587e03",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins",
+          "title": "Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays — virtual fab simulations compress development cycles before volume production begins",
+          "title_cn": "Rapidus 押注 NVIDIA 驱动的数字孪生技术以在 2nm 产能延期背景下加速生产——虚拟晶圆厂仿真旨在量产前压缩研发周期",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-15T12:59:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "capacity_disruption"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "capacity_disruption"
     },
     {
