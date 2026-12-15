@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-15T21:10:59+00:00",
+  "generated_at": "2026-12-15T23:08:49+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "http://idw-online.de/en/news881467",
-      "title": "Compact ultrasonic sensor lets robots “hear” their surroundings",
-      "image_count": 6,
-      "site": "idw-online.de",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-25T13:56:05+00:00",
-      "profile_id": "research_university",
-      "template": "T9_research_note",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/news/business/uk-space-agency-backs-seven-commercial-climate-services-projects-2026-11/",
       "title": "UK Space Agency backs seven Commercial Climate Services projects",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-15T21:10:59+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment",
+      "title": "The state of CXL in 2026: What’s in production, and what isn’t",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-15T23:08:49+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]
