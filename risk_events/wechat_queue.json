@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-15T11:09:22+00:00",
+  "generated_at": "2026-12-15T12:09:32+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://semiwiki.com/ceo-interviews/376481-ceo-interview-with-manu-gulati-of-velaura-ai/",
-      "title": "CEO Interview with Manu Gulati of Velaura AI",
-      "image_count": 1,
-      "site": "semiwiki.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-22T21:38:08+00:00",
-      "profile_id": "semiwiki",
-      "template": "T2_text_analysis",
-      "auto_publish": true
-    },
-    {
-      "url": "https://semiwiki.com/ceo-interviews/376273-ceo-interview-with-tobias-pohl-of-celus/",
-      "title": "CEO Interview with Tobias Pohl of CELUS",
-      "image_count": 1,
-      "site": "semiwiki.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-22T21:38:13+00:00",
-      "profile_id": "semiwiki",
-      "template": "T2_text_analysis",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/eds-vulture-fund-for-distressed-datacentres-2026-11/",
       "title": "Ed’s Vulture Fund For Distressed Datacentres",
@@ -3666,6 +3642,30 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-15T11:09:22+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/products/passives/bourns-resistors-work-up-to-1000-v-with-tcr-options-down-to-%c2%b110-ppm-c-2026-12/",
+      "title": "Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C",
+      "image_count": 10,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-15T12:08:41+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts",
+      "title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-15T12:09:32+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true

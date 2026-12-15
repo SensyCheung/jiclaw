@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T11:21:56+00:00",
+  "generated_at": "2026-12-15T12:17:50+00:00",
   "count": 294,
   "feed": {
     "max_age_days": 90,
@@ -3506,7 +3506,7 @@
       "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": "NVIDIA, AMD, ByteDance, Baidu, Alibaba, Tencent, Google, Amazon, Meta, Microsoft",
-      "site": null,
+      "site": "中国",
       "country_region": "美国",
       "lat": null,
       "lon": null,
@@ -3543,13 +3543,22 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-08T13:59:59.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "651d5807e6",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+          "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
+          "title_cn": "NVIDIA暂停对华出口符合美国规定的人工智能芯片，并取消计划中的RTX Pro 5500服务器",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-15T11:55:25.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control",
         "litigation"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "export_control"
     },
     {
