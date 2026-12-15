@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-15T18:08:43+00:00",
+  "generated_at": "2026-12-15T19:08:51+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,42 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "http://idw-online.de/en/news881437",
-      "title": "New Quantum Circuit Design Reduces Resources Required for Quantum Chemistry Algorithms",
-      "image_count": 4,
-      "site": "idw-online.de",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-24T19:57:54+00:00",
-      "profile_id": "research_university",
-      "template": "T9_research_note",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicdesign.com/resources/electronic-design-weekly/article/55411483/electronic-design-electronic-design-weekly-nov-23-2026-fpgas",
-      "title": "Electronic Design Weekly: Nov. 23, 2026 - FPGAs",
-      "image_count": 27,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-24T19:58:05+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicdesign.com/technologies/analog/product/55421420/electronic-design-bourns-micro-ohm-current-sense-resistors-handle-up-to-36-w",
-      "title": "Micro-ohm Current-Sense Resistors Handle Up to 36 W",
-      "image_count": 4,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-25T03:29:07+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-less-5-q3-smartphone-vendors-2026-11/",
       "title": "Top Ten (less 5) Q3 Smartphone Vendors",
@@ -3668,6 +3632,42 @@
       "discovered_at": "2026-12-15T18:08:43+00:00",
       "profile_id": "semiwiki",
       "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/blog/inside-electronics/podcast/55425350/electronic-design-navigating-the-jungle-of-patents-trademarks-and-copyrights",
+      "title": "Navigating the Jungle of Patents, Trademarks, and Copyrights",
+      "image_count": 8,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-15T19:08:33+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/resources/electronic-design-weekly/article/55417351/electronic-design-electronic-design-weekly-dec-14-2026-ai-tools",
+      "title": "Electronic Design Weekly: Dec. 14, 2026 - AI Tools",
+      "image_count": 23,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-15T19:08:39+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/what-has-nasa-done-for-the-usa-2026-12/",
+      "title": "What has Nasa done for the USA?",
+      "image_count": 3,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-15T19:08:51+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
       "auto_publish": true
     }
   ]

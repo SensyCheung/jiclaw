@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T16:18:15+00:00",
-  "count": 296,
+  "generated_at": "2026-12-15T19:18:14+00:00",
+  "count": 297,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -4632,6 +4632,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "0a71f0ca8c",
+      "dedup_key": "3bce464a626c",
+      "source": "https://www.electronicdesign.com/__rss/website-scheduled-content.xml?input=%7b%22sectionAlias%22:%22home%22%7d",
+      "url": "https://www.electronicdesign.com/blog/inside-electronics/podcast/55425350/electronic-design-navigating-the-jungle-of-patents-trademarks-and-copyrights",
+      "title": "Navigating the Jungle of Patents, Trademarks, and Copyrights",
+      "title_cn": "如何在专利、商标和版权的丛林中穿行",
+      "published_at": "2026-12-15T18:59:59.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-15T19:08:37",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Navitas, Renesas, Wolfspeed",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "GaN",
+        "SiC"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "0a71f0ca8c",
+          "url": "https://www.electronicdesign.com/blog/inside-electronics/podcast/55425350/electronic-design-navigating-the-jungle-of-patents-trademarks-and-copyrights",
+          "title": "Navigating the Jungle of Patents, Trademarks, and Copyrights",
+          "title_cn": "如何在专利、商标和版权的丛林中穿行",
+          "source": "https://www.electronicdesign.com/__rss/website-scheduled-content.xml?input=%7b%22sectionAlias%22:%22home%22%7d",
+          "published_at": "2026-12-15T18:59:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "06299e9a40",
