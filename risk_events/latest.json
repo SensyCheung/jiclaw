@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T07:20:00+00:00",
-  "count": 292,
+  "generated_at": "2026-12-15T09:24:13+00:00",
+  "count": 293,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -4586,6 +4586,44 @@
           "title_cn": "美国司法部对超微电脑联合创始人及 Megaspeed 高管提起新指控",
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-08T22:01:41.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "b1618e9f3a",
+      "dedup_key": "8f2e23ded9ef",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business",
+      "title": "Lawmakers Press Mercor, Surge and Others Over China Business",
+      "title_cn": "美国议员就中国业务问题向 Mercor、Surge 等公司施压",
+      "published_at": "2026-12-15T09:03:00.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-15T09:12:23",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Mercor, Surge AI, AfterQuery, Turing",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "b1618e9f3a",
+          "url": "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business",
+          "title": "Lawmakers Press Mercor, Surge and Others Over China Business",
+          "title_cn": "美国议员就中国业务问题向 Mercor、Surge 等公司施压",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-15T09:03:00.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
