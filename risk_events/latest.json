@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T23:21:29+00:00",
-  "count": 290,
+  "generated_at": "2026-12-15T04:19:53+00:00",
+  "count": 291,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -444,6 +444,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "b1494f3068",
+      "dedup_key": "c8a98d44e6a3",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1156429",
+      "title": "天承科技拟5.46亿元收购慧科高新70%股权",
+      "title_cn": "天承科技拟5.46亿元收购慧科高新70%股权",
+      "published_at": "2026-12-15T04:08:19.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-15T04:19:33",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "天承科技, 广州市慧科高新材料科技有限公司",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.0,
+      "affected_products": [],
+      "occurred_at": "2026-12-14",
+      "sources": [
+        {
+          "post_id": "b1494f3068",
+          "url": "https://laoyaoba.com/n/1156429",
+          "title": "天承科技拟5.46亿元收购慧科高新70%股权",
+          "title_cn": "天承科技拟5.46亿元收购慧科高新70%股权",
+          "source": "aijiwei",
+          "published_at": "2026-12-15T04:08:19.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "9f283130bb",
