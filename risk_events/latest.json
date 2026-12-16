@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T13:24:10+00:00",
-  "count": 304,
+  "generated_at": "2026-12-16T14:20:38+00:00",
+  "count": 305,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -4540,6 +4540,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "geopolitical"
+    },
+    {
+      "post_id": "550a5bf321",
+      "dedup_key": "f7ddb8ef3d18",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1157249",
+      "title": "甲骨文因美国芯片新规取消合作，将退还客户约133亿美元预付款",
+      "title_cn": "甲骨文因美国芯片新规取消合作，将退还客户约133亿美元预付款",
+      "published_at": "2026-12-16T14:06:53.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-16T14:19:14",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "甲骨文(Oracle), 字节跳动(ByteDance), 腾讯(Tencent), 拼多多(PDD)",
+      "site": "马来西亚",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "550a5bf321",
+          "url": "https://laoyaoba.com/n/1157249",
+          "title": "甲骨文因美国芯片新规取消合作，将退还客户约133亿美元预付款",
+          "title_cn": "甲骨文因美国芯片新规取消合作，将退还客户约133亿美元预付款",
+          "source": "aijiwei",
+          "published_at": "2026-12-16T14:06:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "b6a88aad16",
