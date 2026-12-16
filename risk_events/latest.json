@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T03:21:45+00:00",
-  "count": 299,
+  "generated_at": "2026-12-16T06:17:53+00:00",
+  "count": 300,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -4455,6 +4455,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "707faa8673",
+      "dedup_key": "914a154bce56",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+      "title": "Nvidia stock halves from October’s record high",
+      "title_cn": "英伟达(NVIDIA)股价自10月创下的历史高点腰斩",
+      "published_at": "2026-12-16T05:50:35.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-16T06:13:39",
+      "is_risk_event": true,
+      "event_type": "geopolitical",
+      "hazard_class": "market",
+      "entity": "英伟达(NVIDIA)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "707faa8673",
+          "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+          "title": "Nvidia stock halves from October’s record high",
+          "title_cn": "英伟达(NVIDIA)股价自10月创下的历史高点腰斩",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-16T05:50:35.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "geopolitical"
+      ],
+      "source_count": 1,
+      "primary_event_type": "geopolitical"
     },
     {
       "post_id": "b6a88aad16",
