@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T06:17:53+00:00",
-  "count": 300,
+  "generated_at": "2026-12-16T08:18:30+00:00",
+  "count": 301,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -4933,6 +4933,44 @@
           "title_cn": "美国议员就中国业务问题向 Mercor、Surge 等公司施压",
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-15T09:03:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "8c0a473a07",
+      "dedup_key": "de5549633f7c",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/chinese-executive-linked-megaspeed-resigns-chairman-shanghai-listed-company",
+      "title": "Chinese Executive Linked to Megaspeed Resigns as Chairman of Shanghai-Listed Company",
+      "title_cn": "与 Megaspeed 有关的中国高管辞去上海上市公司董事长职务",
+      "published_at": "2026-12-16T07:36:20.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-16T08:09:18",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "江苏雷科防务(Jiangsu Lettall Electronic)",
+      "site": "中国",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "8c0a473a07",
+          "url": "https://www.theinformation.com/briefings/chinese-executive-linked-megaspeed-resigns-chairman-shanghai-listed-company",
+          "title": "Chinese Executive Linked to Megaspeed Resigns as Chairman of Shanghai-Listed Company",
+          "title_cn": "与 Megaspeed 有关的中国高管辞去上海上市公司董事长职务",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-16T07:36:20.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
