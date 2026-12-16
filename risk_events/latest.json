@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T02:18:57+00:00",
-  "count": 298,
+  "generated_at": "2026-12-16T03:21:45+00:00",
+  "count": 299,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -193,6 +193,46 @@
           "title_cn": "美国核武器实验室在五角大楼禁令生效前使用中国制造的拓竹（Bambu Lab）3D打印机",
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-15T15:34:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "e7f92eca31",
+      "dedup_key": "a97a51172eab",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+      "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+      "title_cn": "美国收紧 AI 芯片出口规则后，甲骨文将向客户退还 133 亿美元",
+      "published_at": "2026-12-16T01:34:10.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-16T03:13:35",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "甲骨文公司(Oracle)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-16",
+      "sources": [
+        {
+          "post_id": "e7f92eca31",
+          "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+          "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+          "title_cn": "美国收紧 AI 芯片出口规则后，甲骨文将向客户退还 133 亿美元",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-16T01:34:10.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
