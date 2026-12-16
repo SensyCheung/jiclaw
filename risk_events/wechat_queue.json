@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-16T18:11:41+00:00",
+  "generated_at": "2026-12-16T20:08:40+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "http://idw-online.de/en/news881667",
-      "title": "Constructor University's Niclas Führling wins Best Student Paper Award at IEEE ISAC conference",
-      "image_count": 4,
-      "site": "idw-online.de",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-27T17:15:59+00:00",
-      "profile_id": "research_university",
-      "template": "T9_research_note",
-      "auto_publish": true
-    },
     {
       "url": "http://idw-online.de/en/news881653",
       "title": "Prof. Wenke Weinreich elected to the Executive Board of Silicon Saxony",
@@ -3666,6 +3654,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-16T18:11:41+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
+      "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-16T20:08:40+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
