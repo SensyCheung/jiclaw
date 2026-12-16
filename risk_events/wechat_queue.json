@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-16T15:10:58+00:00",
+  "generated_at": "2026-12-16T16:10:22+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,42 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.imec-int.com/en/articles/unlocking-full-potential-gan-technology-next-gen-power-electronics",
-      "title": "Unlocking the full potential of GaN technology for next-gen power electronics",
-      "image_count": 19,
-      "site": "imec-int.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-11-26T14:56:47+00:00",
-      "profile_id": "imec",
-      "template": "T3_press_release",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure",
-      "title": "Exploring the Indium phosphide supply chain — the material constraint tightening the optical interconnect bottleneck",
-      "image_count": 3,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-26T23:32:54+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicsweekly.com/news/business/musk-to-give-twospacex-shares-to-every-american-child-2026-11/",
-      "title": "Musk to give two SpaceX shares to every American child",
-      "image_count": 10,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-11-27T06:56:16+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/news/business/uk-quantum-conpanies-have-raised-621m-this-year-2026-11/",
       "title": "UK quantum companies have raised $621m this year",
@@ -3666,6 +3630,42 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-16T15:10:58+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/featured-media/video/kit-close-up/video/55425525/electronic-design-handling-the-ultra-low-power-apollo510-micro",
+      "title": "Handling the Ultra-Low-Power Apollo510 Micro",
+      "image_count": 8,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-16T16:09:27+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/using-chatbots-for-accessing-news-2026-12/",
+      "title": "Using Chatbots For Accessing News",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-16T16:09:46+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/viewsonic-vx2726-27-inch-240-hz-gaming-monitor-review",
+      "title": "ViewSonic VX2726 27-inch 240 Hz gaming monitor review: Tremendous bang for your buck",
+      "image_count": 9,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-16T16:10:22+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true

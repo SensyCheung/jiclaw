@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T14:20:38+00:00",
-  "count": 305,
+  "generated_at": "2026-12-16T16:22:05+00:00",
+  "count": 306,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -3875,6 +3875,46 @@
           "title_cn": "中国将反制美国芯片和AI限制",
           "source": "aijiwei",
           "published_at": "2026-12-11T23:38:34.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "2f5d80ccf2",
+      "dedup_key": "55766cb9af2d",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1157263",
+      "title": "利通电子董事长邵树伟辞职，此前被美方指控违反芯片出口管制",
+      "title_cn": "利通电子董事长邵树伟辞职，此前被美方指控违反芯片出口管制",
+      "published_at": "2026-12-16T14:20:11.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-16T16:21:02",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "利通电子",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": 37.3382,
+      "lon": -121.8863,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "2f5d80ccf2",
+          "url": "https://laoyaoba.com/n/1157263",
+          "title": "利通电子董事长邵树伟辞职，此前被美方指控违反芯片出口管制",
+          "title_cn": "利通电子董事长邵树伟辞职，此前被美方指控违反芯片出口管制",
+          "source": "aijiwei",
+          "published_at": "2026-12-16T14:20:11.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
