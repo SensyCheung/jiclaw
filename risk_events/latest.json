@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T10:16:59+00:00",
+  "generated_at": "2026-12-16T11:20:44+00:00",
   "count": 304,
   "feed": {
     "max_age_days": 90,
@@ -9036,6 +9036,15 @@
           "source": "aijiwei",
           "published_at": null,
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "38d250bb97",
+          "url": "https://laoyaoba.com/n/1156651",
+          "title": "【老王看产业】2026年度半导体产业十大事件与2027年预测",
+          "title_cn": "【老王看产业】2026年度半导体产业十大事件与2027年预测",
+          "source": "aijiwei",
+          "published_at": "2026-12-16T10:34:05.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -9043,7 +9052,7 @@
         "litigation",
         "other"
       ],
-      "source_count": 20,
+      "source_count": 21,
       "primary_event_type": "export_control"
     },
     {
