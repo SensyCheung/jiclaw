@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T08:18:30+00:00",
-  "count": 301,
+  "generated_at": "2026-12-16T09:17:58+00:00",
+  "count": 303,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10764,6 +10764,44 @@
       "primary_event_type": "earnings"
     },
     {
+      "post_id": "b4335b23cb",
+      "dedup_key": "012aeaaa86d2",
+      "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+      "url": "http://www.businesswire.com/news/home/20261216408498/en/Nidec-Announces-the-Record-of-Impairment-Losses-on-Non-financial-Assets-Reversal-of-Provisions-for-Loss-of-Contract-and-Special-Investigation-and-Related-Expenses/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+      "title": "Nidec Announces the Record of Impairment Losses on Non-financial Assets, Reversal of Provisions for Loss of Contract and Special Investigation and Related Expenses",
+      "title_cn": "尼得科(Nidec)宣布记录非金融资产减值损失、合同亏损拨备转回以及特别调查及相关费用",
+      "published_at": "2026-12-16T09:05:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-16T09:08:38",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "尼得科(Nidec)",
+      "site": "京都",
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-09-30",
+      "sources": [
+        {
+          "post_id": "b4335b23cb",
+          "url": "http://www.businesswire.com/news/home/20261216408498/en/Nidec-Announces-the-Record-of-Impairment-Losses-on-Non-financial-Assets-Reversal-of-Provisions-for-Loss-of-Contract-and-Special-Investigation-and-Related-Expenses/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+          "title": "Nidec Announces the Record of Impairment Losses on Non-financial Assets, Reversal of Provisions for Loss of Contract and Special Investigation and Related Expenses",
+          "title_cn": "尼得科(Nidec)宣布记录非金融资产减值损失、合同亏损拨备转回以及特别调查及相关费用",
+          "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+          "published_at": "2026-12-16T09:05:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
+    },
+    {
       "post_id": "5e885617cc",
       "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
       "url": "http://www.businesswire.com/news/home/20261105578044/en/indie-Reports-Third-Quarter-2026-Results-Delivering-31-Year-over-Year-Revenue-Growth/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
@@ -12735,6 +12773,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "geopolitical"
+    },
+    {
+      "post_id": "1f6e18b642",
+      "dedup_key": "26aac0221aa9",
+      "source": "https://www.trendforce.com/feed/Semiconductors.html",
+      "url": "https://www.trendforce.com/presscenter/news/20261216-13355.html",
+      "title": "EML and CW-DFB LD Chips Become Strategic Assets in the AI Era, with Demand Set to Reach 4.95 Billion Units by 2031, Says TrendForce",
+      "title_cn": "TrendForce：EML 和 CW-DFB LD 芯片成为 AI 时代战略资产，2031 年需求预计将达 49.5 亿颗",
+      "published_at": "2026-12-16T08:24:49.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-16T09:09:41",
+      "is_risk_event": true,
+      "event_type": "other",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "1f6e18b642",
+          "url": "https://www.trendforce.com/presscenter/news/20261216-13355.html",
+          "title": "EML and CW-DFB LD Chips Become Strategic Assets in the AI Era, with Demand Set to Reach 4.95 Billion Units by 2031, Says TrendForce",
+          "title_cn": "TrendForce：EML 和 CW-DFB LD 芯片成为 AI 时代战略资产，2031 年需求预计将达 49.5 亿颗",
+          "source": "https://www.trendforce.com/feed/Semiconductors.html",
+          "published_at": "2026-12-16T08:24:49.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "other"
+      ],
+      "source_count": 1,
+      "primary_event_type": "other"
     },
     {
       "post_id": "8d93d8f57c",
