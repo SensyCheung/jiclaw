@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T09:17:58+00:00",
-  "count": 303,
+  "generated_at": "2026-12-16T10:16:59+00:00",
+  "count": 304,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -241,6 +241,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "dc01fcf21c",
+      "dedup_key": "617e27da52f3",
+      "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+      "url": "http://www.businesswire.com/news/home/20261216804335/en/Nidec-Announces-Disclaimer-of-Review-Conclusion-for-the-Financial-Results-for-the-First-Quarter-of-the-Fiscal-Year-Ending-March-31-2027-and-the-Semi-Annual-Securities-Report-for-the-Fiscal-Year-Ending-March-31-2027/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+      "title": "Nidec Announces Disclaimer of Review Conclusion for the Financial Results for the First Quarter of the Fiscal Year Ending March 31, 2027, and the Semi-Annual Securities Report for the Fiscal Year Ending March 31, 2027",
+      "title_cn": "尼得科（Nidec）宣布对截至2027年3月31日财年第一季度财务业绩及半年度证券报告的审查结论不予发表意见",
+      "published_at": "2026-12-16T09:11:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-16T10:08:47",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "尼得科(Nidec)",
+      "site": "京都",
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-16",
+      "sources": [
+        {
+          "post_id": "dc01fcf21c",
+          "url": "http://www.businesswire.com/news/home/20261216804335/en/Nidec-Announces-Disclaimer-of-Review-Conclusion-for-the-Financial-Results-for-the-First-Quarter-of-the-Fiscal-Year-Ending-March-31-2027-and-the-Semi-Annual-Securities-Report-for-the-Fiscal-Year-Ending-March-31-2027/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+          "title": "Nidec Announces Disclaimer of Review Conclusion for the Financial Results for the First Quarter of the Fiscal Year Ending March 31, 2027, and the Semi-Annual Securities Report for the Fiscal Year Ending March 31, 2027",
+          "title_cn": "尼得科（Nidec）宣布对截至2027年3月31日财年第一季度财务业绩及半年度证券报告的审查结论不予发表意见",
+          "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+          "published_at": "2026-12-16T09:11:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
     },
     {
       "post_id": "ae70b6e6b4",
