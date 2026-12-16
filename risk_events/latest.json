@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T11:20:44+00:00",
+  "generated_at": "2026-12-16T13:24:10+00:00",
   "count": 304,
   "feed": {
     "max_age_days": 90,
@@ -272,12 +272,21 @@
           "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
           "published_at": "2026-12-16T09:11:58.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "6d4680bb8d",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news107.html",
+          "title": "ニデック戒田社長「上場維持に全力を尽くす」　監査手続きは長期化",
+          "title_cn": "尼得科(Nidec)戒田社长：“将全力以赴维持上市” 审计程序长期化",
+          "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
+          "published_at": "2026-12-16T12:53:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "earnings"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "earnings"
     },
     {
