@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-17T17:16:56+00:00",
+  "generated_at": "2026-12-17T18:10:39+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 1,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://semiwiki.com/semiconductor-services/tuple-technologies/376884-cto-interview-with-ashok-mehta-of-avestra/",
-      "title": "CTO Interview with Ashok Mehta of Avestra",
-      "image_count": 1,
-      "site": "semiwiki.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-01T18:09:38+00:00",
-      "profile_id": "semiwiki",
-      "template": "T2_text_analysis",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/blog/inside-electronics/podcast/55422224/electronic-design-reducing-the-size-complexity-and-cost-of-functional-test",
       "title": "Reducing the Size, Complexity, and Cost of Functional Test",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-17T17:16:56+00:00",
       "profile_id": "vendor_tech_blog",
       "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/eda/377577-cto-interview-with-wuxi-li-of-agentrys/",
+      "title": "CTO Interview with Wuxi Li of Agentrys",
+      "image_count": 1,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-17T18:10:39+00:00",
+      "profile_id": "semiwiki",
+      "template": "T2_text_analysis",
       "auto_publish": true
     }
   ]
