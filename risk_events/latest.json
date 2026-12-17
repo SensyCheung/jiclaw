@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T03:17:27+00:00",
+  "generated_at": "2026-12-17T10:22:34+00:00",
   "count": 309,
   "feed": {
     "max_age_days": 90,
@@ -6464,12 +6464,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-13T14:21:33.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "431d780f37",
+          "url": "https://laoyaoba.com/n/1157559",
+          "title": "BIS新规与中国智驾芯片：从算力竞赛到“资格赛”",
+          "title_cn": "BIS新规与中国智驾芯片：从算力竞赛到“资格赛”",
+          "source": "aijiwei",
+          "published_at": "2026-12-17T09:32:39.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 4,
+      "source_count": 5,
       "primary_event_type": "export_control"
     },
     {
