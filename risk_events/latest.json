@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T17:24:55+00:00",
-  "count": 312,
+  "generated_at": "2026-12-17T21:17:45+00:00",
+  "count": 313,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -4875,6 +4875,44 @@
           "title_cn": "甲骨文因美国芯片新规取消合作，将退还客户约133亿美元预付款",
           "source": "aijiwei",
           "published_at": "2026-12-16T14:06:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "b897f82472",
+      "dedup_key": "6cd4c44eacad",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+      "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+      "title_cn": "卢特尼克称走私的 NVIDIA 芯片经由 Dell 和 Supermicro 流入中国",
+      "published_at": "2026-12-17T20:29:57.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-17T21:08:51",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Supermicro",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "b897f82472",
+          "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+          "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+          "title_cn": "卢特尼克称走私的 NVIDIA 芯片经由 Dell 和 Supermicro 流入中国",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-17T20:29:57.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
