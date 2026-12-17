@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T13:09:53+00:00",
+  "generated_at": "2026-12-17T14:17:10+00:00",
   "count": 309,
   "feed": {
     "max_age_days": 90,
@@ -4478,7 +4478,7 @@
       "event_type": "capacity_disruption",
       "hazard_class": "market",
       "entity": "三星电子(Samsung Electronics), Modine Manufacturing",
-      "site": null,
+      "site": "韩国",
       "country_region": "美国",
       "lat": null,
       "lon": null,
@@ -4505,6 +4505,15 @@
           "source": "tweaktown",
           "published_at": "2026-12-12T02:17:00.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "a453572875",
+          "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
+          "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+          "title_cn": "中国 AI 巨头寻求缩减与三星、SK海力士的存储芯片采购协议",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-17T13:27:20.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -4512,7 +4521,7 @@
         "mna"
       ],
       "primary_event_type": "capacity_disruption",
-      "source_count": 2
+      "source_count": 3
     },
     {
       "post_id": "8368c57bf5",
