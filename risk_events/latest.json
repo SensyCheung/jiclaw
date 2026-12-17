@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T10:22:34+00:00",
+  "generated_at": "2026-12-17T13:09:53+00:00",
   "count": 309,
   "feed": {
     "max_age_days": 90,
@@ -12104,6 +12104,54 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "dd9ac9e304",
+      "dedup_key": "99353f992a6a",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-tightens-tracking-of-ai-gpus-in-southeast-asia-as-chinese-chip-smuggling-draws-scrutiny-report-claims-cloud-providers-must-join-monitoring-program-to-qualify-for-official-partner-status",
+      "title": "Nvidia tightens tracking of AI GPUs in Southeast Asia as Chinese chip smuggling draws scrutiny, report claims",
+      "title_cn": "报道称，随着中国芯片走私引发审查，英伟达在东南亚收紧对AI GPU的追踪",
+      "published_at": "2026-11-06T13:49:29.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-11-06T15:45:43",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA",
+      "site": "东南亚",
+      "country_region": "中国",
+      "severity": 0.7,
+      "affected_products": [
+        "AI chip",
+        "GPU"
+      ],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "dd9ac9e304",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-tightens-tracking-of-ai-gpus-in-southeast-asia-as-chinese-chip-smuggling-draws-scrutiny-report-claims-cloud-providers-must-join-monitoring-program-to-qualify-for-official-partner-status",
+          "title": "Nvidia tightens tracking of AI GPUs in Southeast Asia as Chinese chip smuggling draws scrutiny, report claims",
+          "title_cn": "报道称，随着中国芯片走私引发审查，英伟达在东南亚收紧对AI GPU的追踪",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-11-06T13:49:29.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "f3e3663614",
+          "url": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
+          "title": "US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan",
+          "title_cn": "美国政府曾获预警：中国台湾地区存在“系统性、工业规模”的 AI 芯片走私活动",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-17T12:10:34.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 2,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "692eb54b93",
       "dedup_key": "9482426a178e",
       "source": "https://www.tomshardware.com/feeds.xml",
@@ -12608,45 +12656,6 @@
           "source": "aijiwei",
           "published_at": null,
           "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 1,
-      "primary_event_type": "export_control"
-    },
-    {
-      "post_id": "dd9ac9e304",
-      "dedup_key": "99353f992a6a",
-      "source": "https://www.tomshardware.com/feeds.xml",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-tightens-tracking-of-ai-gpus-in-southeast-asia-as-chinese-chip-smuggling-draws-scrutiny-report-claims-cloud-providers-must-join-monitoring-program-to-qualify-for-official-partner-status",
-      "title": "Nvidia tightens tracking of AI GPUs in Southeast Asia as Chinese chip smuggling draws scrutiny, report claims",
-      "title_cn": "报道称，随着中国芯片走私引发审查，英伟达在东南亚收紧对AI GPU的追踪",
-      "published_at": "2026-11-06T13:49:29.000Z",
-      "llm": "gemini:gemini-flash-lite-latest",
-      "ingested_at": "2026-11-06T15:45:43",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "NVIDIA",
-      "site": "东南亚",
-      "country_region": "中国",
-      "severity": 0.4,
-      "affected_products": [
-        "AI chip",
-        "GPU"
-      ],
-      "occurred_at": null,
-      "sources": [
-        {
-          "post_id": "dd9ac9e304",
-          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-tightens-tracking-of-ai-gpus-in-southeast-asia-as-chinese-chip-smuggling-draws-scrutiny-report-claims-cloud-providers-must-join-monitoring-program-to-qualify-for-official-partner-status",
-          "title": "Nvidia tightens tracking of AI GPUs in Southeast Asia as Chinese chip smuggling draws scrutiny, report claims",
-          "title_cn": "报道称，随着中国芯片走私引发审查，英伟达在东南亚收紧对AI GPU的追踪",
-          "source": "https://www.tomshardware.com/feeds.xml",
-          "published_at": "2026-11-06T13:49:29.000Z",
-          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
