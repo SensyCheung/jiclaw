@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-17T13:01:52+00:00",
+  "generated_at": "2026-12-17T13:11:11+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "http://idw-online.de/en/news881721",
-      "title": "How researchers learn from animals: Bringing out the wolf in a robot",
-      "image_count": 2,
-      "site": "idw-online.de",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-11-30T15:03:35+00:00",
-      "profile_id": "research_university",
-      "template": "T9_research_note",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/blogs/mannerisms/markets/a-chummy-old-world-2026-11/",
       "title": "A Chummy Old World",
@@ -3666,6 +3654,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-17T13:01:52+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support",
+      "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-17T13:11:11+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
