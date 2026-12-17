@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T00:16:54+00:00",
-  "count": 308,
+  "generated_at": "2026-12-17T03:17:27+00:00",
+  "count": 309,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -281,12 +281,21 @@
           "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
           "published_at": "2026-12-16T12:53:58.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "99ed599469",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/17/news047.html",
+          "title": "ニデック、営業益通期2500億円予想「やっと自分たちの足で歩き始めている」",
+          "title_cn": "尼得科(Nidec)上调全财年营业利润预期至2500亿日元，“终于开始用自己的双脚行走了”",
+          "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
+          "published_at": "2026-12-17T01:59:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "earnings"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "earnings"
     },
     {
@@ -4368,6 +4377,44 @@
         "capacity_disruption"
       ],
       "source_count": 5,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "ee5fbeabab",
+      "dedup_key": "c536ac904741",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/delusions/intel-conundrum-2026-12/",
+      "title": "Intel Conundrum",
+      "title_cn": "Intel 的困局",
+      "published_at": "2026-12-17T01:01:33.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-17T03:08:46",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "Intel",
+      "site": "俄勒冈厂, 亚利桑那州 Fab 42, 亚利桑那州 Fab 52",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "ee5fbeabab",
+          "url": "https://www.electronicsweekly.com/blogs/mannerisms/delusions/intel-conundrum-2026-12/",
+          "title": "Intel Conundrum",
+          "title_cn": "Intel 的困局",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-17T01:01:33.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
       "primary_event_type": "capacity_disruption"
     },
     {
