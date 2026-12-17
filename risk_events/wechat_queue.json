@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-17T18:10:39+00:00",
+  "generated_at": "2026-12-17T20:08:44+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 1,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicdesign.com/blog/inside-electronics/podcast/55422224/electronic-design-reducing-the-size-complexity-and-cost-of-functional-test",
-      "title": "Reducing the Size, Complexity, and Cost of Functional Test",
-      "image_count": 6,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-01T19:09:39+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
-    {
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/",
-      "title": "What’s New for Game Developers: AI Animation and RTX Tools",
-      "image_count": 6,
-      "site": "developer.nvidia.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-01T19:16:48+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
       "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
@@ -3668,6 +3644,30 @@
       "discovered_at": "2026-12-17T18:10:39+00:00",
       "profile_id": "semiwiki",
       "template": "T2_text_analysis",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/power/video/55425988/electronic-design-motor-control-mcus-support-load-bearing-robotic-legs",
+      "title": "Motor-Control MCUs Support Load-Bearing Robotic Legs",
+      "image_count": 6,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-17T20:08:26+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
+      "title": "Consumer external SSD prices plunge by up to 60% in Japan",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-17T20:08:44+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]
