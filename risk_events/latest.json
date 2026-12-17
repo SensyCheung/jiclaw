@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T14:17:10+00:00",
-  "count": 309,
+  "generated_at": "2026-12-17T17:24:55+00:00",
+  "count": 312,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -203,6 +203,87 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "35bdd332ad",
+      "dedup_key": "d0426323fe58",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+      "title": "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal",
+      "title_cn": "卢特尼克在关于英伟达丑闻的激烈听证会上与美国议员争论",
+      "published_at": "2026-12-17T13:42:04.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-17T17:15:14",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-17",
+      "sources": [
+        {
+          "post_id": "35bdd332ad",
+          "url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+          "title": "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal",
+          "title_cn": "卢特尼克在关于英伟达丑闻的激烈听证会上与美国议员争论",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-17T13:42:04.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "69b5b5f942",
+      "dedup_key": "4009383049c5",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+      "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
+      "title_cn": "富士康因员工盗窃NVIDIA B200 GPU而将其解雇",
+      "published_at": "2026-12-17T15:14:57.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-17T17:10:31",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "富士康(Foxconn), NVIDIA",
+      "site": "新竹厂",
+      "country_region": "中国台湾",
+      "lat": 24.7826,
+      "lon": 120.9939,
+      "severity": 0.3,
+      "affected_products": [
+        "GPU",
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-17",
+      "sources": [
+        {
+          "post_id": "69b5b5f942",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+          "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
+          "title_cn": "富士康因员工盗窃NVIDIA B200 GPU而将其解雇",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-17T15:14:57.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
+    {
       "post_id": "e7f92eca31",
       "dedup_key": "a97a51172eab",
       "source": "https://www.ft.com/semiconductors?format=rss",
@@ -328,6 +409,47 @@
           "source": "aijiwei",
           "published_at": "2026-12-16T14:28:08.000Z",
           "llm": "zhipu:GLM-4.7-Flash"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "a4e882ab10",
+      "dedup_key": "17193626baa4",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/manufacturing/former-samsung-employee-sentenced-to-eight-years-in-prison-over-alleged-cxmt-information-leak-suspects-family-states-he-was-tipping-off-south-korean-intelligence-on-leaked-samsung-technologies-from-chinese-memory-maker",
+      "title": "Former Samsung employee sentenced to eight years in prison over alleged CXMT information leak",
+      "title_cn": "前三星员工因涉嫌泄露长鑫存储(CXMT)信息被判八年监禁",
+      "published_at": "2026-12-17T16:14:57.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-17T17:10:08",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "长鑫存储(CXMT), 三星(Samsung)",
+      "site": "合肥",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [
+        "DRAM",
+        "NAND"
+      ],
+      "occurred_at": "2026-12-16",
+      "sources": [
+        {
+          "post_id": "a4e882ab10",
+          "url": "https://www.tomshardware.com/tech-industry/manufacturing/former-samsung-employee-sentenced-to-eight-years-in-prison-over-alleged-cxmt-information-leak-suspects-family-states-he-was-tipping-off-south-korean-intelligence-on-leaked-samsung-technologies-from-chinese-memory-maker",
+          "title": "Former Samsung employee sentenced to eight years in prison over alleged CXMT information leak",
+          "title_cn": "前三星员工因涉嫌泄露长鑫存储(CXMT)信息被判八年监禁",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-17T16:14:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
