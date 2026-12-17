@@ -524,6 +524,23 @@ https://hnrss.org/newest?q=semiconductor&points=50
 官方 `news.ycombinator.com/rss` 返回 419、自建 RSSHub 的 `/hackernews/rss` 返回 503，
 故不用这两条。
 
+## The Elec（韩国 thelec.net）
+
+韩国半导体产业源。2026-12 站点改版，三条都变了，旧配置会静默抓到 0 条：
+
+1. **Feed URL**：旧的半导体栏目 feed `thelec.net/rss/S1N3.xml` 已失效
+   （301 → `www.thelec.net/rss/S1N3.xml` → 404）。官网首页现在只声明一个 feed：
+   `https://cdn.thelec.net/rss/gn_rss_allArticle.xml`（전체기사 = 全部文章）。
+2. **站名映射**：`cdn.thelec.net` 归回 `thelec`，保持 Notion Website 字段不变、
+   且让标题预判按 `thelec` 命中。
+3. **正文选择器**：`section#user-container` 换成 `section#articleViewCon > div.article-body`，
+   旧选择器取不到正文（`fetch_site_specific_content` 两个都试，兼容旧版）。
+
+新 feed 是**全文章**：50 条里只有约 10 条标 `Semiconductor`，其余是电池/国防/IT/家电。
+所以 `thelec` 已加进 `TITLE_PRESCREEN_SITES`，在标题阶段批量剔除非半导体，
+避免正文级分类被噪声淹没、也省模型调用。feed 本身约 224KB、抓取约 26 秒，
+在 `_parse_feed` 的 180 秒超时内。
+
 ## 日本媒体：EE Times Japan / MONOist（ITmedia 系）
 
 日本半导体产业源此前是空白（只有韩国 thelec / etnews）。实测日本主流媒体基本不开 RSS：

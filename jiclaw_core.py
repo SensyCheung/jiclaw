@@ -219,6 +219,8 @@ TITLE_PRESCREEN_SITES = frozenset({
     "aijiwei",
     "hnrss",     # Hacker News：即使按关键词搜，也混大量泛科技/软件条目
     "monoist",   # MONOist 制造业综合：食品机械/化学设备/汽车产线混在半导体里
+    "thelec",    # The Elec 新全文章 feed：只剩 전체기사，半导体只占约 1/5，
+                 # 其余是电池/国防/游戏/家电，须按标题预判筛掉非半导体
 })
 
 _TITLE_PRESCREEN_PROMPT = """判断下面每个新闻标题是否与半导体/芯片产业直接相关。
@@ -693,9 +695,15 @@ def fetch_article_content(url: str) -> str:
 def fetch_site_specific_content(url: str, soup) -> str:
     """针对特定网站的正文提取规则"""
 
-    # thelec.net
+    # thelec.net —— 2026-12 站点改版：正文容器从 section#user-container 换成
+    # section#articleViewCon > div.article-body（外层 section 还含图片说明/相关推荐，
+    # 取 article-body 更干净）。旧选择器已取不到正文，必须两个都试。
     if "thelec.net" in url:
-        node = soup.select_one("section#user-container")
+        node = soup.select_one("section#articleViewCon div.article-body")
+        if not node:
+            node = soup.select_one("section#articleViewCon")
+        if not node:
+            node = soup.select_one("section#user-container")  # 旧版兜底
         if node:
             return node.get_text(separator="\n", strip=True)
 
@@ -2019,6 +2027,8 @@ def get_website_name(feed_url: str) -> str:
     domain_map = {
         "trendfore.com": "trendfore",
         "thelec.net": "thelec",
+        # 2026-12 改版后 feed 挪到 cdn 子域，归回同一个站名（也保证标题预判按 thelec 命中）
+        "cdn.thelec.net": "thelec",
         "tomshardware.com": "tomshardware",
         "newsroom.lamresearch.com": "Lam Research",
         "ir.appliedmaterials.com": "Applied Materials",
