@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:38:06+00:00",
-  "count": 307,
+  "generated_at": "2026-12-17T00:16:54+00:00",
+  "count": 308,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -1922,6 +1922,46 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "5e4055dff3",
+      "dedup_key": "23432f483928",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1157297",
+      "title": "【辞职】603629董事长辞职！被指违反美管制",
+      "title_cn": "【辞职】603629董事长辞职！被指违反美国管制",
+      "published_at": "2026-12-16T23:32:53.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-17T00:16:22",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "利通电子",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU"
+      ],
+      "occurred_at": "2026-12-08",
+      "sources": [
+        {
+          "post_id": "5e4055dff3",
+          "url": "https://laoyaoba.com/n/1157297",
+          "title": "【辞职】603629董事长辞职！被指违反美管制",
+          "title_cn": "【辞职】603629董事长辞职！被指违反美国管制",
+          "source": "aijiwei",
+          "published_at": "2026-12-16T23:32:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "5c1b95303b",
       "dedup_key": "963777f36e3d",
       "source": "https://www.ft.com/semiconductors?format=rss",
@@ -3672,6 +3712,15 @@
           "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
           "published_at": "2026-12-09T01:00:06.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "1f5c989c5d",
+          "url": "https://laoyaoba.com/n/1157318",
+          "title": "【头条】黄仁勋再曝2段婚外情!英伟达董事会被调查；特朗普:愿向中国出口更多芯片；超6500亿砸向晶圆厂",
+          "title_cn": "【头条】黄仁勋再曝2段婚外情！英伟达董事会被调查；特朗普：愿向中国出口更多芯片；超6500亿砸向晶圆厂",
+          "source": "aijiwei",
+          "published_at": "2026-12-16T23:32:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -3680,7 +3729,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 9
+      "source_count": 10
     },
     {
       "post_id": "94d2ce37d3",
