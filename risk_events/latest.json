@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T05:20:25+00:00",
-  "count": 315,
+  "generated_at": "2026-12-18T07:17:43+00:00",
+  "count": 316,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -4059,13 +4059,22 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-15T11:55:25.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "7ca3ddb7e5",
+          "url": "https://www.trendforce.com/presscenter/news/20261218-13365.html",
+          "title": "Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26, with Custom Chip Business Driving Broadcom’s Industry-Leading Growth, Says TrendForce",
+          "title_cn": "TrendForce：全球十大IC设计公司2026年第三季度营收同比增长81%，定制芯片业务推动博通行业领先增长",
+          "source": "https://www.trendforce.com/feed/Semiconductors.html",
+          "published_at": "2026-12-18T06:24:40.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control",
         "litigation"
       ],
-      "source_count": 4,
+      "source_count": 5,
       "primary_event_type": "export_control"
     },
     {
@@ -5305,6 +5314,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "b5d2fa33be",
+      "dedup_key": "2d72b040cd3e",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+      "title": "DRAM spot price continues to fall",
+      "title_cn": "DRAM现货价格持续下跌",
+      "published_at": "2026-12-18T06:15:51.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-18T07:08:37",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美光科技(Micron)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "DRAM"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "b5d2fa33be",
+          "url": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+          "title": "DRAM spot price continues to fall",
+          "title_cn": "DRAM现货价格持续下跌",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-18T06:15:51.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "06299e9a40",
