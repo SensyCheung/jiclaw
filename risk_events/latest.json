@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T07:17:43+00:00",
+  "generated_at": "2026-12-18T08:17:13+00:00",
   "count": 316,
   "feed": {
     "max_age_days": 90,
@@ -4068,13 +4068,22 @@
           "source": "https://www.trendforce.com/feed/Semiconductors.html",
           "published_at": "2026-12-18T06:24:40.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "3dd4cc3be2",
+          "url": "https://laoyaoba.com/n/1158052",
+          "title": "机构：Q3全球前十大IC设计厂商营收同比增长81%，达1685.7亿美元",
+          "title_cn": "机构：Q3全球前十大IC设计厂商营收同比增长81%，达1685.7亿美元",
+          "source": "aijiwei",
+          "published_at": "2026-12-18T07:16:26.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control",
         "litigation"
       ],
-      "source_count": 5,
+      "source_count": 6,
       "primary_event_type": "export_control"
     },
     {
@@ -4162,16 +4171,16 @@
       "post_id": "0aeb4884df",
       "dedup_key": "50774a62edd1",
       "source": "aijiwei",
-      "url": "https://laoyaoba.com/n/1155247",
+      "url": "https://laoyaoba.com/n/1158066",
       "title": "【IC】中国将反制美国芯片和AI限制",
-      "title_cn": "中国将反制美国芯片和AI限制",
+      "title_cn": "美国称将出台新措施追踪芯片去向，外交部回应",
       "published_at": "2026-12-11T23:38:34.000Z",
       "llm": "gemini:gemini-3.1-flash-lite",
       "ingested_at": "2026-12-12T00:18:40",
       "is_risk_event": true,
       "event_type": "export_control",
       "hazard_class": "regulatory",
-      "entity": "美国商务部, 中华人民共和国商务部",
+      "entity": "美国商务部工业暨安全局(BIS)",
       "site": null,
       "country_region": "美国",
       "lat": null,
@@ -4191,12 +4200,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-11T23:38:34.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "3c587b5aa5",
+          "url": "https://laoyaoba.com/n/1158066",
+          "title": "美国称将出台新措施追踪芯片去向，外交部回应",
+          "title_cn": "美国称将出台新措施追踪芯片去向，外交部回应",
+          "source": "aijiwei",
+          "published_at": "2026-12-18T08:05:26.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {

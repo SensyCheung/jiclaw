@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-18T07:08:48+00:00",
+  "generated_at": "2026-12-18T08:15:51+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/business/thales-and-cisco-to-build-european-orbital-datacentres-2026-12/",
-      "title": "Thales and Cisco to build European orbital datacentres",
-      "image_count": 12,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-02T08:08:24+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/news/business/analog-bits-joins-eus-chips-ju-2026-12/",
       "title": "Analog Bits joins EuroCDP",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-18T07:08:48+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.imec-int.com/en/articles/unlocking-z-pitch-scaling-next-generation-3d-nand-flash-0",
+      "title": "Unlocking z-pitch scaling for next-generation 3D NAND flash",
+      "image_count": 22,
+      "site": "imec-int.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-18T08:15:51+00:00",
+      "profile_id": "imec",
+      "template": "T3_press_release",
       "auto_publish": true
     }
   ]
