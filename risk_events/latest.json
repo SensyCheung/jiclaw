@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T14:22:09+00:00",
-  "count": 321,
+  "generated_at": "2026-12-18T15:17:33+00:00",
+  "count": 322,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -163,6 +163,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "86bd65e767",
+      "dedup_key": "6dc143b8dacf",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1158339",
+      "title": "银河微电拟合计出资1.09亿元收购上海陆芯82.68%股权 布局IGBT领域 尚需股东大会审议",
+      "title_cn": "银河微电拟合计出资1.09亿元收购上海陆芯82.68%股权 布局IGBT领域 尚需股东大会审议",
+      "published_at": "2026-12-18T14:46:06.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-18T15:17:11",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "financial",
+      "entity": "银河微电,上海陆芯电子科技有限公司",
+      "site": "上海",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-19",
+      "sources": [
+        {
+          "post_id": "86bd65e767",
+          "url": "https://laoyaoba.com/n/1158339",
+          "title": "银河微电拟合计出资1.09亿元收购上海陆芯82.68%股权 布局IGBT领域 尚需股东大会审议",
+          "title_cn": "银河微电拟合计出资1.09亿元收购上海陆芯82.68%股权 布局IGBT领域 尚需股东大会审议",
+          "source": "aijiwei",
+          "published_at": "2026-12-18T14:46:06.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "f6ff56e235",
