@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T10:16:58+00:00",
-  "count": 318,
+  "generated_at": "2026-12-18T12:22:06+00:00",
+  "count": 319,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -257,6 +257,56 @@
       ],
       "source_count": 3,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "cea5867672",
+      "dedup_key": "6906c893bac3",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
+      "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
+      "title_cn": "美国参议院要求英伟达董事会成员及总法律顾问就中国 AI 芯片走私调查进行作证",
+      "published_at": "2026-12-18T11:59:56.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-18T12:13:39",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-18",
+      "sources": [
+        {
+          "post_id": "cea5867672",
+          "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
+          "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
+          "title_cn": "美国参议院要求英伟达董事会成员及总法律顾问就中国 AI 芯片走私调查进行作证",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-18T11:59:56.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "4bc9595014",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling",
+          "title": "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling",
+          "title_cn": "卢特尼克指责英伟达，就芯片走私问题加大施压",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+          "published_at": "2026-12-18T12:01:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control",
+        "litigation"
+      ],
+      "primary_event_type": "export_control",
+      "source_count": 2
     },
     {
       "post_id": "63c3056610",
