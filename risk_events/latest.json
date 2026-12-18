@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T15:17:33+00:00",
-  "count": 322,
+  "generated_at": "2026-12-18T17:21:59+00:00",
+  "count": 323,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -4433,6 +4433,44 @@
           "title_cn": "利通电子董事长邵树伟辞职，此前被美方指控违反芯片出口管制",
           "source": "aijiwei",
           "published_at": "2026-12-16T14:20:11.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "98353b615a",
+      "dedup_key": "6d694cdf2eca",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-arqorem-in-desperate-effort-to-skirt-us-router-ban-parent-company-cites-confusion-over-chinese-ties-for-rebrand",
+      "title": "TP-Link Systems changes name to Arqorem in desperate effort to skirt US router ban",
+      "title_cn": "TP-Link Systems 更名为 Arqorem，试图规避美国路由器禁令",
+      "published_at": "2026-12-18T16:29:56.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-18T17:08:53",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Arqorem",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "98353b615a",
+          "url": "https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-arqorem-in-desperate-effort-to-skirt-us-router-ban-parent-company-cites-confusion-over-chinese-ties-for-rebrand",
+          "title": "TP-Link Systems changes name to Arqorem in desperate effort to skirt US router ban",
+          "title_cn": "TP-Link Systems 更名为 Arqorem，试图规避美国路由器禁令",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-18T16:29:56.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
