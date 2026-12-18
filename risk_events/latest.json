@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T08:17:13+00:00",
-  "count": 316,
+  "generated_at": "2026-12-18T09:18:35+00:00",
+  "count": 317,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -220,7 +220,7 @@
       "country_region": "日本",
       "lat": null,
       "lon": null,
-      "severity": 0.3,
+      "severity": 0.4,
       "affected_products": [],
       "occurred_at": "2026-12-18",
       "sources": [
@@ -241,13 +241,60 @@
           "source": "https://rss.itmedia.co.jp/rss/2.0/monoist.xml",
           "published_at": "2026-12-18T04:29:56.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "26efbb5732",
+          "url": "https://laoyaoba.com/n/1158101",
+          "title": "22.5亿美元！瑞萨电子宣布收购美国软件公司Aras",
+          "title_cn": "22.5亿美元！瑞萨电子宣布收购美国软件公司Aras",
+          "source": "aijiwei",
+          "published_at": "2026-12-18T08:45:55.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "mna"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "63c3056610",
+      "dedup_key": "d53afe53efff",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1158078",
+      "title": "高通确认启动全球裁员 收购而来的Alphawave约5%员工将被裁",
+      "title_cn": "高通确认启动全球裁员 收购而来的Alphawave约5%员工将被裁",
+      "published_at": "2026-12-18T08:34:55.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-18T09:18:05",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "高通(Qualcomm)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-18",
+      "sources": [
+        {
+          "post_id": "63c3056610",
+          "url": "https://laoyaoba.com/n/1158078",
+          "title": "高通确认启动全球裁员 收购而来的Alphawave约5%员工将被裁",
+          "title_cn": "高通确认启动全球裁员 收购而来的Alphawave约5%员工将被裁",
+          "source": "aijiwei",
+          "published_at": "2026-12-18T08:34:55.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
     },
     {
       "post_id": "35bdd332ad",
