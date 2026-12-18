@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T13:16:55+00:00",
-  "count": 320,
+  "generated_at": "2026-12-18T14:22:09+00:00",
+  "count": 321,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -4214,13 +4214,23 @@
           "source": "aijiwei",
           "published_at": "2026-12-18T07:16:26.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "5a70edea08",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+          "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
+          "title_cn": "Nvidia 将以每 GPU 小时 5 美元的价格向客户出租 AI 服务器，以替代销售模式，从而遏制走私到中国",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-18T13:52:24.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control",
+        "geopolitical",
         "litigation"
       ],
-      "source_count": 6,
+      "source_count": 7,
       "primary_event_type": "export_control"
     },
     {
@@ -4589,6 +4599,47 @@
           "title_cn": "爱集微发布《JW中美限令动态周报》 解析芯片管制立法进展与产业影响",
           "source": "aijiwei",
           "published_at": "2026-12-14T10:08:32.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "2a550ed19b",
+      "dedup_key": "0e2d4292e2b3",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+      "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+      "title_cn": "华为要求客户自带 HBM 内存，因 NVIDIA 暂停发货",
+      "published_at": "2026-12-18T13:20:33.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-18T14:13:27",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "华为(Huawei), NVIDIA, 长鑫存储(CXMT)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "HBM",
+        "AI chip"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "2a550ed19b",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+          "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+          "title_cn": "华为要求客户自带 HBM 内存，因 NVIDIA 暂停发货",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-18T13:20:33.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
