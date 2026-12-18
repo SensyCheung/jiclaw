@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T12:22:06+00:00",
-  "count": 319,
+  "generated_at": "2026-12-18T13:16:55+00:00",
+  "count": 320,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -10474,6 +10474,47 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-11-25T12:29:58.000Z",
           "llm": "gemini:gemini-3.5-flash"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "f3296b24e4",
+      "dedup_key": "e36dd3f0c5c9",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
+      "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
+      "title_cn": "中国AI超大规模计算厂商寻求减少长期合约下的内存采购",
+      "published_at": "2026-12-18T12:29:56.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-18T13:08:54",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "台积电(TSMC), 三星(Samsung), 英伟达(Nvidia)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "DRAM",
+        "NAND"
+      ],
+      "occurred_at": "2026-11",
+      "sources": [
+        {
+          "post_id": "f3296b24e4",
+          "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
+          "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
+          "title_cn": "中国AI超大规模计算厂商寻求减少长期合约下的内存采购",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-18T12:29:56.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
