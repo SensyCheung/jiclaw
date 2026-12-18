@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T18:17:01+00:00",
+  "generated_at": "2026-12-18T19:22:07+00:00",
   "count": 324,
   "feed": {
     "max_age_days": 90,
@@ -10519,7 +10519,9 @@
       "lat": null,
       "lon": null,
       "severity": 0.5,
-      "affected_products": [],
+      "affected_products": [
+        "GPU"
+      ],
       "occurred_at": "2026-11",
       "sources": [
         {
@@ -10557,6 +10559,15 @@
           "source": "https://hnrss.org/newest?q=nvidia&points=50",
           "published_at": "2026-11-29T16:24:21.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "a9a271ec0a",
+          "url": "https://www.theinformation.com/articles/new-u-s-chip-restrictions-stalled-qatari-firms-data-center-deal-talks",
+          "title": "How New U.S. Chip Restrictions Stalled a Qatari Firm’s Data Center Deal Talks",
+          "title_cn": "美国新芯片限制如何导致卡塔尔公司的数据中心交易谈判停滞",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-18T18:34:27.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -10564,7 +10575,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 4
+      "source_count": 5
     },
     {
       "post_id": "336ee16b57",
