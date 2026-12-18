@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T22:17:18+00:00",
-  "count": 314,
+  "generated_at": "2026-12-18T03:20:20+00:00",
+  "count": 315,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -201,6 +201,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "bb9f1898da",
+      "dedup_key": "2cdbf9e6f84f",
+      "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+      "url": "http://www.businesswire.com/news/home/20261217172695/en/Renesas-to-Acquire-Aras-to-Connect-Product-Data-from-Design-to-Manufacturing-Through-Digital-Thread/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+      "title": "Renesas to Acquire Aras to Connect Product Data from Design to Manufacturing Through Digital Thread",
+      "title_cn": "瑞萨电子将收购 Aras，通过数字线程连接从设计到制造的产品数据",
+      "published_at": "2026-12-18T02:59:56.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-18T03:10:56",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "瑞萨电子(Renesas)",
+      "site": "日本",
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-18",
+      "sources": [
+        {
+          "post_id": "bb9f1898da",
+          "url": "http://www.businesswire.com/news/home/20261217172695/en/Renesas-to-Acquire-Aras-to-Connect-Product-Data-from-Design-to-Manufacturing-Through-Digital-Thread/?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa",
+          "title": "Renesas to Acquire Aras to Connect Product Data from Design to Manufacturing Through Digital Thread",
+          "title_cn": "瑞萨电子将收购 Aras，通过数字线程连接从设计到制造的产品数据",
+          "source": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXEMGSQ5SVFJdFUNdFkNaV1dDFUkQUhFUVl9dF0M=",
+          "published_at": "2026-12-18T02:59:56.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "35bdd332ad",
