@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-18T18:08:56+00:00",
+  "generated_at": "2026-12-18T21:08:47+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "http://idw-online.de/en/news881949",
-      "title": "RECODE: Communication Despite Radio Interference",
-      "image_count": 4,
-      "site": "idw-online.de",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-02T14:09:03+00:00",
-      "profile_id": "research_university",
-      "template": "T9_research_note",
-      "auto_publish": true
-    },
     {
       "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
       "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
@@ -3666,6 +3654,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-18T18:08:56+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
+      "image_count": 4,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-18T21:08:47+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
