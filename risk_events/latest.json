@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T17:21:59+00:00",
-  "count": 323,
+  "generated_at": "2026-12-18T18:17:01+00:00",
+  "count": 324,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -201,6 +201,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "0c472caf21",
+      "dedup_key": "6d2029f53dee",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-blacklists-megaspeed-s-indonesia-affiliate-to-widen-crackdown",
+      "title": "US Blacklists Megaspeed’s Indonesia Affiliate to Widen Crackdown",
+      "title_cn": "美国将 Megaspeed 的印尼附属公司列入黑名单，以扩大打击力度",
+      "published_at": "2026-12-18T17:56:53.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-18T18:13:41",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Megaspeed",
+      "site": "印度尼西亚",
+      "country_region": "印度尼西亚",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [],
+      "occurred_at": "2026-12-18",
+      "sources": [
+        {
+          "post_id": "0c472caf21",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-blacklists-megaspeed-s-indonesia-affiliate-to-widen-crackdown",
+          "title": "US Blacklists Megaspeed’s Indonesia Affiliate to Widen Crackdown",
+          "title_cn": "美国将 Megaspeed 的印尼附属公司列入黑名单，以扩大打击力度",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+          "published_at": "2026-12-18T17:56:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "f6ff56e235",
