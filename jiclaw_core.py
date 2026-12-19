@@ -2105,10 +2105,39 @@ def get_website_name(feed_url: str) -> str:
 # 判定同时供「新写入」和「历史批量修正」使用，避免两套口径漂移。
 # Notion 数据库里已有的选项名是驼峰 noHome，写成 nohome 会凭空造出一个新选项
 NOHOME_OPTION = "noHome"
+# 招投标流程公告（如爱集微 laoyaoba 的「【中标】…候选人公示」）不是产业新闻，
+# 但仍收录进库：HotorNot=Not，首页只显示标题，不占整张卡片的篇幅。
+# 这条与 noHome 不同：noHome 是整站/周期栏目不进首页，Not 是首页仍收录但压缩展示。
+NOT_OPTION = "Not"
 
 # 整站口径：库里 kitguru(305 条游戏资讯) / electronicsforu(53 条招聘帖)
 # 已被整体标为 noHome。固化到代码，避免以后新写入又回到首页。
 NOHOME_WEBSITES = frozenset({"kitguru", "electronicsforu"})
+
+# 招投标流程公告识别（与 SemiVoice utils/ranking.ts 的 isBidNotice 同一口径）。
+# 只挡「公告体裁」，不挡「中标」这个词本身：海光 C86 中标工行 30 亿这类是
+# 真正的商业新闻，标题里没有公告/公示/候选人/分包这类流程用语，照常进首页。
+_BID_NOTICE_PREFIX = re.compile(
+    r"^\s*[【\[]\s*(?:中标|招标|采购|成交|比选|流标|废标)\s*[】\]]"
+)
+_BID_ACTION = re.compile(r"招标|投标|中标|询价|竞价|比选|成交|开标|评标")
+_BID_PAPERWORK = re.compile(
+    r"公告|公示|候选人|结果公布|结果公告|分包|标段|采购项目|服务类|资格预审"
+)
+
+
+def is_nothot_article(title_en: str = "", title_cn: str = "") -> bool:
+    """招投标流程公告 → HotorNot=Not（首页只显示标题）。
+
+    命中条件：带【中标】/【招标】等前缀，或同时出现「交易动作 + 流程文书」。
+    中英标题分别判断，前缀要求从标题开头起算，避免正文里顺带提到「中标」误伤。
+    """
+    for text in (title_cn or "", title_en or ""):
+        if _BID_NOTICE_PREFIX.search(text):
+            return True
+        if _BID_ACTION.search(text) and _BID_PAPERWORK.search(text):
+            return True
+    return False
 
 # 日期 / 期号片段：把「政治与市场 11/8/26」和「政治与市场 10/26/26」归成同一系列
 _DATE_RE = re.compile(
@@ -2202,10 +2231,19 @@ def is_nohome_article(
 
 
 def resolve_hotornot(item: dict, ai_data: dict, website_name: str) -> str:
-    """新写入 Notion 时决定 HotorNot 取值。"""
+    """新写入 Notion 时决定 HotorNot 取值。
+
+    优先级：招投标公告(Not) > 整站/周期栏目(noHome) > 默认 Home。
+    Not 要排在 noHome 前面：中标候选公示的标题里常带「半导体/晶圆」等项目名，
+    会被 is_nohome_article 的半导体保护逻辑判成 Home，但按体裁仍应是 Not。
+    """
+    title_en = item.get("title", "")
+    title_cn = ai_data.get("title_cn") or ""
+    if is_nothot_article(title_en=title_en, title_cn=title_cn):
+        return NOT_OPTION
     return NOHOME_OPTION if is_nohome_article(
-        title_en=item.get("title", ""),
-        title_cn=ai_data.get("title_cn") or "",
+        title_en=title_en,
+        title_cn=title_cn,
         website_name=website_name,
         category=ai_data.get("category"),
         tags=ai_data.get("tags") or [],

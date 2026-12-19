@@ -8,7 +8,9 @@
 用法（需要 NOTION_API_KEY / NOTION_DATABASE_ID 环境变量）：
     python notion_hotornot.py --mode probe     # 只读：打印选项、标题重复分布、命中样本
     python notion_hotornot.py --mode dry-run   # 列出将要修改的页面，不写
-    python notion_hotornot.py --mode apply     # 真正批量更新为 nohome
+    python notion_hotornot.py --mode apply     # 真正批量更新
+    --target nohome（默认）把周期栏目/整站口径标为 noHome；
+    --target nothot 把招投标流程公告标为 Not（首页只显示标题）。
 
 线上通过 workflow_dispatch 的 notion_hotornot 输入触发，密钥由 Actions Secrets 注入，
 本地无需（也不应）保存 token。
@@ -126,6 +128,16 @@ def pick_nohome_option(options):
     return NOHOME_OPTION
 
 
+def pick_not_option(options):
+    """从数据库已有选项里找出 "Not"（nothot），避免大小写不一致造出重复选项。"""
+    for opt in options:
+        name = str(opt.get("name") or "")
+        if re.sub(r"[\s_-]", "", name).lower() in ("not", "nothot"):
+            return name
+    from jiclaw_core import NOT_OPTION
+    return NOT_OPTION
+
+
 def probe(rows, options):
     print(f"=== HotorNot 选项 ===\n{[o.get('name') for o in options]}")
     print(f"=== 页面总数 ===\n{len(rows)}")
@@ -203,19 +215,39 @@ def probe(rows, options):
         print(f"  [{r['hotornot']}] {(r['title_cn'] or r['title'])[:56]:<58} | {r['title'][:60]}")
 
     # 当前规则预演：不写库，只统计命中范围
-    targets = select_targets(rows, only_unmarked=True)
+    targets = select_targets(rows, only_unmarked=True, target="nohome")
     print(f"=== 当前规则将新增 noHome：{len(targets)} 条，按 Website ===")
     print(collections.Counter(r["website"] for r in targets).most_common(15))
     print("=== 命中样本 40 ===")
     for r in targets[:40]:
         print(f"  {r['website'][:20]:<22} | {(r['title_cn'] or r['title'])[:70]}")
 
+    # 招投标公告 → Not（首页只显示标题）的命中范围
+    from jiclaw_core import is_nothot_article
+    nothot_all = [r for r in rows if is_nothot_article(title_en=r["title"], title_cn=r["title_cn"])]
+    nothot_todo = [r for r in nothot_all if r["hotornot"] != "Not"]
+    print(f"=== 招投标公告命中 Not：共 {len(nothot_all)} 条，待标 {len(nothot_todo)} 条 ===")
+    print(collections.Counter(r["website"] for r in nothot_all).most_common(15))
+    for r in nothot_todo[:40]:
+        print(f"  [{r['hotornot']}] {r['website'][:20]:<22} | {(r['title_cn'] or r['title'])[:70]}")
 
-def select_targets(rows, only_unmarked=False):
-    """按 jiclaw_core 的统一口径挑出该标 noHome 的页面。
+
+def select_targets(rows, only_unmarked=False, target="nohome"):
+    """按 jiclaw_core 的统一口径挑出该标 noHome / Not 的页面。
 
     only_unmarked=True 用于 probe 预演，只看「还没改」的增量。
     """
+    if target == "nothot":
+        from jiclaw_core import NOT_OPTION, is_nothot_article
+        out = []
+        for r in rows:
+            if not is_nothot_article(title_en=r["title"], title_cn=r["title_cn"]):
+                continue
+            if only_unmarked and r["hotornot"] == NOT_OPTION:
+                continue
+            out.append(r)
+        return out
+
     from jiclaw_core import NOHOME_OPTION, is_nohome_article, title_series_key
 
     counts = collections.Counter(
@@ -239,6 +271,8 @@ def select_targets(rows, only_unmarked=False):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=("probe", "dry-run", "apply"), default="probe")
+    ap.add_argument("--target", choices=("nohome", "nothot"), default="nohome",
+                    help="nohome=周期栏目/整站口径；nothot=招投标公告（首页只显示标题）")
     args = ap.parse_args()
 
     token = os.environ.get("NOTION_API_KEY", "")
@@ -246,7 +280,7 @@ def main():
     if not token or not db_id:
         print("缺少 NOTION_API_KEY / NOTION_DATABASE_ID，退出")
         return 1
-    print(f"模式: {args.mode} | 密钥状态: 已注入（值不打印）")
+    print(f"模式: {args.mode} | 目标: {args.target} | 密钥状态: 已注入（值不打印）")
 
     options = fetch_schema(token, db_id)
     rows = [describe(p) for p in iter_pages(token, db_id)]
@@ -255,11 +289,14 @@ def main():
         probe(rows, options)
         return 0
 
-    # 规则见 jiclaw_core.is_nohome_article：周期性重复标题 + 非半导体内容。
-    # 已标 noHome 的页面跳过（幂等），只处理增量，日志也只看增量。
-    targets = select_targets(rows, only_unmarked=True)
+    # 规则见 jiclaw_core.is_nohome_article / is_nothot_article。
+    # 已标目标值的页面跳过（幂等），只处理增量，日志也只看增量。
+    targets = select_targets(rows, only_unmarked=True, target=args.target)
 
-    option_name = pick_nohome_option(options)
+    if args.target == "nothot":
+        option_name = pick_not_option(options)
+    else:
+        option_name = pick_nohome_option(options)
     print(f"=== 本次新增 {len(targets)} 条，目标选项: {option_name!r} ===")
     print("=== 按 Website ===")
     print(collections.Counter(r["website"] for r in targets).most_common(20))
