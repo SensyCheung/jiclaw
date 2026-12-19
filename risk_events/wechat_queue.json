@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-19T13:13:04+00:00",
+  "generated_at": "2026-12-19T14:10:41+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicdesign.com/technologies/power/article/55381869/electronic-design-special-report-new-moves-for-motor-control",
-      "title": "Special Report: New Moves for Motor Control",
-      "image_count": 13,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-02T17:11:15+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://semiwiki.com/ip/weebit-nano/376860-cto-interview-with-ilan-sever-of-weebit-nano/",
       "title": "CTO Interview with Ilan Sever of Weebit Nano",
@@ -3666,6 +3654,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-19T13:13:04+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/dune-ii-3d-remake-expands-game-footprint-from-four-to-5-000-floppy-disks-thankfully-dune-20k-is-actually-a-free-7-7gb-zip-download-with-no-diskettes-required",
+      "title": "Dune II 3D remake expands game footprint from four to 5,000 floppy disks",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-19T14:10:41+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
