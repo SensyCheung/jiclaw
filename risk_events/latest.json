@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T15:20:50+00:00",
+  "generated_at": "2026-12-19T16:21:24+00:00",
   "count": 325,
   "feed": {
     "max_age_days": 90,
@@ -4831,6 +4831,64 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "17c3fc57bb",
+      "dedup_key": "2dddee000b93",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/",
+      "title": "Terafab hitch sends Tesla to Intel for foundry talks",
+      "title_cn": "Terafab 项目受阻，特斯拉与英特尔洽谈晶圆代工合作",
+      "published_at": "2026-12-03T06:15:26.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-03T07:10:35",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "特斯拉(Tesla)",
+      "site": "奥斯汀厂",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "成熟制程"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "17c3fc57bb",
+          "url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/",
+          "title": "Terafab hitch sends Tesla to Intel for foundry talks",
+          "title_cn": "Terafab 项目受阻，特斯拉与英特尔洽谈晶圆代工合作",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-03T06:15:26.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "5ca63810c6",
+          "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+          "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+          "title_cn": "最热门阅读 – Nuvacore 融资、Terafab 故障、三星机器人",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-04T10:06:51.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "5f13039a82",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+          "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
+          "title_cn": "特斯拉的 Terafab 芯片晶圆厂研发成本在不到八个月内激增 167% 至 80 亿美元",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-19T15:19:55.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 3,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
       "post_id": "637739b75a",
       "dedup_key": "1fb0e8d8a879",
       "source": "https://www.tomshardware.com/feeds.xml",
@@ -5455,55 +5513,6 @@
       ],
       "source_count": 2,
       "primary_event_type": "supply_shortage"
-    },
-    {
-      "post_id": "17c3fc57bb",
-      "dedup_key": "2dddee000b93",
-      "source": "https://www.electronicsweekly.com/feed/",
-      "url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/",
-      "title": "Terafab hitch sends Tesla to Intel for foundry talks",
-      "title_cn": "Terafab 项目受阻，特斯拉与英特尔洽谈晶圆代工合作",
-      "published_at": "2026-12-03T06:15:26.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-03T07:10:35",
-      "is_risk_event": true,
-      "event_type": "capacity_disruption",
-      "hazard_class": "operational",
-      "entity": "特斯拉(Tesla)",
-      "site": "奥斯汀厂",
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.4,
-      "affected_products": [
-        "成熟制程"
-      ],
-      "occurred_at": "2026-12",
-      "sources": [
-        {
-          "post_id": "17c3fc57bb",
-          "url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/",
-          "title": "Terafab hitch sends Tesla to Intel for foundry talks",
-          "title_cn": "Terafab 项目受阻，特斯拉与英特尔洽谈晶圆代工合作",
-          "source": "https://www.electronicsweekly.com/feed/",
-          "published_at": "2026-12-03T06:15:26.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "5ca63810c6",
-          "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-          "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-          "title_cn": "最热门阅读 – Nuvacore 融资、Terafab 故障、三星机器人",
-          "source": "https://www.electronicsweekly.com/feed/",
-          "published_at": "2026-12-04T10:06:51.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "capacity_disruption"
-      ],
-      "source_count": 2,
-      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "04537ef9b9",
@@ -7088,12 +7097,21 @@
           "source": "https://newsletter.semianalysis.com/feed",
           "published_at": "2026-12-04T22:19:26.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "572ac9e291",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+          "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
+          "title_cn": "Nvidia 新规强制 AI 云服务商追踪其 AI GPU 的实际租用方",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-19T15:49:55.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
