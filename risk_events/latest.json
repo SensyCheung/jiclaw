@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T19:22:07+00:00",
-  "count": 324,
+  "generated_at": "2026-12-19T01:19:17+00:00",
+  "count": 325,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -231,6 +231,46 @@
           "title_cn": "美国将 Megaspeed 的印尼附属公司列入黑名单，以扩大打击力度",
           "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
           "published_at": "2026-12-18T17:56:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "1e199a1c81",
+      "dedup_key": "7b0c95d81329",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1158471",
+      "title": "美国将12家中企列入实体清单：涉及先进计算芯片及跨境算力服务",
+      "title_cn": "美国将12家中企列入实体清单：涉及先进计算芯片及跨境算力服务",
+      "published_at": "2026-12-18T23:18:20.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-19T01:19:10",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Alprotek Technology Limited, Global Chip Limited, Wild Bidder Limited",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "先进计算芯片"
+      ],
+      "occurred_at": "2026-12-18",
+      "sources": [
+        {
+          "post_id": "1e199a1c81",
+          "url": "https://laoyaoba.com/n/1158471",
+          "title": "美国将12家中企列入实体清单：涉及先进计算芯片及跨境算力服务",
+          "title_cn": "美国将12家中企列入实体清单：涉及先进计算芯片及跨境算力服务",
+          "source": "aijiwei",
+          "published_at": "2026-12-18T23:18:20.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
@@ -503,6 +543,56 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "c670bb9dd1",
+      "dedup_key": "2aab6fb32b1e",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
+      "title": "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
+      "title_cn": "美光科技(Micron)财报前景在AI热潮后令投资者感到失望",
+      "published_at": "2026-12-17T21:08:05.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-17T22:10:33",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "美光科技(Micron)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "DRAM",
+        "HBM"
+      ],
+      "occurred_at": "2026-12-17",
+      "sources": [
+        {
+          "post_id": "c670bb9dd1",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
+          "title": "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
+          "title_cn": "美光科技(Micron)财报前景在AI热潮后令投资者感到失望",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
+          "published_at": "2026-12-17T21:08:05.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "e85e61def2",
+          "url": "https://laoyaoba.com/n/1158472",
+          "title": "美光示警存储芯片三阴影笼罩 台厂戒备",
+          "title_cn": "美光示警存储芯片三阴影笼罩 台厂戒备",
+          "source": "aijiwei",
+          "published_at": "2026-12-18T23:18:20.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 2,
+      "primary_event_type": "earnings"
+    },
+    {
       "post_id": "69b5b5f942",
       "dedup_key": "4009383049c5",
       "source": "https://www.tomshardware.com/feeds.xml",
@@ -542,47 +632,6 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
-    },
-    {
-      "post_id": "c670bb9dd1",
-      "dedup_key": "2aab6fb32b1e",
-      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
-      "title": "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
-      "title_cn": "美光科技(Micron)财报前景在AI热潮后令投资者感到失望",
-      "published_at": "2026-12-17T21:08:05.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-17T22:10:33",
-      "is_risk_event": true,
-      "event_type": "earnings",
-      "hazard_class": "financial",
-      "entity": "美光科技(Micron)",
-      "site": null,
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.3,
-      "affected_products": [
-        "DRAM",
-        "HBM"
-      ],
-      "occurred_at": "2026-12-17",
-      "sources": [
-        {
-          "post_id": "c670bb9dd1",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
-          "title": "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
-          "title_cn": "美光科技(Micron)财报前景在AI热潮后令投资者感到失望",
-          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AB1M_8ht4mM/ian-king/rss",
-          "published_at": "2026-12-17T21:08:05.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "earnings"
-      ],
-      "source_count": 1,
-      "primary_event_type": "earnings"
     },
     {
       "post_id": "e7f92eca31",
