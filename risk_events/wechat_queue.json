@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-19T14:10:41+00:00",
+  "generated_at": "2026-12-19T15:08:52+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,42 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://semiwiki.com/ip/weebit-nano/376860-cto-interview-with-ilan-sever-of-weebit-nano/",
-      "title": "CTO Interview with Ilan Sever of Weebit Nano",
-      "image_count": 1,
-      "site": "semiwiki.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-02T18:12:20+00:00",
-      "profile_id": "semiwiki",
-      "template": "T2_text_analysis",
-      "auto_publish": true
-    },
-    {
-      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
-      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
-      "image_count": 6,
-      "site": "developer.nvidia.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-02T18:25:46+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicdesign.com/technologies/industrial/article/55422541/a-compass-view-of-upcoming-carbon-components",
-      "title": "A Compass View of Upcoming Carbon Components",
-      "image_count": 6,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-02T19:09:26+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/make-sure-to-take-your-seat-at-the-elektra-awards-2026-2026-12/",
       "title": "Make sure to take your seat at the Elektra Awards 2026",
@@ -3666,6 +3630,42 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-19T14:10:41+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/",
+      "title": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
+      "image_count": 8,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-19T15:08:10+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
+      "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-19T15:08:44+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months",
+      "title": "NZXT warranty swap sent a customer used RAM and SSDs in place of his $3,000 workstation",
+      "image_count": 4,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-19T15:08:52+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true

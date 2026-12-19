@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T10:17:44+00:00",
+  "generated_at": "2026-12-19T15:20:50+00:00",
   "count": 325,
   "feed": {
     "max_age_days": 90,
@@ -9979,6 +9979,92 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "763eb7aac7",
+      "dedup_key": "fbb6648465f1",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/taipei-101-lit-up-in-support-of-jensen-huang-skyscraper-adorned-with-messages-of-support-following-resignation-as-nvidia-ceo",
+      "title": "Taipei 101 lit up in support of Jensen Huang",
+      "title_cn": "台北101大楼亮灯支持黄仁勋",
+      "published_at": "2026-11-17T14:59:59.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-11-18T00:01:03",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Nvidia, Megaspeed",
+      "site": "美国加利福尼亚州北区联邦地区法院",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU"
+      ],
+      "occurred_at": "2026-11",
+      "sources": [
+        {
+          "post_id": "763eb7aac7",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/taipei-101-lit-up-in-support-of-jensen-huang-skyscraper-adorned-with-messages-of-support-following-resignation-as-nvidia-ceo",
+          "title": "Taipei 101 lit up in support of Jensen Huang",
+          "title_cn": "台北101大楼亮灯支持黄仁勋",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-11-17T14:59:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "8d24a42a44",
+          "url": "https://seekingalpha.com/article/4970857-the-bull-market-as-we-know-it-is-over-without-nvidia?source=feed",
+          "title": "The Bull Market As We Know It Is Over Without Nvidia",
+          "title_cn": "如果没有NVIDIA，我们所知的牛市就已经结束了",
+          "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+          "published_at": "2026-11-22T14:54:54.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "90f67bd3d6",
+          "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+          "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+          "title_cn": "内存短缺缓解时间可能早于厂商预期——TrendForce 称内存价格将于 2027 年趋稳，2028 年下降",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-11-28T17:20:50.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "8294b9955b",
+          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+          "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+          "title_cn": "作者指控 NVIDIA 播种盗版书籍并与 Adobe 分享",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-11-29T16:24:21.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "a9a271ec0a",
+          "url": "https://www.theinformation.com/articles/new-u-s-chip-restrictions-stalled-qatari-firms-data-center-deal-talks",
+          "title": "How New U.S. Chip Restrictions Stalled a Qatari Firm’s Data Center Deal Talks",
+          "title_cn": "美国新芯片限制如何导致卡塔尔公司的数据中心交易谈判停滞",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-18T18:34:27.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "cd4b9250ad",
+          "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+          "title": "The Issue with Nvidia No One Is Talking About",
+          "title_cn": "没人谈论的 NVIDIA 问题",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-12-18T21:36:06.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control",
+        "litigation"
+      ],
+      "primary_event_type": "export_control",
+      "source_count": 6
+    },
+    {
       "post_id": "b322692f5b",
       "dedup_key": "53be1b0d2d60",
       "source": "aijiwei",
@@ -10575,83 +10661,6 @@
       ],
       "source_count": 1,
       "primary_event_type": "other"
-    },
-    {
-      "post_id": "763eb7aac7",
-      "dedup_key": "fbb6648465f1",
-      "source": "https://www.tomshardware.com/feeds.xml",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/taipei-101-lit-up-in-support-of-jensen-huang-skyscraper-adorned-with-messages-of-support-following-resignation-as-nvidia-ceo",
-      "title": "Taipei 101 lit up in support of Jensen Huang",
-      "title_cn": "台北101大楼亮灯支持黄仁勋",
-      "published_at": "2026-11-17T14:59:59.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-11-18T00:01:03",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "Nvidia, Megaspeed",
-      "site": "美国加利福尼亚州北区联邦地区法院",
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.5,
-      "affected_products": [
-        "GPU"
-      ],
-      "occurred_at": "2026-11",
-      "sources": [
-        {
-          "post_id": "763eb7aac7",
-          "url": "https://www.tomshardware.com/tech-industry/big-tech/taipei-101-lit-up-in-support-of-jensen-huang-skyscraper-adorned-with-messages-of-support-following-resignation-as-nvidia-ceo",
-          "title": "Taipei 101 lit up in support of Jensen Huang",
-          "title_cn": "台北101大楼亮灯支持黄仁勋",
-          "source": "https://www.tomshardware.com/feeds.xml",
-          "published_at": "2026-11-17T14:59:59.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "8d24a42a44",
-          "url": "https://seekingalpha.com/article/4970857-the-bull-market-as-we-know-it-is-over-without-nvidia?source=feed",
-          "title": "The Bull Market As We Know It Is Over Without Nvidia",
-          "title_cn": "如果没有NVIDIA，我们所知的牛市就已经结束了",
-          "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
-          "published_at": "2026-11-22T14:54:54.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "90f67bd3d6",
-          "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
-          "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
-          "title_cn": "内存短缺缓解时间可能早于厂商预期——TrendForce 称内存价格将于 2027 年趋稳，2028 年下降",
-          "source": "https://www.tomshardware.com/feeds.xml",
-          "published_at": "2026-11-28T17:20:50.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "8294b9955b",
-          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-          "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-          "title_cn": "作者指控 NVIDIA 播种盗版书籍并与 Adobe 分享",
-          "source": "https://hnrss.org/newest?q=nvidia&points=50",
-          "published_at": "2026-11-29T16:24:21.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "a9a271ec0a",
-          "url": "https://www.theinformation.com/articles/new-u-s-chip-restrictions-stalled-qatari-firms-data-center-deal-talks",
-          "title": "How New U.S. Chip Restrictions Stalled a Qatari Firm’s Data Center Deal Talks",
-          "title_cn": "美国新芯片限制如何导致卡塔尔公司的数据中心交易谈判停滞",
-          "source": "https://www.theinformation.com/feed",
-          "published_at": "2026-12-18T18:34:27.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "export_control",
-        "litigation"
-      ],
-      "primary_event_type": "export_control",
-      "source_count": 5
     },
     {
       "post_id": "336ee16b57",
