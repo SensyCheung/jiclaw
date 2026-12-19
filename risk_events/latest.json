@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T01:19:17+00:00",
+  "generated_at": "2026-12-19T02:16:54+00:00",
   "count": 325,
   "feed": {
     "max_age_days": 90,
@@ -4202,6 +4202,15 @@
           "source": "aijiwei",
           "published_at": "2026-12-16T23:32:53.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "91bf327a88",
+          "url": "https://laoyaoba.com/n/1158264",
+          "title": "【一周IC快报】天价光刻机,重大突破！中国将ASML供应商移出管制清单；英伟达对华断供4款AI芯片；黄仁勋再曝2段婚外情",
+          "title_cn": "【一周IC快报】天价光刻机，重大突破！中国将ASML供应商移出管制清单；英伟达对华断供4款AI芯片；黄仁勋再曝2段婚外情",
+          "source": "aijiwei",
+          "published_at": "2026-12-19T01:59:36.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -4210,7 +4219,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 10
+      "source_count": 11
     },
     {
       "post_id": "94d2ce37d3",
