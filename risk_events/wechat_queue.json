@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-18T22:09:22+00:00",
+  "generated_at": "2026-12-19T11:08:36+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicdesign.com/technologies/eda/video/55422471/electronic-design-optics-for-die-to-die-chiplet-connectivity",
-      "title": "Optics for Die-to-Die Chiplet Connectivity",
-      "image_count": 4,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-02T16:13:05+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/news/business/finance/rapidtek-completes-9-1m-capital-increase-to-boost-rf-testing-development-2026-12/",
       "title": "Rapidtek completes $9.1m capital increase to boost RF testing development",
@@ -3666,6 +3654,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-18T22:09:22+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+      "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-19T11:08:36+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
