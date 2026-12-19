@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T02:16:54+00:00",
+  "generated_at": "2026-12-19T09:22:44+00:00",
   "count": 325,
   "feed": {
     "max_age_days": 90,
@@ -4235,7 +4235,7 @@
       "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": null,
-      "site": null,
+      "site": "中国台湾",
       "country_region": "美国",
       "lat": null,
       "lon": null,
@@ -4262,12 +4262,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-10T06:06:51.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "0630c26b4c",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+          "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
+          "title_cn": "中国台湾将调查被美国制裁的芯片转运相关企业",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/ATjxWD012Wk/debby-wu/rss",
+          "published_at": "2026-12-19T08:44:01.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
