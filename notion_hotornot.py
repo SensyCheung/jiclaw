@@ -78,20 +78,33 @@ def fetch_schema(token, db_id):
 
 
 def iter_pages(token, db_id):
-    """分页拉取数据库全部页面。"""
+    """分页拉取数据库全部页面。429 按 retry_after 退避重试，避免扫描提前中断漏标。"""
     cursor, total = None, 0
     while True:
         payload = {"page_size": PAGE_SIZE}
         if cursor:
             payload["start_cursor"] = cursor
-        resp = requests.post(
-            f"{BASE}/v1/databases/{db_id}/query",
-            headers=_headers(token),
-            data=json.dumps(payload),
-            timeout=30,
-        )
-        if resp.status_code >= 300:
-            print(f"[query] 查询失败 HTTP {resp.status_code}: {resp.text[:500]}")
+        # Notion 公共 API 约 3 req/s：批量扫描必然撞 429。整库扫一半就退出会漏标，
+        # 这里按响应里的 retry_after 等待后重试同一页（最多 5 次），保证覆盖全库。
+        resp = None
+        for attempt in range(5):
+            resp = requests.post(
+                f"{BASE}/v1/databases/{db_id}/query",
+                headers=_headers(token),
+                data=json.dumps(payload),
+                timeout=30,
+            )
+            if resp.status_code != 429:
+                break
+            try:
+                wait = float(resp.json().get("additional_data", {}).get("retry_after", 3))
+            except (ValueError, AttributeError):
+                wait = 3
+            wait = min(max(wait, 1), 30)
+            print(f"[query] 429 限流，第 {attempt + 1} 次退避 {wait:.0f}s 后重试本页")
+            time.sleep(wait)
+        if resp is None or resp.status_code >= 300:
+            print(f"[query] 查询失败 HTTP {resp.status_code if resp else 'none'}: {resp.text[:500] if resp else ''}")
             break
         data = resp.json()
         rows = data.get("results", [])
