@@ -251,9 +251,12 @@ def select_targets(rows, only_unmarked=False, target="nohome"):
     only_unmarked=True 用于 probe 预演，只看「还没改」的增量。
     """
     if target == "nothot":
-        from jiclaw_core import NOT_OPTION, is_nothot_article
+        from jiclaw_core import NOT_OPTION, NOHOME_WEBSITES, is_nothot_article
         out = []
         for r in rows:
+            # 整站屏蔽的源（kitguru/electronicsforu）保持 noHome，别被 nothot 拉回首页
+            if str(r["website"] or "").strip().lower() in NOHOME_WEBSITES:
+                continue
             if not is_nothot_article(title_en=r["title"], title_cn=r["title_cn"]):
                 continue
             if only_unmarked and r["hotornot"] == NOT_OPTION:

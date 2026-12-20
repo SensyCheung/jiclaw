@@ -706,15 +706,18 @@ Notion 的 `HotorNot` 是 select，选项为 `Not / Hot / Home / noHome`（**注
 | 值 | 类型 | 例子 | 判定 |
 |----|------|------|------|
 | `Not` | 招投标流程公告 | 爱集微「【中标】…中标候选人公示」「…成交结果公告」 | `is_nothot_article()`：`【中标/招标/采购/成交…】` 前缀，或「交易动作 + 流程文书」 |
+| `Not` | 企业获奖 / 榜单宣传稿 | 优迅股份荣膺「2027 IC 风云榜」领航奖、晶艺半导体荣获「年度技术突破奖」、微容科技蝉联「广东省制造业单项冠军」 | `is_nothot_article()`：同一标题同时出现荣誉动词（荣获/荣膺/蝉联/入选/上榜…）+ 奖项名词（奖/榜单/称号/荣誉/领航…）。市场排名稿（「蝉联超算榜首」「续领跑 NAND」）不算 |
 | `noHome` 整站口径 | kitguru（游戏资讯）、electronicsforu（招聘帖） | | `NOHOME_WEBSITES` |
 | `noHome` 周期性栏目 | Seeking Alpha「政治与市场 11/8/26」「1-Minute Market Report」「国债收益率快照」、Tom's Hardware Premium 周报 | | 显式栏目名 `_NOHOME_COLUMN_PATTERNS` |
 | `noHome` 其他源站周期栏目 | Electronics Weekly 时事通讯订阅页、bits-chips「阅读最新一期杂志」、IFA 2026 展会图文 | | 「系列键」在同一源站出现 ≥2 次，且标题带日期/期号或栏目词 |
 
 `Not` 与 `noHome` 的区别：**`Not` 仍收录进库、仍在首页出现，只是 SemiVoice 首页压成一行
 只显示标题**（来源 + 标题 + 时间，不渲染摘要/封面/标签/分享）；`noHome` 是完全不进首页。
-`Not` 判定排在半导体保护之前——中标公示标题里常带「半导体/晶圆」项目名，否则会被误判成 `Home`。
-和 SemiVoice `utils/ranking.ts` 的 `isBidNotice` 同一口径：只挡公告体裁，不挡
-「海光 C86 中标工行 30 亿」这类真正的商业新闻。
+`Not` 判定排在半导体保护之前——中标公示/获奖稿标题里常带「半导体/光模块」项目名，否则会被误判成 `Home`。
+但 `noHome` 整站口径优先级最高：`resolve_hotornot()` 与回填脚本都先排除 `NOHOME_WEBSITES`，
+避免 kitguru 的获奖游戏稿被 `Not` 拉回首页。招投标规则与 SemiVoice `utils/ranking.ts` 的
+`isBidNotice` 同一口径：只挡公告体裁，不挡「海光 C86 中标工行 30 亿」这类真正的商业新闻；
+获奖规则刻意不收「冠军/榜首/第一名」，避免误伤市场排名类产业新闻。
 
 `title_series_key()` 会把 `Politics And The Markets 11/8/26` 与 `... 10/26/26` 归一成
 同一个系列键 —— 按完整标题去重是识别不出这种「周期性重复」的。发现新栏目时，

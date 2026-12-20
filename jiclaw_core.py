@@ -2125,17 +2125,34 @@ _BID_PAPERWORK = re.compile(
     r"公告|公示|候选人|结果公布|结果公告|分包|标段|采购项目|服务类|资格预审"
 )
 
+# 企业获奖 / 榜单 / 称号宣传稿（爱集微 laoyaoba 上「不知名中国公司 + 荣获 XX 奖」很常见）。
+# 判定必须「荣誉动词 + 奖项名词」同时出现：
+#  - 宾语只收真正的奖/榜/称号，刻意不含「冠军/榜首/第一名」——市场排名稿
+#    （「中国蝉联全球最快超算榜首」「三星续领跑 NAND」）不是获奖软文，别误伤。
+#  - 荣誉动词也要求显式（荣获/荣膺/蝉联/入选…），光有「XX 奖」三个字不算。
+_AWARD_VERB = re.compile(
+    r"荣获|荣膺|蝉联|获评|获选|获授|摘得|斩获|再获|夺得|入选|上榜|当选|独角兽"
+)
+_AWARD_PRIZE = re.compile(
+    r"奖|榜单|风云榜|称号|荣誉|桂冠|大奖|领航|领军人物|新锐企业|小巨人|单项冠军"
+)
+
 
 def is_nothot_article(title_en: str = "", title_cn: str = "") -> bool:
-    """招投标流程公告 → HotorNot=Not（首页只显示标题）。
+    """低价值体裁 → HotorNot=Not（首页只显示标题）：招投标公告 + 企业获奖宣传稿。
 
-    命中条件：带【中标】/【招标】等前缀，或同时出现「交易动作 + 流程文书」。
-    中英标题分别判断，前缀要求从标题开头起算，避免正文里顺带提到「中标」误伤。
+    命中条件：
+      1. 招投标：带【中标】/【招标】等前缀，或同时出现「交易动作 + 流程文书」；
+      2. 获奖稿：同一标题里同时出现荣誉动词（荣获/荣膺/蝉联/入选…）和奖项名词
+         （奖/榜单/称号/荣誉…）。市场排名（榜首/冠军）不算，避免误伤真产业新闻。
+    中英标题分别判断，前缀要求从标题开头起算，避免正文里顺带提到关键词误伤。
     """
     for text in (title_cn or "", title_en or ""):
         if _BID_NOTICE_PREFIX.search(text):
             return True
         if _BID_ACTION.search(text) and _BID_PAPERWORK.search(text):
+            return True
+        if _AWARD_VERB.search(text) and _AWARD_PRIZE.search(text):
             return True
     return False
 
@@ -2239,6 +2256,10 @@ def resolve_hotornot(item: dict, ai_data: dict, website_name: str) -> str:
     """
     title_en = item.get("title", "")
     title_cn = ai_data.get("title_cn") or ""
+    # 整站屏蔽的源（kitguru/electronicsforu）先判 noHome：它们的获奖/游戏稿若走
+    # Not 会被「拉回」首页只显示标题，等于解除了整站屏蔽。noHome 优先级最高。
+    if str(website_name or "").strip().lower() in NOHOME_WEBSITES:
+        return NOHOME_OPTION
     if is_nothot_article(title_en=title_en, title_cn=title_cn):
         return NOT_OPTION
     return NOHOME_OPTION if is_nohome_article(
