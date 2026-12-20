@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-20T19:10:49+00:00",
+  "generated_at": "2026-12-20T20:13:10+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/business/cerebras-and-nvidia-2026-12/",
-      "title": "Cerebras and Nvidia hook up to accelerate agents with disaggregated inference",
-      "image_count": 11,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-03T07:10:37+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
       "title": "DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-20T19:10:49+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/semiconductor-manufacturers/377630-the-places-where-silicon-valley-was-born-then-and-now-2/",
+      "title": "The Places Where Silicon Valley Was Born: Then and Now",
+      "image_count": 6,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-20T20:13:10+00:00",
+      "profile_id": "semiwiki",
+      "template": "T1_image_walkthrough",
       "auto_publish": true
     }
   ]
