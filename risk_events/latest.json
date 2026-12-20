@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T00:19:34+00:00",
-  "count": 326,
+  "generated_at": "2026-12-20T12:17:24+00:00",
+  "count": 327,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -163,6 +163,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "e5f48c60a3",
+      "dedup_key": "1006ed191c70",
+      "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+      "url": "https://seekingalpha.com/article/4979263-marvell-and-lumentum-why-the-plunge-opened-up-40-percent-plus-upside-potential?source=feed",
+      "title": "Marvell And Lumentum: Why The Plunge Opened Up 40%+ Upside Potential",
+      "title_cn": "Marvell 与 Lumentum：为何股价暴跌开启了 40%+ 的上涨潜力",
+      "published_at": "2026-12-20T10:04:46.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-20T12:08:32",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "Marvell Technology(MRVL), Lumentum(LITE)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [],
+      "occurred_at": "2026-12-20",
+      "sources": [
+        {
+          "post_id": "e5f48c60a3",
+          "url": "https://seekingalpha.com/article/4979263-marvell-and-lumentum-why-the-plunge-opened-up-40-percent-plus-upside-potential?source=feed",
+          "title": "Marvell And Lumentum: Why The Plunge Opened Up 40%+ Upside Potential",
+          "title_cn": "Marvell 与 Lumentum：为何股价暴跌开启了 40%+ 的上涨潜力",
+          "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+          "published_at": "2026-12-20T10:04:46.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "86bd65e767",
