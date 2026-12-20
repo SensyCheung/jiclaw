@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T16:21:24+00:00",
-  "count": 325,
+  "generated_at": "2026-12-20T00:19:34+00:00",
+  "count": 326,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -5178,14 +5178,34 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-17T13:27:20.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "8b8aa1b0f7",
+          "url": "https://laoyaoba.com/n/1158629",
+          "title": "【头条】2027半导体投资年会成功举办：五大重磅报告发布，60大年度奖项出炉！",
+          "title_cn": "【头条】2027半导体投资年会成功举办：五大重磅报告发布，60大年度奖项出炉！",
+          "source": "aijiwei",
+          "published_at": "2026-12-19T23:18:55.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "061548c102",
+          "url": "https://laoyaoba.com/n/1158618",
+          "title": "传中国三大科技巨头要求三星、SK海力士减量降价",
+          "title_cn": "传中国三大科技巨头要求三星、SK海力士减量降价",
+          "source": "aijiwei",
+          "published_at": "2026-12-19T23:18:55.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "capacity_disruption",
-        "mna"
+        "supply_shortage",
+        "mna",
+        "other"
       ],
       "primary_event_type": "capacity_disruption",
-      "source_count": 3
+      "source_count": 5
     },
     {
       "post_id": "8368c57bf5",
@@ -5750,6 +5770,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "381e1a3602",
+      "dedup_key": "50ea5716f732",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1158611",
+      "title": "铠侠拟以逾300亿日元收购东芝菲律宾SSD组装业务，加码AI数据中心存储",
+      "title_cn": "铠侠拟以逾300亿日元收购东芝菲律宾SSD组装业务，加码AI数据中心存储",
+      "published_at": "2026-12-19T23:18:55.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-20T00:19:28",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "铠侠(Kioxia), 东芝(Toshiba)",
+      "site": "拉古纳科技园",
+      "country_region": "菲律宾",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "SSD"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "381e1a3602",
+          "url": "https://laoyaoba.com/n/1158611",
+          "title": "铠侠拟以逾300亿日元收购东芝菲律宾SSD组装业务，加码AI数据中心存储",
+          "title_cn": "铠侠拟以逾300亿日元收购东芝菲律宾SSD组装业务，加码AI数据中心存储",
+          "source": "aijiwei",
+          "published_at": "2026-12-19T23:18:55.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "06299e9a40",
