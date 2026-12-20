@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T15:28:30+00:00",
-  "count": 328,
+  "generated_at": "2026-12-20T17:17:59+00:00",
+  "count": 329,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -195,6 +195,46 @@
           "title_cn": "芯片出口管制法案获参议院通过，即将提交众议院表决",
           "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
           "published_at": "2026-12-20T13:30:54.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "3fed773784",
+      "dedup_key": "8d78d7e1301e",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+      "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+      "title_cn": "美国将三家获英伟达投资的日本人工智能公司列入实体清单，指控其涉及芯片走私",
+      "published_at": "2026-12-20T16:31:39.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-20T17:09:28",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Ubitus, Visual Technology, NHP Solution",
+      "site": "东京",
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU"
+      ],
+      "occurred_at": "2026-12-20",
+      "sources": [
+        {
+          "post_id": "3fed773784",
+          "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+          "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+          "title_cn": "美国将三家获英伟达投资的日本人工智能公司列入实体清单，指控其涉及芯片走私",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-20T16:31:39.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
