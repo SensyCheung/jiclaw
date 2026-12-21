@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T17:19:47+00:00",
+  "generated_at": "2026-12-21T22:17:15+00:00",
   "count": 337,
   "feed": {
     "max_age_days": 90,
@@ -165,6 +165,64 @@
       "primary_event_type": "litigation"
     },
     {
+      "post_id": "e17fdb79bc",
+      "dedup_key": "1a51c447dc79",
+      "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+      "url": "https://seekingalpha.com/article/4975294-politics-and-the-markets-122126?source=feed",
+      "title": "Politics And The Markets 12/21/26",
+      "title_cn": "政治与市场 2026年12月21日",
+      "published_at": "2026-12-21T05:00:00.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-21T09:14:14",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-21",
+      "sources": [
+        {
+          "post_id": "e17fdb79bc",
+          "url": "https://seekingalpha.com/article/4975294-politics-and-the-markets-122126?source=feed",
+          "title": "Politics And The Markets 12/21/26",
+          "title_cn": "政治与市场 2026年12月21日",
+          "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+          "published_at": "2026-12-21T05:00:00.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "1b21b9e501",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal",
+          "title": "AI Chip Curbs Passed by Congress in Backlash to Nvidia Scandal",
+          "title_cn": "国会通过 AI 芯片限制法案以回应 NVIDIA 丑闻",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+          "published_at": "2026-12-21T21:34:48.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "b16adc1cbb",
+          "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+          "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+          "title_cn": "美国议员投票通过对华 AI 芯片出口进行全面管控",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-21T22:02:24.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 3,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "d4c86bd328",
       "dedup_key": "4072c4d38eb8",
       "source": "https://www.tomshardware.com/feeds.xml",
@@ -244,46 +302,6 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
-    },
-    {
-      "post_id": "e17fdb79bc",
-      "dedup_key": "1a51c447dc79",
-      "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
-      "url": "https://seekingalpha.com/article/4975294-politics-and-the-markets-122126?source=feed",
-      "title": "Politics And The Markets 12/21/26",
-      "title_cn": "政治与市场 2026年12月21日",
-      "published_at": "2026-12-21T05:00:00.000Z",
-      "llm": "gemini:gemini-flash-lite-latest",
-      "ingested_at": "2026-12-21T09:14:14",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "NVIDIA",
-      "site": null,
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.6,
-      "affected_products": [
-        "AI chip"
-      ],
-      "occurred_at": "2026-12-21",
-      "sources": [
-        {
-          "post_id": "e17fdb79bc",
-          "url": "https://seekingalpha.com/article/4975294-politics-and-the-markets-122126?source=feed",
-          "title": "Politics And The Markets 12/21/26",
-          "title_cn": "政治与市场 2026年12月21日",
-          "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
-          "published_at": "2026-12-21T05:00:00.000Z",
-          "llm": "gemini:gemini-flash-lite-latest"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 1,
-      "primary_event_type": "export_control"
     },
     {
       "post_id": "fb47ca41f6",
