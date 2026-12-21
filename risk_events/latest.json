@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T08:19:48+00:00",
-  "count": 333,
+  "generated_at": "2026-12-21T09:23:53+00:00",
+  "count": 334,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -203,6 +203,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "e17fdb79bc",
+      "dedup_key": "1a51c447dc79",
+      "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+      "url": "https://seekingalpha.com/article/4975294-politics-and-the-markets-122126?source=feed",
+      "title": "Politics And The Markets 12/21/26",
+      "title_cn": "政治与市场 2026年12月21日",
+      "published_at": "2026-12-21T05:00:00.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-21T09:14:14",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-21",
+      "sources": [
+        {
+          "post_id": "e17fdb79bc",
+          "url": "https://seekingalpha.com/article/4975294-politics-and-the-markets-122126?source=feed",
+          "title": "Politics And The Markets 12/21/26",
+          "title_cn": "政治与市场 2026年12月21日",
+          "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+          "published_at": "2026-12-21T05:00:00.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "fb47ca41f6",
