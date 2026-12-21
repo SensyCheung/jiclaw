@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T07:20:38+00:00",
-  "count": 332,
+  "generated_at": "2026-12-21T08:19:48+00:00",
+  "count": 333,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -354,6 +354,46 @@
           "source": "aijiwei",
           "published_at": "2026-12-20T23:57:44.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "962ea44d64",
+      "dedup_key": "2afe4fe0ece4",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+      "title": "Senate Passes Legislation to Tighten Chip Export Controls",
+      "title_cn": "美国参议院通过立法收紧芯片出口管制",
+      "published_at": "2026-12-21T08:00:15.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-21T08:10:34",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": "华盛顿",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-20",
+      "sources": [
+        {
+          "post_id": "962ea44d64",
+          "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+          "title": "Senate Passes Legislation to Tighten Chip Export Controls",
+          "title_cn": "美国参议院通过立法收紧芯片出口管制",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-21T08:00:15.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
