@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T12:19:13+00:00",
-  "count": 336,
+  "generated_at": "2026-12-21T17:19:47+00:00",
+  "count": 337,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -163,6 +163,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "d4c86bd328",
+      "dedup_key": "4072c4d38eb8",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
+      "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
+      "title_cn": "若特朗普签署新的出口管制法案，中国警告将进行报复——该立法捆绑了为期18个月的Blackwell级别芯片禁令、走私检测以及盟友芯片制造工厂设备限制",
+      "published_at": "2026-12-21T16:00:16.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-21T17:10:20",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美国国会,中国商务部",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU",
+        "半导体设备"
+      ],
+      "occurred_at": "2026-12-21",
+      "sources": [
+        {
+          "post_id": "d4c86bd328",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
+          "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
+          "title_cn": "若特朗普签署新的出口管制法案，中国警告将进行报复——该立法捆绑了为期18个月的Blackwell级别芯片禁令、走私检测以及盟友芯片制造工厂设备限制",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-21T16:00:16.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "291a265fe2",
