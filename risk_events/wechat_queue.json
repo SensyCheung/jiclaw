@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-21T14:14:08+00:00",
+  "generated_at": "2026-12-21T15:16:34+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,42 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/products/passives/ece-extends-miniature-relay-portfolio-2026-12/",
-      "title": "ECE extends miniature relay portfolio",
-      "image_count": 11,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-03T16:12:02+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicsweekly.com/news/products/test-measurement-products/mpd-springs-into-action-with-pogo-pins-for-test-probe-tips-2026-12/",
-      "title": "MPD springs into action with pogo pins for test probe tips",
-      "image_count": 11,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-03T17:10:50+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
-    {
-      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
-      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
-      "image_count": 5,
-      "site": "developer.nvidia.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-03T17:26:21+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/markets/automotive/product/55422835/electronic-design-melexis-hall-effect-switch-targets-seat-belts-and-more",
       "title": "Feature-Rich Hall-Effect Switch Targets Seat Belts and More",
@@ -3666,6 +3630,42 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-21T14:14:08+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/should-we-join-the-ai-race-or-not-2026-12/",
+      "title": "Should We Join The AI Race? Or Not?",
+      "image_count": 12,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-21T15:13:22+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/gpx10-pro-makes-continuous-safety-intelligence-practical-for-wearable-health-monitor-2026-12/",
+      "title": "GPX10 Pro makes continuous safety intelligence practical for wearable health monitor",
+      "image_count": 2,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-21T15:13:29+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+      "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD — claims 6 tokens per second with just 32GB of RAM",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-21T15:16:34+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
