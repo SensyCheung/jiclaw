@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T00:58:24+00:00",
+  "generated_at": "2026-12-21T01:22:49+00:00",
   "count": 330,
   "feed": {
     "max_age_days": 90,
@@ -10300,6 +10300,15 @@
           "source": "https://hnrss.org/newest?q=nvidia&points=50",
           "published_at": "2026-12-18T21:36:06.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "9b304ca6ff",
+          "url": "https://www.theinformation.com/articles/washingtons-china-crackdown-throws-asian-data-centers-chaos",
+          "title": "Washington’s China Crackdown Throws Asian Data Centers Into Chaos",
+          "title_cn": "华盛顿针对中国的打压令亚洲数据中心陷入混乱",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-21T01:01:20.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -10307,7 +10316,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 6
+      "source_count": 7
     },
     {
       "post_id": "b322692f5b",
