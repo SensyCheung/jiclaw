@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T17:17:59+00:00",
-  "count": 329,
+  "generated_at": "2026-12-21T00:58:24+00:00",
+  "count": 330,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -235,6 +235,46 @@
           "title_cn": "美国将三家获英伟达投资的日本人工智能公司列入实体清单，指控其涉及芯片走私",
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-20T16:31:39.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "fc2f96c50c",
+      "dedup_key": "1b38af76ed93",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1158779",
+      "title": "【头条】美参议院通过最严对华芯片出口管制法案,英伟达合作商审查客户；巨头放缓将供应链移出中国；中企要求存储公司降价",
+      "title_cn": "【头条】美参议院通过最严对华芯片出口管制法案，英伟达合作商审查客户；巨头放缓将供应链移出中国；中企要求存储公司降价",
+      "published_at": "2026-12-20T23:57:44.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-21T00:57:49",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA)",
+      "site": "中国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU"
+      ],
+      "occurred_at": "2026-12-20",
+      "sources": [
+        {
+          "post_id": "fc2f96c50c",
+          "url": "https://laoyaoba.com/n/1158779",
+          "title": "【头条】美参议院通过最严对华芯片出口管制法案,英伟达合作商审查客户；巨头放缓将供应链移出中国；中企要求存储公司降价",
+          "title_cn": "【头条】美参议院通过最严对华芯片出口管制法案，英伟达合作商审查客户；巨头放缓将供应链移出中国；中企要求存储公司降价",
+          "source": "aijiwei",
+          "published_at": "2026-12-20T23:57:44.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
@@ -5921,12 +5961,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-19T23:18:55.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "9c42921fb1",
+          "url": "https://www.thelec.net/news/articleView.html?idxno=16610",
+          "title": "Kioxia to Acquire Toshiba's SSD Assembly Business in the Philippines",
+          "title_cn": "铠侠(Kioxia)将收购东芝(Toshiba)在菲律宾的SSD组装业务",
+          "source": "https://cdn.thelec.net/rss/gn_rss_allArticle.xml",
+          "published_at": "2026-12-20T22:50:41.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "mna"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "mna"
     },
     {
