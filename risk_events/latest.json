@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T01:22:49+00:00",
-  "count": 330,
+  "generated_at": "2026-12-21T04:16:59+00:00",
+  "count": 331,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -163,6 +163,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "291a265fe2",
+      "dedup_key": "19e9ed59bf37",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1158822",
+      "title": "环球晶：2027年各尺寸硅晶圆产能已售罄，产品涨价",
+      "title_cn": "环球晶：2027年各尺寸硅晶圆产能已售罄，产品涨价",
+      "published_at": "2026-12-21T03:27:21.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-21T04:16:41",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": "环球晶",
+      "site": null,
+      "country_region": "中国台湾",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "硅晶圆"
+      ],
+      "occurred_at": "2026-12-21",
+      "sources": [
+        {
+          "post_id": "291a265fe2",
+          "url": "https://laoyaoba.com/n/1158822",
+          "title": "环球晶：2027年各尺寸硅晶圆产能已售罄，产品涨价",
+          "title_cn": "环球晶：2027年各尺寸硅晶圆产能已售罄，产品涨价",
+          "source": "aijiwei",
+          "published_at": "2026-12-21T03:27:21.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "a1d61655e1",
