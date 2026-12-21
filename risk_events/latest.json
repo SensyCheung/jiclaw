@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T22:17:15+00:00",
-  "count": 337,
+  "generated_at": "2026-12-21T23:22:49+00:00",
+  "count": 341,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -165,6 +165,46 @@
       "primary_event_type": "litigation"
     },
     {
+      "post_id": "88b380c514",
+      "dedup_key": "60e19143d087",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1159334",
+      "title": "美国会通过对华芯片“全面管制”法案，交由特朗普签署",
+      "title_cn": "美国会通过对华芯片“全面管制”法案，交由特朗普签署",
+      "published_at": "2026-12-21T23:16:11.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-21T23:22:18",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(Nvidia)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.9,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-21",
+      "sources": [
+        {
+          "post_id": "88b380c514",
+          "url": "https://laoyaoba.com/n/1159334",
+          "title": "美国会通过对华芯片“全面管制”法案，交由特朗普签署",
+          "title_cn": "美国会通过对华芯片“全面管制”法案，交由特朗普签署",
+          "source": "aijiwei",
+          "published_at": "2026-12-21T23:16:11.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "e17fdb79bc",
       "dedup_key": "1a51c447dc79",
       "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
@@ -255,6 +295,46 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-21T16:00:16.000Z",
           "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "fa75649f30",
+      "dedup_key": "62f5779a7823",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
+      "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+      "title_cn": "众议院将人工智能出口管制法案送交特朗普总统签署",
+      "published_at": "2026-12-21T22:40:48.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-21T23:13:37",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-21",
+      "sources": [
+        {
+          "post_id": "fa75649f30",
+          "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
+          "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+          "title_cn": "众议院将人工智能出口管制法案送交特朗普总统签署",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-21T22:40:48.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -6275,6 +6355,44 @@
       "primary_event_type": "mna"
     },
     {
+      "post_id": "7f1dd1d2dc",
+      "dedup_key": "7dd74513053d",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1159333",
+      "title": "黄仁勋年末致员工信再致歉！承诺不懈努力赢回信任 喊话“我将全力以赴”",
+      "title_cn": "黄仁勋年末致员工信再致歉！承诺不懈努力赢回信任 喊话“我将全力以赴”",
+      "published_at": "2026-12-21T23:16:11.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-21T23:22:24",
+      "is_risk_event": true,
+      "event_type": "other",
+      "hazard_class": "operational",
+      "entity": "英伟达(NVIDIA)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "7f1dd1d2dc",
+          "url": "https://laoyaoba.com/n/1159333",
+          "title": "黄仁勋年末致员工信再致歉！承诺不懈努力赢回信任 喊话“我将全力以赴”",
+          "title_cn": "黄仁勋年末致员工信再致歉！承诺不懈努力赢回信任 喊话“我将全力以赴”",
+          "source": "aijiwei",
+          "published_at": "2026-12-21T23:16:11.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "other"
+      ],
+      "source_count": 1,
+      "primary_event_type": "other"
+    },
+    {
       "post_id": "06299e9a40",
       "dedup_key": "cbecbd2f54e7",
       "source": "https://www.theinformation.com/feed",
@@ -6463,6 +6581,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "d2348a28ab",
+      "dedup_key": "49d3612a8c84",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1158917",
+      "title": "【控股】1.09亿元控股上海陆芯",
+      "title_cn": "【控股】1.09亿元控股上海陆芯",
+      "published_at": "2026-12-21T23:16:11.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-21T23:22:42",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "银河微电, 上海陆芯",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [
+        "IGBT",
+        "SiC"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "d2348a28ab",
+          "url": "https://laoyaoba.com/n/1158917",
+          "title": "【控股】1.09亿元控股上海陆芯",
+          "title_cn": "【控股】1.09亿元控股上海陆芯",
+          "source": "aijiwei",
+          "published_at": "2026-12-21T23:16:11.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "fdbbd99f1e",
