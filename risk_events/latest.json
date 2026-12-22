@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T03:17:37+00:00",
-  "count": 342,
+  "generated_at": "2026-12-22T04:17:00+00:00",
+  "count": 343,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -163,6 +163,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "fadc19a280",
+      "dedup_key": "8fc74c069a10",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1159396",
+      "title": "银河微电拟9713.13万元现金收购上海陆芯80.94%股权",
+      "title_cn": "银河微电拟9713.13万元现金收购上海陆芯80.94%股权",
+      "published_at": "2026-12-22T03:32:29.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-22T04:16:41",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "银河微电, 上海陆芯电子科技有限公司",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2026-12-22",
+      "sources": [
+        {
+          "post_id": "fadc19a280",
+          "url": "https://laoyaoba.com/n/1159396",
+          "title": "银河微电拟9713.13万元现金收购上海陆芯80.94%股权",
+          "title_cn": "银河微电拟9713.13万元现金收购上海陆芯80.94%股权",
+          "source": "aijiwei",
+          "published_at": "2026-12-22T03:32:29.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "88b380c514",
