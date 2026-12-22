@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T11:23:58+00:00",
-  "count": 346,
+  "generated_at": "2026-12-22T12:21:24+00:00",
+  "count": 347,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -532,6 +532,47 @@
         "export_control"
       ],
       "source_count": 2,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "a35687d836",
+      "dedup_key": "f5f1a6c9f5f6",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
+      "title": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power",
+      "title_cn": "美国国会全票通过针对中国 AI 芯片的三项法案——旨在限制 ASML 芯片制造工具、加强走私防范并限制特朗普的许可权力",
+      "published_at": "2026-12-22T11:24:59.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-22T12:11:54",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "ASML, 东京电子(Tokyo Electron)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "AI chip",
+        "成熟制程"
+      ],
+      "occurred_at": "2026-12-21",
+      "sources": [
+        {
+          "post_id": "a35687d836",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
+          "title": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power",
+          "title_cn": "美国国会全票通过针对中国 AI 芯片的三项法案——旨在限制 ASML 芯片制造工具、加强走私防范并限制特朗普的许可权力",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-22T11:24:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
       "primary_event_type": "export_control"
     },
     {
