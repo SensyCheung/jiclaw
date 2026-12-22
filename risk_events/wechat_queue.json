@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-22T02:08:27+00:00",
+  "generated_at": "2026-12-22T07:11:37+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,42 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0",
-      "title": "Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS",
-      "image_count": 6,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-04T13:09:57+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
-      "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
-      "image_count": 4,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-04T13:10:03+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-      "title": "DRAM Doldrums",
-      "image_count": 11,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-04T15:11:53+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
       "title": "Intel Foundry customers mulling equity investments, CFO reveals",
@@ -3666,6 +3630,42 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-12-22T02:08:27+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/",
+      "title": "US Congress votes for tough tech export controls",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-22T07:11:12+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/",
+      "title": "TSMC unveils 1.4nm (A14) process",
+      "image_count": 10,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-22T07:11:21+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/iran-bans-gta6-2026-12/",
+      "title": "Iran bans GTA6",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-22T07:11:37+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T06:18:32+00:00",
+  "generated_at": "2026-12-22T07:23:22+00:00",
   "count": 344,
   "feed": {
     "max_age_days": 90,
@@ -355,7 +355,7 @@
       "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": "美国国会,中国商务部",
-      "site": null,
+      "site": "华盛顿",
       "country_region": "美国",
       "lat": null,
       "lon": null,
@@ -374,12 +374,30 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-21T16:00:16.000Z",
           "llm": "gemini:gemini-3.5-flash-lite"
+        },
+        {
+          "post_id": "3dd2625431",
+          "url": "https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/",
+          "title": "US Congress votes for tough tech export controls",
+          "title_cn": "美国国会投票通过严格的技术出口管制法案",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-22T06:16:45.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "5f28f875aa",
+          "url": "https://laoyaoba.com/n/1159446",
+          "title": "美国国会通过对华芯片“全面管制”法案，中国商务部回应",
+          "title_cn": "美国国会通过对华芯片“全面管制”法案，中国商务部回应",
+          "source": "aijiwei",
+          "published_at": "2026-12-22T06:27:52.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
@@ -612,12 +630,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-20T23:57:44.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "1013f44911",
+          "url": "https://laoyaoba.com/n/1159450",
+          "title": "集微咨询发布《JW 中美贸易管制动态（1212-1220）》，管制收紧概率升至68.5%",
+          "title_cn": "集微咨询发布《JW 中美贸易管制动态（1212-1220）》，管制收紧概率升至68.5%",
+          "source": "aijiwei",
+          "published_at": "2026-12-22T06:54:52.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
