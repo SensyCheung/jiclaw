@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T07:23:22+00:00",
+  "generated_at": "2026-12-22T09:24:20+00:00",
   "count": 344,
   "feed": {
     "max_age_days": 90,
@@ -244,6 +244,74 @@
       "primary_event_type": "mna"
     },
     {
+      "post_id": "d4c86bd328",
+      "dedup_key": "4072c4d38eb8",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
+      "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
+      "title_cn": "若特朗普签署新的出口管制法案，中国警告将进行报复——该立法捆绑了为期18个月的Blackwell级别芯片禁令、走私检测以及盟友芯片制造工厂设备限制",
+      "published_at": "2026-12-21T16:00:16.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-21T17:10:20",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美国国会,中国商务部",
+      "site": "华盛顿",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.9,
+      "affected_products": [
+        "GPU",
+        "半导体设备"
+      ],
+      "occurred_at": "2026-12-21",
+      "sources": [
+        {
+          "post_id": "d4c86bd328",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
+          "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
+          "title_cn": "若特朗普签署新的出口管制法案，中国警告将进行报复——该立法捆绑了为期18个月的Blackwell级别芯片禁令、走私检测以及盟友芯片制造工厂设备限制",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-21T16:00:16.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        },
+        {
+          "post_id": "3dd2625431",
+          "url": "https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/",
+          "title": "US Congress votes for tough tech export controls",
+          "title_cn": "美国国会投票通过严格的技术出口管制法案",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-22T06:16:45.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "5f28f875aa",
+          "url": "https://laoyaoba.com/n/1159446",
+          "title": "美国国会通过对华芯片“全面管制”法案，中国商务部回应",
+          "title_cn": "美国国会通过对华芯片“全面管制”法案，中国商务部回应",
+          "source": "aijiwei",
+          "published_at": "2026-12-22T06:27:52.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        },
+        {
+          "post_id": "8b020c0d1f",
+          "url": "https://www.thelec.net/news/articleView.html?idxno=16669",
+          "title": "US House Passes China Chip Export Control Bill, Awaits Trump Signature",
+          "title_cn": "美国众议院通过中国芯片出口管制法案，等待特朗普签署",
+          "source": "https://cdn.thelec.net/rss/gn_rss_allArticle.xml",
+          "published_at": "2026-12-22T08:26:06.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 4,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "88b380c514",
       "dedup_key": "60e19143d087",
       "source": "aijiwei",
@@ -333,65 +401,6 @@
           "source": "https://www.ft.com/semiconductors?format=rss",
           "published_at": "2026-12-21T22:02:24.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 3,
-      "primary_event_type": "export_control"
-    },
-    {
-      "post_id": "d4c86bd328",
-      "dedup_key": "4072c4d38eb8",
-      "source": "https://www.tomshardware.com/feeds.xml",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
-      "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
-      "title_cn": "若特朗普签署新的出口管制法案，中国警告将进行报复——该立法捆绑了为期18个月的Blackwell级别芯片禁令、走私检测以及盟友芯片制造工厂设备限制",
-      "published_at": "2026-12-21T16:00:16.000Z",
-      "llm": "gemini:gemini-3.5-flash-lite",
-      "ingested_at": "2026-12-21T17:10:20",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "美国国会,中国商务部",
-      "site": "华盛顿",
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.8,
-      "affected_products": [
-        "GPU",
-        "半导体设备"
-      ],
-      "occurred_at": "2026-12-21",
-      "sources": [
-        {
-          "post_id": "d4c86bd328",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
-          "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
-          "title_cn": "若特朗普签署新的出口管制法案，中国警告将进行报复——该立法捆绑了为期18个月的Blackwell级别芯片禁令、走私检测以及盟友芯片制造工厂设备限制",
-          "source": "https://www.tomshardware.com/feeds.xml",
-          "published_at": "2026-12-21T16:00:16.000Z",
-          "llm": "gemini:gemini-3.5-flash-lite"
-        },
-        {
-          "post_id": "3dd2625431",
-          "url": "https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/",
-          "title": "US Congress votes for tough tech export controls",
-          "title_cn": "美国国会投票通过严格的技术出口管制法案",
-          "source": "https://www.electronicsweekly.com/feed/",
-          "published_at": "2026-12-22T06:16:45.000Z",
-          "llm": "gemini:gemini-flash-lite-latest"
-        },
-        {
-          "post_id": "5f28f875aa",
-          "url": "https://laoyaoba.com/n/1159446",
-          "title": "美国国会通过对华芯片“全面管制”法案，中国商务部回应",
-          "title_cn": "美国国会通过对华芯片“全面管制”法案，中国商务部回应",
-          "source": "aijiwei",
-          "published_at": "2026-12-22T06:27:52.000Z",
-          "llm": "gemini:gemini-3.5-flash-lite"
         }
       ],
       "event_types": [
