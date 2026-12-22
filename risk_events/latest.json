@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T15:20:08+00:00",
+  "generated_at": "2026-12-22T19:16:39+00:00",
   "count": 352,
   "feed": {
     "max_age_days": 90,
@@ -5135,12 +5135,21 @@
           "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/ATjxWD012Wk/debby-wu/rss",
           "published_at": "2026-12-19T08:44:01.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "3c56938a48",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-chip-curbs-how-trump-congress-are-tightening-limits-on-exports-to-china",
+          "title": "How the US Is Tightening Its Squeeze on China’s Chip Access",
+          "title_cn": "美国如何加强对中国芯片获取能力的限制",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+          "published_at": "2026-12-22T18:42:56.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "export_control"
     },
     {
