@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T14:22:57+00:00",
-  "count": 350,
+  "generated_at": "2026-12-22T15:20:08+00:00",
+  "count": 352,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -272,6 +272,44 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-22T10:11:04.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "6037d95694",
+      "dedup_key": "d73531f2f023",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1159785",
+      "title": "中国半导体行业协会：全力支持政府采取必要措施，维护我国产业合法权益",
+      "title_cn": "中国半导体行业协会：全力支持政府采取必要措施，维护我国产业合法权益",
+      "published_at": "2026-12-22T15:06:58.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-22T15:19:11",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "中国半导体行业协会",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [],
+      "occurred_at": "2026-12-22",
+      "sources": [
+        {
+          "post_id": "6037d95694",
+          "url": "https://laoyaoba.com/n/1159785",
+          "title": "中国半导体行业协会：全力支持政府采取必要措施，维护我国产业合法权益",
+          "title_cn": "中国半导体行业协会：全力支持政府采取必要措施，维护我国产业合法权益",
+          "source": "aijiwei",
+          "published_at": "2026-12-22T15:06:58.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
         }
       ],
       "event_types": [
@@ -6349,6 +6387,47 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-17T20:29:57.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "2ffdc83c4f",
+      "dedup_key": "dfd660a753e2",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+      "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+      "title_cn": "英特尔据称获得中国云服务巨头高达220亿美元的Crescent Island AI GPU意向订单",
+      "published_at": "2026-12-22T14:42:20.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-22T15:10:43",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英特尔(Intel)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "GPU",
+        "AI chip"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "2ffdc83c4f",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+          "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+          "title_cn": "英特尔据称获得中国云服务巨头高达220亿美元的Crescent Island AI GPU意向订单",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-22T14:42:20.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
