@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T19:16:39+00:00",
-  "count": 352,
+  "generated_at": "2026-12-22T23:24:27+00:00",
+  "count": 353,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -398,6 +398,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "70e62250d5",
+      "dedup_key": "2064d5d9956a",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1159876",
+      "title": "思瑞浦参股合伙企业369814.23万元收购宁波奥拉86.9792%股份完成交割 强化半导体产业布局",
+      "title_cn": "思瑞浦参股合伙企业369814.23万元收购宁波奥拉86.9792%股份完成交割 强化半导体产业布局",
+      "published_at": "2026-12-22T17:18:55.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-22T23:24:03",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "思瑞浦, 宁波奥拉",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12-22",
+      "sources": [
+        {
+          "post_id": "70e62250d5",
+          "url": "https://laoyaoba.com/n/1159876",
+          "title": "思瑞浦参股合伙企业369814.23万元收购宁波奥拉86.9792%股份完成交割 强化半导体产业布局",
+          "title_cn": "思瑞浦参股合伙企业369814.23万元收购宁波奥拉86.9792%股份完成交割 强化半导体产业布局",
+          "source": "aijiwei",
+          "published_at": "2026-12-22T17:18:55.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "fadc19a280",
