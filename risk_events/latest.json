@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T05:16:51+00:00",
-  "count": 343,
+  "generated_at": "2026-12-22T06:18:32+00:00",
+  "count": 344,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -163,6 +163,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "cc9215d324",
+      "dedup_key": "f1b145cc7203",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+      "title": "China summons its chipmakers over threat from new US export controls",
+      "title_cn": "中国召集芯片制造商讨论美国新出口管制带来的威胁",
+      "published_at": "2026-12-22T05:12:12.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-22T06:13:39",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "长鑫存储(CXMT),长江存储(YMTC)",
+      "site": "中国",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "DRAM",
+        "NAND"
+      ],
+      "occurred_at": "2026-12-22",
+      "sources": [
+        {
+          "post_id": "cc9215d324",
+          "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+          "title": "China summons its chipmakers over threat from new US export controls",
+          "title_cn": "中国召集芯片制造商讨论美国新出口管制带来的威胁",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-22T05:12:12.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "fadc19a280",
