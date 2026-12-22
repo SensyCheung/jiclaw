@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T04:17:00+00:00",
+  "generated_at": "2026-12-22T05:16:51+00:00",
   "count": 343,
   "feed": {
     "max_age_days": 90,
@@ -4909,6 +4909,15 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-18T13:52:24.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "70ec1acc18",
+          "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+          "title": "What US controls on chip exports to China mean for Nvidia — and the world",
+          "title_cn": "美国对华芯片出口管制对 NVIDIA 意味着什么——以及对世界的影响",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-22T04:49:26.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -4916,7 +4925,7 @@
         "geopolitical",
         "litigation"
       ],
-      "source_count": 7,
+      "source_count": 8,
       "primary_event_type": "export_control"
     },
     {
