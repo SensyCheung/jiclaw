@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T10:25:27+00:00",
-  "count": 357,
+  "generated_at": "2026-12-23T11:17:53+00:00",
+  "count": 358,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -241,6 +241,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "efae3b57b9",
+      "dedup_key": "fb64678349a2",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/china-weighs-new-rare-earth-export-controls-u-s-chip-curbs",
+      "title": "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs",
+      "title_cn": "面对美国芯片限制，中国正权衡对稀土实施新的出口管制",
+      "published_at": "2026-12-23T11:04:09.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-23T11:09:35",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "Semiconductor"
+      ],
+      "occurred_at": "2026-12-23",
+      "sources": [
+        {
+          "post_id": "efae3b57b9",
+          "url": "https://www.theinformation.com/briefings/china-weighs-new-rare-earth-export-controls-u-s-chip-curbs",
+          "title": "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs",
+          "title_cn": "面对美国芯片限制，中国正权衡对稀土实施新的出口管制",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-23T11:04:09.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "cf61fc7806",
