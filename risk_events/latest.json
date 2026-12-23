@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T13:14:42+00:00",
+  "generated_at": "2026-12-23T14:19:56+00:00",
   "count": 362,
   "feed": {
     "max_age_days": 90,
@@ -671,12 +671,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-22T23:22:30.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "48e6b438ad",
+          "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+          "title": "Congress Is Sleepwalking Into War With China",
+          "title_cn": "国会在对华战争边缘梦游",
+          "source": "https://newsletter.semianalysis.com/feed",
+          "published_at": "2026-12-23T14:03:09.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 5,
+      "source_count": 6,
       "primary_event_type": "export_control"
     },
     {
