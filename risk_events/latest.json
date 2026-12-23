@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T06:20:50+00:00",
-  "count": 355,
+  "generated_at": "2026-12-23T08:19:26+00:00",
+  "count": 356,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -1450,6 +1450,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "b65c0dc436",
+      "dedup_key": "d087a976d240",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1160020",
+      "title": "美国境内算力管制新规送审，芯片入华或\"变砖\"",
+      "title_cn": "美国境内算力管制新规送审，芯片入华或“变砖”",
+      "published_at": "2026-12-23T07:47:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-23T08:19:04",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "GPU"
+      ],
+      "occurred_at": "2026-12-17",
+      "sources": [
+        {
+          "post_id": "b65c0dc436",
+          "url": "https://laoyaoba.com/n/1160020",
+          "title": "美国境内算力管制新规送审，芯片入华或\"变砖\"",
+          "title_cn": "美国境内算力管制新规送审，芯片入华或“变砖”",
+          "source": "aijiwei",
+          "published_at": "2026-12-23T07:47:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "35bdd332ad",
