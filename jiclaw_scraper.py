@@ -2798,34 +2798,17 @@ def scrape_deepseek(url: str, limit: int = 10) -> list[dict]:
     return results[:limit]
 
 
-def scrape_mofcom(url: str, limit: int = 10) -> list[dict]:
-    """爬取中国商务部·安全与管制局「规章及规范性文件」（aqygzj.mofcom.gov.cn）。
-
-    这是中国出口管制管控名单/关注名单增删、反制措施的**一手发布源**
-    （如 2026 年第 68 号公告将德国辛德豪瑟材料移出管控名单）。国内媒体全部转载自它。
-
-    - 列表页 /flzc/gzjgfxwj/ 本身是 JS 渲染的空壳，真正的数据由 jpaas
-      静态发布 API 返回 JSON，正文在 resp["data"]["html"] 里是一段 <ul>。
-    - 文章页正文是静态 HTML：div#zoom.art-con，可直接被 fetch_article_content 解析。
-    - 只收带 [YYYY-MM-DD] 日期的条目，靠日期识别列表项而非依赖易变 class。
-    """
-    cfg = SCRAPER_CONFIG.get("mofcom", {})
-    api_url = cfg.get("api_url") or ""
-    params = dict(cfg.get("api_params") or {})
-    base = "https://aqygzj.mofcom.gov.cn"
-    headers = {
-        "User-Agent": (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-            "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/122.0.0.0 Safari/537.36"
-        ),
-        "Referer": url,
-    }
+def _scrape_mofcom_column(
+    api_url: str, column: dict, base: str, headers: dict, limit: int
+) -> list[dict]:
+    """抓取商务部安全与管制局单个 jpaas 栏目（返回该栏目按日期降序的条目）。"""
+    params = dict(column.get("api_params") or {})
+    col_headers = dict(headers, Referer=column.get("url") or headers.get("Referer", ""))
 
     resp = None
     for verify in (True, False):
         try:
-            resp = requests.get(api_url, params=params, headers=headers,
+            resp = requests.get(api_url, params=params, headers=col_headers,
                                 timeout=25, verify=verify)
             break
         except Exception as e:
@@ -2884,8 +2867,61 @@ def scrape_mofcom(url: str, limit: int = 10) -> list[dict]:
         if len(results) >= limit:
             break
 
-    print(f"  解析出 {len(results)} 条公告")
-    return results[:limit]
+    print(f"  [{column.get('name', '栏目')}] 解析出 {len(results)} 条")
+    return results
+
+
+def scrape_mofcom(url: str, limit: int = 10) -> list[dict]:
+    """爬取中国商务部·安全与管制局（aqygzj.mofcom.gov.cn）的两个一手栏目。
+
+    - /flzc/gzjgfxwj/「规章及规范性文件」：出口管制管控名单/关注名单增删、
+      反制措施公告（如 2026 年第 68 号公告将德国辛德豪瑟材料移出管控名单）。
+    - /zhxx/「综合信息」：商务部新闻发言人答记者问，如 2026-12-23 对信越（长汀）
+      科技、赣州三德稀土两家企业违规出口金属镓的行政处罚。国内媒体全部转载自它。
+
+    - 列表页本身是 JS 渲染的空壳，真正的数据由 jpaas 静态发布 API 返回 JSON，
+      正文在 resp["data"]["html"] 里是一段 <ul>。
+    - 文章页正文是静态 HTML：div#zoom.art-con，可直接被 fetch_article_content 解析。
+    - 只收带 [YYYY-MM-DD] 日期的条目，靠日期识别列表项而非依赖易变 class。
+    - 两个栏目按「各栏目内部时间降序 + 栏目间轮询」合并，避免高频栏目挤掉公告。
+    """
+    cfg = SCRAPER_CONFIG.get("mofcom", {})
+    api_url = cfg.get("api_url") or ""
+    columns = cfg.get("columns") or [{
+        "name": "规章及规范性文件",
+        "url": url,
+        "api_params": cfg.get("api_params") or {},
+    }]
+    base = "https://aqygzj.mofcom.gov.cn"
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+        "Referer": url,
+    }
+
+    per_col = [
+        _scrape_mofcom_column(api_url, col, base, headers, limit)
+        for col in columns
+    ]
+    merged = []
+    seen = set()
+    for idx in range(limit):
+        for col_items in per_col:
+            if idx >= len(col_items) or len(merged) >= limit:
+                continue
+            item = col_items[idx]
+            if item["link"] in seen:
+                continue
+            seen.add(item["link"])
+            merged.append(item)
+        if all(idx >= len(col_items) for col_items in per_col):
+            break
+
+    print(f"  解析出 {len(merged)} 条公告/答记者问")
+    return merged[:limit]
 
 
 # 爬虫函数映射表

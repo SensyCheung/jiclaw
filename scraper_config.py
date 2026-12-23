@@ -230,9 +230,11 @@ SCRAPER_CONFIG = {
     "mofcom": {
         "name": "中国商务部",
         "url": "https://aqygzj.mofcom.gov.cn/flzc/gzjgfxwj/",
-        # 安全与管制局「规章及规范性文件」栏目：出口管制管控名单/关注名单的
-        # 新增与移出、反制措施的**一手发布源**。列表页本身 JS 渲染，
-        # 实际数据走 jpaas 静态发布 API；文章正文是静态 HTML（div#zoom.art-con）。
+        # 安全与管制局两个一手栏目：
+        # 1) flzc/gzjgfxwj：规章及规范性文件（管控名单/关注名单增删、反制措施公告）
+        # 2) zhxx：综合信息（新闻发言人答记者问——行政处罚、出口管制政策表态等）
+        # 列表页本身 JS 渲染，实际数据走 jpaas 静态发布 API；
+        # 文章正文是静态 HTML（div#zoom.art-con）。
         "api_url": "https://aqygzj.mofcom.gov.cn/api-gateway/jpaas-publish-server/front/page/build/unit",
         "api_params": {
             "parseType": "bulidstatic",
@@ -243,6 +245,34 @@ SCRAPER_CONFIG = {
             "editType": "null",
             "pageId": "79d6d2c4e44d458180d37dd4f0996645",
         },
+        "columns": [
+            {
+                "name": "规章及规范性文件",
+                "url": "https://aqygzj.mofcom.gov.cn/flzc/gzjgfxwj/",
+                "api_params": {
+                    "parseType": "bulidstatic",
+                    "webId": "b28941ad4e064442856787562c9a4961",
+                    "tplSetId": "DDBav9QvwJVbs9iznQVmO",
+                    "pageType": "column",
+                    "tagId": "信息列表",
+                    "editType": "null",
+                    "pageId": "79d6d2c4e44d458180d37dd4f0996645",
+                },
+            },
+            {
+                "name": "综合信息（发言人答记者问）",
+                "url": "https://aqygzj.mofcom.gov.cn/zhxx/",
+                "api_params": {
+                    "parseType": "bulidstatic",
+                    "webId": "b28941ad4e064442856787562c9a4961",
+                    "tplSetId": "DDBav9QvwJVbs9iznQVmO",
+                    "pageType": "column",
+                    "tagId": "信息列表",
+                    "editType": "null",
+                    "pageId": "l7ZyY1f8Xm5ZCsFIS66KU",
+                },
+            },
+        ],
         "date_format": "%Y-%m-%d",  # 日期格式：2026-12-14
     },
 }

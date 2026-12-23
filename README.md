@@ -609,18 +609,22 @@ MiniMax 发新模型、发技术报告的一手信源。`www.minimax.io/blog` �
 这四家 + MiniMax 都不加标题预过滤——内容是大模型发布而非芯片产业，若加进
 `TITLE_PRESCREEN_SITES` 会被判成 non-semiconductor 全部跳过。
 
-## 中国商务部出口管制公告（scraper:mofcom）
+## 中国商务部出口管制公告与发言人答记者问（scraper:mofcom）
 
-`aqygzj.mofcom.gov.cn/flzc/gzjgfxwj/`——商务部**安全与管制局「规章及规范性文件」**栏目，
-出口管制管控名单/关注名单的新增与移出、反制措施的**一手发布源**。
-央广网、经济日报、联合早报等转载全部指向它，它是这类消息的最早出处。
+`aqygzj.mofcom.gov.cn`——商务部**安全与管制局**的两个一手栏目，出口管制消息的
+**最早出处**（央广网、新华社、共同社等转载全部指向它）：
 
-典型例子：商务部公告 2026 年第 68 号将德国辛德豪瑟材料（Sindlhauser Materials，
-ASML 间接供应商）移出管控名单——库里此前没有，根源就是缺这个一手源。
+| 栏目 | 覆盖内容 | 典型案例 |
+|---|---|---|
+| `/flzc/gzjgfxwj/`「规章及规范性文件」 | 管控名单/关注名单增删、反制措施公告 | 2026 年第 68 号公告将德国辛德豪瑟材料（Sindlhauser Materials，ASML 间接供应商）移出管控名单 |
+| `/zhxx/`「综合信息」 | 商务部新闻发言人答记者问（行政处罚、出口管制政策表态） | 2026-12-23 对信越（长汀）科技、赣州三德稀土违规出口金属镓罚款约 4.45 亿元 / 7355.18 万元 |
+
+两栏目按「各栏目内部时间降序 + 栏目间轮询」合并，避免高频栏目把公告挤掉。
 
 - **无 RSS**：`rss.xml` 全 404。列表页是 JS 渲染空壳，数据走 jpaas 静态发布 API
-  `/api-gateway/jpaas-publish-server/front/page/build/unit`（`api_params` 见 `scraper_config.py`），
-  返回 JSON 里的 `data.html` 是一段 `<ul>`，按 `<a href>` + 同级 `[YYYY-MM-DD]` 解析。
+  `/api-gateway/jpaas-publish-server/front/page/build/unit`（各栏目的 `pageId` / `api_params`
+  见 `scraper_config.py` 的 `mofcom.columns`），返回 JSON 里的 `data.html` 是一段 `<ul>`，
+  按 `<a href>` + 同级 `[YYYY-MM-DD]` 解析。
 - **正文**：文章页 `div#zoom.art-con` 是静态 HTML，`fetch_article_content` 里
   `fetch_site_specific_content` 对 `mofcom.gov.cn` 连同文号/发文日期一起抽。
 - **站名映射**：`get_website_name()` 把 `mofcom.gov.cn` 归到「中国商务部」。
