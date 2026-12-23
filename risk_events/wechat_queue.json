@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-23T07:08:56+00:00",
+  "generated_at": "2026-12-23T09:17:02+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/tsmc-to-invest-another-100bn-in-us-2026-12/",
-      "title": "Trump breaks ground on TSMC fab in Phoenix",
-      "image_count": 12,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-07T07:08:33+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/news/business/nscale-postpones-ipo-to-q1-2027-2026-12/",
       "title": "Nscale postpones IPO to Q1 2027",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-23T07:08:56+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.imec-int.com/en/articles/highlights-2026",
+      "title": "Imec highlights 2026",
+      "image_count": 21,
+      "site": "imec-int.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-23T09:17:02+00:00",
+      "profile_id": "imec",
+      "template": "T3_press_release",
       "auto_publish": true
     }
   ]
