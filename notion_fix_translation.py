@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""notion_fix_translation.py - 修正 Notion 数据库里已写入标题的翻译错误。
+"""notion_fix_translation.py - 修正 Notion 数据库里已写入的翻译/事实错误。
 
 背景：LLM 现场翻译时偶发两类错误：
   1) 望文生义：专有名词按字面意译，如 Moonshot AI（月之暗面）被译成「嫦娥」；
-  2) 串台：同批次多条一起处理时，title_cn 被写成了相邻文章的标题。
-错误标题既在本地 risk_events 又在 Notion 里。本脚本按 POSTID 精确定位页面，
-把 Title_cn（必要时含 LLM 字段）改成正确值，只动映射表列出的字段，绝不全量重写。
+  2) 串台：同批次多条一起处理时，title_cn 被写成了相邻文章的标题；
+  3) 摘要错字：如把出口管制物项「金属镓」写成「金属钽」。
+错误既在本地 risk_events 又在 Notion 里。本脚本按 POSTID 精确定位页面，
+FIXES 按整字段覆盖、TEXT_REPLACEMENTS 按子串替换，只动映射表列出的字段，
+绝不全量重写。
 
 用法（需要 NOTION_API_KEY / NOTION_DATABASE_ID 环境变量）：
     python notion_fix_translation.py --mode probe     # 只读：打印目标页面当前值
@@ -60,6 +62,16 @@ FIXES = {
             "M4 靠架构与算子协同在吞吐上追平 GB300 同级模型；</p>"
             "<p>➄ 强化学习投入约占预训练算力的 20%，后续版本计划提升到 50%。</p>"
         ),
+    },
+}
+
+# 局部错字替换：POSTID -> {属性名: [(旧串, 新串), ...]}
+# 与 FIXES 的区别：不必知道整段原文，只替换指定子串，不动其他措辞。
+TEXT_REPLACEMENTS = {
+    # 2026-12-23 商务部处罚信越（长汀）等两家在华日企违规出口金属镓：
+    # LLM 在 ➀➁➂ 摘要里把「金属镓」误写成「金属钽」。
+    "b1dce8817a": {
+        "Description": [("金属钽", "金属镓")],
     },
 }
 
@@ -122,18 +134,38 @@ def main():
     if not token or not db_id:
         print("缺少 NOTION_API_KEY / NOTION_DATABASE_ID，退出")
         return 1
-    print(f"模式: {args.mode} | 密钥状态: 已注入（值不打印） | 修正条目: {len(FIXES)}")
+    print(f"模式: {args.mode} | 密钥状态: 已注入（值不打印） | "
+          f"整字段修正: {len(FIXES)} | 子串替换: {len(TEXT_REPLACEMENTS)}")
 
-    plan = []  # (page_id, post_id, prop_name, old, new)
+    # 合并两类修正目标，避免对同一 POSTID 重复查询 Notion
+    all_targets = {}
     for post_id, fields in FIXES.items():
+        all_targets.setdefault(post_id, {}).update(
+            (prop, ("full", val)) for prop, val in fields.items()
+        )
+    for post_id, fields in TEXT_REPLACEMENTS.items():
+        all_targets.setdefault(post_id, {}).update(
+            (prop, ("replace", pairs)) for prop, pairs in fields.items()
+        )
+
+    plan = []  # (page_id, post_id, prop_name, new_val)
+    for post_id, fields in all_targets.items():
         pages, _ = find_page(token, db_id, post_id)
         if not pages:
             print(f"[miss] POSTID {post_id} 未在 Notion 找到，跳过")
             continue
         for page in pages:
             props = page.get("properties") or {}
-            for prop_name, new_val in fields.items():
+            for prop_name, (kind, spec) in fields.items():
                 old = get_text(props.get(prop_name))
+                if kind == "full":
+                    new_val = spec
+                else:
+                    new_val = old
+                    for src, dst in spec:
+                        if src not in new_val:
+                            print(f"[warn] {post_id} | {prop_name} 未找到待替换串「{src}」")
+                        new_val = new_val.replace(src, dst)
                 flag = "CHANGE" if old != new_val else "SAME  "
                 print(f"[{flag}] {post_id} | {prop_name}")
                 print(f"       旧: {old}")
