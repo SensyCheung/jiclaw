@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T00:23:14+00:00",
-  "count": 353,
+  "generated_at": "2026-12-23T05:18:20+00:00",
+  "count": 355,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -475,6 +475,44 @@
           "title_cn": "银河微电拟9713.13万元现金收购上海陆芯80.94%股权",
           "source": "aijiwei",
           "published_at": "2026-12-22T03:32:29.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
+    },
+    {
+      "post_id": "c854b29638",
+      "dedup_key": "454662a59735",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1159954",
+      "title": "【产业资本快讯】新迅达斥资1.09亿元控股英孚瑞半导体 加码光电探测布局",
+      "title_cn": "【产业资本快讯】新迅达斥资1.09亿元控股英孚瑞半导体，加码光电探测布局",
+      "published_at": "2026-12-23T04:24:40.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-23T05:17:50",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "新迅达, 英孚瑞半导体",
+      "site": "北京",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2026-12-22",
+      "sources": [
+        {
+          "post_id": "c854b29638",
+          "url": "https://laoyaoba.com/n/1159954",
+          "title": "【产业资本快讯】新迅达斥资1.09亿元控股英孚瑞半导体 加码光电探测布局",
+          "title_cn": "【产业资本快讯】新迅达斥资1.09亿元控股英孚瑞半导体，加码光电探测布局",
+          "source": "aijiwei",
+          "published_at": "2026-12-23T04:24:40.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
@@ -14386,6 +14424,44 @@
           "title_cn": "行业快报：裕太微推出境内首款集成2.5G PHY网卡芯片；特斯拉放弃AI4.5芯片研发；玻纳刻获超10亿元融资",
           "source": "aijiwei",
           "published_at": null,
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "b3f87a801d",
+      "dedup_key": "a60a8a3c26a9",
+      "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news061.html",
+      "title": "上場維持目指すJDIの26年を振り返る 工場売却、新戦略の行方は",
+      "title_cn": "回顾JDI的2026年：为维持上市进行的工厂出售与新战略动向",
+      "published_at": "2026-12-23T03:59:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-23T05:15:20",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "JDI",
+      "site": "茂原工厂, 鸟取工厂",
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "b3f87a801d",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news061.html",
+          "title": "上場維持目指すJDIの26年を振り返る 工場売却、新戦略の行方は",
+          "title_cn": "回顾JDI的2026年：为维持上市进行的工厂出售与新战略动向",
+          "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
+          "published_at": "2026-12-23T03:59:58.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],

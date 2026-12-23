@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-23T02:08:37+00:00",
+  "generated_at": "2026-12-23T05:08:32+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.servethehome.com/google-cloud-managed-lustre-10tbps-c4nx-node-on-display-at-sc26/",
-      "title": "Google Cloud Managed Lustre 10TBps C4NX Node on Display at SC26",
-      "image_count": 11,
-      "site": "servethehome.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-06T23:08:15+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/certification-and-test/general-certification-and-test/the-challenge-of-electromobility-efficient-soldering-solutions-for-modern-automotive-technology-2026-12/",
       "title": "The challenge of electromobility – Efficient soldering solutions for modern automotive technology",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-23T02:08:37+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/fortinet-fortigate-fg-30g-review-a-lower-cost-firewall/",
+      "title": "Fortinet FortiGate FG-30G Review A Lower Cost Firewall",
+      "image_count": 10,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-23T05:08:32+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]
