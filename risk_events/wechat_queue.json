@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-23T12:09:44+00:00",
+  "generated_at": "2026-12-23T13:05:22+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus",
-      "title": "AMD’s upcoming FSR Diamond might compete with DLSS 5",
-      "image_count": 3,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-07T10:09:09+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/news/business/earth-observation-satellite-market-to-reach-6-9-billion-by-2034-2026-12/",
       "title": "Earth Observation satellite market to reach $6.9 billion by 2034",
@@ -3666,6 +3654,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-23T12:09:44+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+      "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit — Japan-backed project targets orbiting data centers and cosmic ray resilience",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-23T13:05:22+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true

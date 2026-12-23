@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T12:30:07+00:00",
-  "count": 361,
+  "generated_at": "2026-12-23T13:14:42+00:00",
+  "count": 362,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7042,6 +7042,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "other"
+    },
+    {
+      "post_id": "2ba8183262",
+      "dedup_key": "4ab94cab17ac",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+      "title_cn": "TrendForce 预测 2027 年 NAND 闪存将出现轻微供过于求，DRAM 供应改善——美国政府针对中国远程访问 AI GPU 的严厉新规挤压云服务商营收，收紧支出计划",
+      "published_at": "2026-12-23T12:29:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-23T13:05:33",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美国工业和安全局(BIS)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "DRAM",
+        "NAND"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "2ba8183262",
+          "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+          "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+          "title_cn": "TrendForce 预测 2027 年 NAND 闪存将出现轻微供过于求，DRAM 供应改善——美国政府针对中国远程访问 AI GPU 的严厉新规挤压云服务商营收，收紧支出计划",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-23T12:29:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "06299e9a40",
