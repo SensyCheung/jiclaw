@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T11:17:53+00:00",
-  "count": 358,
+  "generated_at": "2026-12-23T12:17:28+00:00",
+  "count": 359,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7314,6 +7314,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "9dc81252a4",
+      "dedup_key": "6500180efe82",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo",
+      "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two DisplayLink patents at the UK IPO",
+      "title_cn": "开源显示驱动开发者挑战 Synaptics 专利：在遭遇每周 2.5 万美元法律威胁后，向英国知识产权局发起诉讼",
+      "published_at": "2026-12-23T11:59:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-23T12:09:42",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Synaptics",
+      "site": "英国",
+      "country_region": "英国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "9dc81252a4",
+          "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo",
+          "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two DisplayLink patents at the UK IPO",
+          "title_cn": "开源显示驱动开发者挑战 Synaptics 专利：在遭遇每周 2.5 万美元法律威胁后，向英国知识产权局发起诉讼",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-23T11:59:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "fdbbd99f1e",
