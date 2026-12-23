@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T23:24:27+00:00",
+  "generated_at": "2026-12-23T00:23:14+00:00",
   "count": 353,
   "feed": {
     "max_age_days": 90,
@@ -310,12 +310,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-22T15:06:58.000Z",
           "llm": "gemini:gemini-3.5-flash-lite"
+        },
+        {
+          "post_id": "5abc339a02",
+          "url": "https://laoyaoba.com/n/1159786",
+          "title": "【头条】美国会通过对华芯片“全面管制”法案，中半协、ASML发声！",
+          "title_cn": "【头条】美国会通过对华芯片“全面管制”法案，中国半导体行业协会、ASML发声！",
+          "source": "aijiwei",
+          "published_at": "2026-12-22T23:22:30.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
@@ -535,12 +544,21 @@
           "source": "https://cdn.thelec.net/rss/gn_rss_allArticle.xml",
           "published_at": "2026-12-22T08:26:06.000Z",
           "llm": "gemini:gemini-3.5-flash-lite"
+        },
+        {
+          "post_id": "655dedadea",
+          "url": "https://laoyaoba.com/n/1159770",
+          "title": "【开工】投资4.5亿，浙江芯片封测项目开工；",
+          "title_cn": "【开工】投资4.5亿，浙江芯片封测项目开工；",
+          "source": "aijiwei",
+          "published_at": "2026-12-22T23:22:30.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 4,
+      "source_count": 5,
       "primary_event_type": "export_control"
     },
     {
