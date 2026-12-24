@@ -61,6 +61,11 @@ on:
         required: false
         type: string
         default: 'false'
+      probe_youtube:
+        description: '探测 YouTube 视频字幕轨并输出文字稿：填 URL 或 11 位 video_id（只读，配合 probe_only=true 跳过主抓取）'
+        required: false
+        type: string
+        default: ''
       notion_tags:
         description: '维护 Notion tags 选项：probe（只读）/ dry-run（预演）/ apply（清理并自动恢复页面标签）/ restore（从备份补回标签）'
         required: false
@@ -158,6 +163,13 @@ jobs:
 
       # 周期性栏目文章（如「政治与市场」）不进首页：可单独触发，probe_only=true 时也能跑。
       # apply 会真实更新 Notion 页面，务必先跑 probe / dry-run 确认范围。
+      # 探测 YouTube 视频字幕轨（只读；配合 probe_only=true 只跑探测）
+      - name: Probe YouTube transcript
+        if: github.event.inputs.probe_youtube != ''
+        run: |
+          pip install -q youtube-transcript-api yt-dlp
+          python probe_youtube_transcript.py "${{ github.event.inputs.probe_youtube }}"
+
       - name: Maintain Notion HotorNot
         if: github.event.inputs.notion_hotornot != ''
         env:
