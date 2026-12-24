@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-24T10:08:32+00:00",
+  "generated_at": "2026-12-24T13:10:08+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/business/compound-driving-physical-ai-2026-12/",
-      "title": "Compound semis driving Physical AI",
-      "image_count": 1,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-08T07:11:52+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicsweekly.com/news/business/october-semi-sales-up-150-yoy-2026-12/",
-      "title": "October semi sales up 150% YoY",
-      "image_count": 10,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-08T07:12:00+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/news/business/oqc-riverlane-and-phasecraft-win-proqure-contract-to-develop-quantum-computing-2026-12/",
       "title": "OQC, Riverlane and Phasecraft win ProQure contract to develop quantum  computing",
@@ -3668,6 +3644,30 @@
       "discovered_at": "2026-12-24T10:08:32+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+      "title": "Merry Christmas! But the Web never sleeps…",
+      "image_count": 9,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-24T13:09:49+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+      "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-24T13:10:08+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]
