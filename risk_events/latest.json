@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T11:19:08+00:00",
-  "count": 365,
+  "generated_at": "2026-12-24T15:20:05+00:00",
+  "count": 366,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -203,6 +203,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "421349b94c",
+      "dedup_key": "9e39829f708a",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1161032",
+      "title": "TI、ADI将于明年1月、2月涨价",
+      "title_cn": "德州仪器(TI)、ADI将于明年1月、2月涨价",
+      "published_at": "2026-12-24T14:35:19.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-24T15:19:33",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": "德州仪器(TI), ADI",
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2027-01-01",
+      "sources": [
+        {
+          "post_id": "421349b94c",
+          "url": "https://laoyaoba.com/n/1161032",
+          "title": "TI、ADI将于明年1月、2月涨价",
+          "title_cn": "德州仪器(TI)、ADI将于明年1月、2月涨价",
+          "source": "aijiwei",
+          "published_at": "2026-12-24T14:35:19.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "caea9cc760",
