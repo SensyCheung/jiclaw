@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T18:18:20+00:00",
+  "generated_at": "2026-12-24T19:16:33+00:00",
   "count": 368,
   "feed": {
     "max_age_days": 90,
@@ -352,12 +352,21 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-24T18:07:10.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "405c87e592",
+          "url": "https://www.theinformation.com/articles/agents-thefts-weddings",
+          "title": "Of Agents, Thefts and Weddings",
+          "title_cn": "关于智能体、盗窃与婚礼",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-24T18:13:42.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
