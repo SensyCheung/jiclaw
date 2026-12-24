@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T06:23:23+00:00",
+  "generated_at": "2026-12-24T11:19:08+00:00",
   "count": 365,
   "feed": {
     "max_age_days": 90,
@@ -14602,12 +14602,21 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-17T12:10:34.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "280a33fc10",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+          "title": "Nvidia servers that were 'destroyed in a fire' reportedly turn up in China in great condition",
+          "title_cn": "据报道，在“火灾中损毁”的 NVIDIA 服务器在完好状态下现身中国",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-24T10:59:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
