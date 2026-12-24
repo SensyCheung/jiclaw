@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T14:19:56+00:00",
-  "count": 362,
+  "generated_at": "2026-12-24T02:17:01+00:00",
+  "count": 363,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -15080,6 +15080,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "783a67aa19",
+      "dedup_key": "4c27d3234459",
+      "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news045.html",
+      "title": "創業者の退場、相次ぐ不正発覚――ニデックの2026年を振り返る",
+      "title_cn": "创始人退场、舞弊接连曝光——回顾尼得科(Nidec)的2026年",
+      "published_at": "2026-12-24T01:29:57.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-24T02:13:59",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "尼得科(Nidec)",
+      "site": null,
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "783a67aa19",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news045.html",
+          "title": "創業者の退場、相次ぐ不正発覚――ニデックの2026年を振り返る",
+          "title_cn": "创始人退场、舞弊接连曝光——回顾尼得科(Nidec)的2026年",
+          "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
+          "published_at": "2026-12-24T01:29:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
     },
     {
       "post_id": "85d7ee7544",
