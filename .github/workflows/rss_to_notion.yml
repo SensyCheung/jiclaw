@@ -166,6 +166,9 @@ jobs:
       # 探测 YouTube 视频字幕轨（只读；配合 probe_only=true 只跑探测）
       - name: Probe YouTube transcript
         if: github.event.inputs.probe_youtube != ''
+        env:
+          # 匿名请求会被 YouTube 拦截；在 Secrets 里放 Netscape 格式 cookies.txt 即可带登录态抓字幕
+          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
         run: |
           pip install -q youtube-transcript-api yt-dlp
           python probe_youtube_transcript.py "${{ github.event.inputs.probe_youtube }}"

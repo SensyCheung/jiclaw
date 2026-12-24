@@ -84,7 +84,7 @@ def try_transcript_api(vid: str) -> str:
         return f"FAIL youtube-transcript-api: {type(e).__name__}: {str(e)[:300]}"
 
 
-def try_ytdlp(vid: str) -> str:
+def try_ytdlp(vid: str, cookies_file: str = "") -> str:
     if not subprocess.run(["which", "yt-dlp"], capture_output=True).returncode == 0:
         return "yt-dlp 不可用"
     with tempfile.TemporaryDirectory() as tmp:
@@ -94,8 +94,10 @@ def try_ytdlp(vid: str) -> str:
             "--write-subs", "--write-auto-subs",
             "--sub-langs", "zh-Hant,zh-Hans,zh,en.*",
             "--sub-format", "vtt",
-            "-o", out, f"https://www.youtube.com/watch?v={vid}",
         ]
+        if cookies_file:
+            cmd += ["--cookies", cookies_file]
+        cmd += ["-o", out, f"https://www.youtube.com/watch?v={vid}"]
         p = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
         files = [f for f in os.listdir(tmp) if f.endswith(".vtt")]
         if not files:
@@ -121,11 +123,33 @@ def main():
         print("用法：probe_youtube_transcript.py <YouTube URL 或 11 位 video_id>")
         return 2
     print(f"video_id={vid} | url=https://www.youtube.com/watch?v={vid}")
+
+    # YouTube 自 2025 年起对数据中心 IP 的匿名字幕请求普遍要求登录态（PO token / cookies）。
+    # 若配置了 YOUTUBE_COOKIES（Netscape cookies.txt 内容）或 YOUTUBE_COOKIES_FILE，
+    # 落盘后传给 yt-dlp；否则如实报告拦截，不编造文字稿。
+    cookies_file = ""
+    raw_cookies = os.environ.get("YOUTUBE_COOKIES", "").strip()
+    configured_file = os.environ.get("YOUTUBE_COOKIES_FILE", "").strip()
+    tmpdir = None
+    if raw_cookies:
+        tmpdir = tempfile.TemporaryDirectory()
+        cookies_file = os.path.join(tmpdir.name, "youtube_cookies.txt")
+        with open(cookies_file, "w", encoding="utf-8") as f:
+            f.write(raw_cookies)
+        print("cookies: 已由 YOUTUBE_COOKIES 注入")
+    elif configured_file and os.path.isfile(configured_file):
+        cookies_file = configured_file
+        print(f"cookies: 使用 {configured_file}")
+    else:
+        print("cookies: 未提供（匿名模式）")
+
     r1 = try_transcript_api(vid)
     print("\n[1] youtube-transcript-api:\n" + r1)
     if not r1.startswith("OK"):
-        r2 = try_ytdlp(vid)
+        r2 = try_ytdlp(vid, cookies_file=cookies_file)
         print("\n[2] yt-dlp:\n" + r2)
+    if tmpdir:
+        tmpdir.cleanup()
     return 0
 
 
