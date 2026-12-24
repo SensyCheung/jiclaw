@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-24T15:10:45+00:00",
+  "generated_at": "2026-12-24T16:08:29+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring",
-      "title": "Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks",
-      "image_count": 4,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-08T11:08:57+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "http://idw-online.de/en/news882278",
       "title": "H2Giga: Fraunhofer ISE Brings PEM Electrolyzers to Mass Production Readiness",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-24T15:10:45+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/communications/article/55357736/electronic-design-bioresorbable-rfid-pill-backscatters-that-youve-taken-your-meds",
+      "title": "Bioresorbable RFID Pill Backscatters That You’ve Taken Your Meds (Best of 2026)",
+      "image_count": 10,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-24T16:08:29+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
       "auto_publish": true
     }
   ]

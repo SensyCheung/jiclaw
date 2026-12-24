@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T15:20:05+00:00",
+  "generated_at": "2026-12-24T16:20:54+00:00",
   "count": 366,
   "feed": {
     "max_age_days": 90,
@@ -856,12 +856,21 @@
           "source": "https://www.ft.com/semiconductors?format=rss",
           "published_at": "2026-12-21T22:02:24.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "d259095bd8",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "title_cn": "黄仁勋称 NVIDIA 今后将转型为前沿 AI 模型公司",
+          "source": "https://hnrss.org/newest?q=nvidia&points=50",
+          "published_at": "2026-12-24T11:33:06.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "export_control"
     },
     {
@@ -1319,6 +1328,53 @@
       "primary_event_type": "mna"
     },
     {
+      "post_id": "f6ff56e235",
+      "dedup_key": "d06081cb4a6f",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september",
+      "title": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban",
+      "title_cn": "美国核武器实验室在五角大楼禁令生效前使用中国制造的拓竹（Bambu Lab）3D打印机",
+      "published_at": "2026-12-15T15:34:59.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-15T16:09:06",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美国国防部(Department of Defense)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [],
+      "occurred_at": "2026-12-18",
+      "sources": [
+        {
+          "post_id": "f6ff56e235",
+          "url": "https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september",
+          "title": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban",
+          "title_cn": "美国核武器实验室在五角大楼禁令生效前使用中国制造的拓竹（Bambu Lab）3D打印机",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-15T15:34:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "f69058d707",
+          "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
+          "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers — bars military purchases of popular Chinese brands with no expiration date, no general waiver",
+          "title_cn": "五角大楼禁止美军购买 Bambu Lab、Creality 和 Elegoo 3D 打印机——禁止军方采购热门中国品牌，无截止日期，无通用豁免",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-24T15:19:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 2,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "0c472caf21",
       "dedup_key": "6d2029f53dee",
       "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
@@ -1387,44 +1443,6 @@
           "title_cn": "美国将12家中企列入实体清单：涉及先进计算芯片及跨境算力服务",
           "source": "aijiwei",
           "published_at": "2026-12-18T23:18:20.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 1,
-      "primary_event_type": "export_control"
-    },
-    {
-      "post_id": "f6ff56e235",
-      "dedup_key": "d06081cb4a6f",
-      "source": "https://www.tomshardware.com/feeds.xml",
-      "url": "https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september",
-      "title": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban",
-      "title_cn": "美国核武器实验室在五角大楼禁令生效前使用中国制造的拓竹（Bambu Lab）3D打印机",
-      "published_at": "2026-12-15T15:34:59.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-15T16:09:06",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "美国国防部(Department of Defense)",
-      "site": null,
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.5,
-      "affected_products": [],
-      "occurred_at": "2026-12-18",
-      "sources": [
-        {
-          "post_id": "f6ff56e235",
-          "url": "https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september",
-          "title": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban",
-          "title_cn": "美国核武器实验室在五角大楼禁令生效前使用中国制造的拓竹（Bambu Lab）3D打印机",
-          "source": "https://www.tomshardware.com/feeds.xml",
-          "published_at": "2026-12-15T15:34:59.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
