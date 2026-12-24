@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T16:20:54+00:00",
-  "count": 366,
+  "generated_at": "2026-12-24T18:18:20+00:00",
+  "count": 368,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -312,6 +312,46 @@
           "source": "https://www.ft.com/semiconductors?format=rss",
           "published_at": "2026-12-24T01:04:12.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "cf9dff5054",
+      "dedup_key": "402a84067068",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills",
+      "title": "President Trump Says He Will Sign AI Export Control Bills",
+      "title_cn": "特朗普总统表示将签署人工智能出口管制法案",
+      "published_at": "2026-12-24T18:07:10.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-24T18:09:23",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-24",
+      "sources": [
+        {
+          "post_id": "cf9dff5054",
+          "url": "https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills",
+          "title": "President Trump Says He Will Sign AI Export Control Bills",
+          "title_cn": "特朗普总统表示将签署人工智能出口管制法案",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-24T18:07:10.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -15263,6 +15303,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "c2dc62d174",
+      "dedup_key": "c1d88b5eda78",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/articles/informations-popular-stories-2026",
+      "title": "The Information’s Most Popular Stories of 2026",
+      "title_cn": "The Information 2026年度最热门报道",
+      "published_at": "2026-12-24T17:47:49.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-24T18:09:27",
+      "is_risk_event": true,
+      "event_type": "other",
+      "hazard_class": "other",
+      "entity": "NVIDIA",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "c2dc62d174",
+          "url": "https://www.theinformation.com/articles/informations-popular-stories-2026",
+          "title": "The Information’s Most Popular Stories of 2026",
+          "title_cn": "The Information 2026年度最热门报道",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-24T17:47:49.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "other"
+      ],
+      "source_count": 1,
+      "primary_event_type": "other"
     },
     {
       "post_id": "85d7ee7544",
