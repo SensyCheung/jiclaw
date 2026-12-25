@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-25T13:08:36+00:00",
+  "generated_at": "2026-12-25T15:11:40+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
-      "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
-      "image_count": 4,
-      "site": "developer.nvidia.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-08T17:20:27+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/blog/inside-electronics/podcast/55423791/electronic-design-celebrating-engineers-at-adeia",
       "title": "Celebrating Engineers at Adeia",
@@ -3666,6 +3654,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-25T13:08:36+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
+      "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
+      "image_count": 67,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-25T15:11:40+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
