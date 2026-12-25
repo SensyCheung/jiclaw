@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T07:16:53+00:00",
+  "generated_at": "2026-12-25T08:18:33+00:00",
   "count": 374,
   "feed": {
     "max_age_days": 90,
@@ -319,6 +319,55 @@
       "primary_event_type": "fire_explosion"
     },
     {
+      "post_id": "7dc26bf274",
+      "dedup_key": "504c4482b49d",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1161106",
+      "title": "特朗普：将尽快签署对华芯片管制法案",
+      "title_cn": "特朗普：将尽快签署对华芯片管制法案",
+      "published_at": "2026-12-24T23:28:37.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-25T00:20:09",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美国政府, AMD, 博通(Broadcom), ASML",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.9,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-24",
+      "sources": [
+        {
+          "post_id": "7dc26bf274",
+          "url": "https://laoyaoba.com/n/1161106",
+          "title": "特朗普：将尽快签署对华芯片管制法案",
+          "title_cn": "特朗普：将尽快签署对华芯片管制法案",
+          "source": "aijiwei",
+          "published_at": "2026-12-24T23:28:37.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "4bcc2f3dec",
+          "url": "https://laoyaoba.com/n/1161345",
+          "title": "特朗普称将尽快签署对华芯片管制法案，外交部回应",
+          "title_cn": "特朗普称将尽快签署对华芯片管制法案，外交部回应",
+          "source": "aijiwei",
+          "published_at": "2026-12-25T08:12:22.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 2,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "05f92d369d",
       "dedup_key": "bbb340b44c44",
       "source": "https://www.ft.com/semiconductors?format=rss",
@@ -414,46 +463,6 @@
         "export_control"
       ],
       "source_count": 3,
-      "primary_event_type": "export_control"
-    },
-    {
-      "post_id": "7dc26bf274",
-      "dedup_key": "504c4482b49d",
-      "source": "aijiwei",
-      "url": "https://laoyaoba.com/n/1161106",
-      "title": "特朗普：将尽快签署对华芯片管制法案",
-      "title_cn": "特朗普：将尽快签署对华芯片管制法案",
-      "published_at": "2026-12-24T23:28:37.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-25T00:20:09",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "美国政府, AMD, 博通(Broadcom), ASML",
-      "site": "美国",
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.8,
-      "affected_products": [
-        "AI chip"
-      ],
-      "occurred_at": "2026-12-24",
-      "sources": [
-        {
-          "post_id": "7dc26bf274",
-          "url": "https://laoyaoba.com/n/1161106",
-          "title": "特朗普：将尽快签署对华芯片管制法案",
-          "title_cn": "特朗普：将尽快签署对华芯片管制法案",
-          "source": "aijiwei",
-          "published_at": "2026-12-24T23:28:37.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 1,
       "primary_event_type": "export_control"
     },
     {
