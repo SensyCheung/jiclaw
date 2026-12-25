@@ -704,72 +704,112 @@ def scrape_aijiwei(url: str, limit: int = 10) -> list[dict]:
         return []
 
 
+def _parse_icsmart_html(html: str, url: str, limit: int = 10) -> list[dict]:
+    """解析芯智讯首页 HTML（requests 直连与 Playwright 渲染共用）。"""
+    soup = BeautifulSoup(html, "html.parser")
+    # 查找文章列表：div.entries -> article
+    articles = soup.select("div.entries article")
+
+    results = []
+    for article in articles[:limit]:
+        # 提取标题和链接：h2.entry-title -> a
+        title_tag = article.select_one("h2.entry-title a")
+        if not title_tag:
+            continue
+        title = title_tag.get_text(strip=True)
+        link = title_tag.get("href")
+        if link:
+            link = urljoin(url, link)
+
+        # 提取日期：time.ct-meta-element-date datetime 属性
+        date_tag = article.select_one("time.ct-meta-element-date")
+        date_str = ""
+        if date_tag:
+            date_str = date_tag.get("datetime", "") or date_tag.get_text(strip=True)
+
+        published_date = normalize_date(date_str, "%Y年%m月%d日")
+        if title and link:
+            results.append(
+                {
+                    "title": title,
+                    "link": link,
+                    "summary": "",
+                    "published": date_str,
+                    "published_date": published_date,
+                }
+            )
+    return results
+
+
 def scrape_icsmart(url: str, limit: int = 10) -> list[dict]:
     """
-    爬取半导体行业观察 (icsmart.cn) 的文章列表
+    爬取芯智讯 (icsmart.cn) 的文章列表。
+
+    2026-12 起站点前置了 JS 挑战型 WAF：requests 直连一律 403，返回一段
+    `window.location.href = "/"` 的空壳，需执行 JS 拿到 cookie 后才放行。
+    因此先试 requests（快、省资源），拿不到文章再回退 Playwright 渲染。
     """
     headers = {
         "User-Agent": (
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
             "AppleWebKit/537.36 (KHTML, like Gecko) "
             "Chrome/122.0.0.0 Safari/537.36"
-        )
+        ),
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "zh-CN,zh;q=0.9",
     }
 
-    results = []
-
+    # 1) 轻量路径：直连 requests
     try:
         response = requests.get(
             url,
             headers=headers,
             timeout=10,
-            proxies={"http": None, "https": None}
+            proxies={"http": None, "https": None},
         )
         response.encoding = "utf-8"
+        if response.status_code == 200:
+            results = _parse_icsmart_html(response.text, url, limit)
+            if results:
+                return results
+            print("  直连返回 200 但未解析到文章，改用浏览器渲染")
+        else:
+            print(f"  直连状态码 {response.status_code}（JS 挑战），改用浏览器渲染")
+    except Exception as e:
+        print(f"  直连失败：{e}，改用浏览器渲染")
 
-        if response.status_code != 200:
-            print(f"请求失败，状态码：{response.status_code}")
-            return []
+    # 2) 回退：Playwright 执行 JS 过 WAF
+    try:
+        from playwright.sync_api import sync_playwright
 
-        soup = BeautifulSoup(response.text, "html.parser")
+        with sync_playwright() as p:
+            browser = p.chromium.launch(
+                headless=True,
+                args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+            )
+            page = browser.new_page(
+                user_agent=headers["User-Agent"],
+                locale="zh-CN",
+                viewport={"width": 1366, "height": 900},
+            )
+            page.add_init_script(
+                "Object.defineProperty(navigator, 'webdriver', {get: () => undefined});"
+            )
+            page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(6000)
 
-        # 查找文章列表：div.entries -> article
-        articles = soup.select("div.entries article")
+            html = page.content()
+            results = _parse_icsmart_html(html, url, limit)
+            if not results:
+                # JS 挑战有时要跳转一次才落 cookie，重载再取
+                print("  首次渲染未取到文章，重载重试…")
+                page.reload(wait_until="domcontentloaded", timeout=60000)
+                page.wait_for_timeout(6000)
+                html = page.content()
+                results = _parse_icsmart_html(html, url, limit)
+            browser.close()
 
-        for article in articles[:limit]:
-            # 提取标题和链接：h2.entry-title -> a
-            title_tag = article.select_one("h2.entry-title a")
-            if title_tag:
-                title = title_tag.get_text(strip=True)
-                link = title_tag.get("href")
-
-                # 处理相对链接
-                if link:
-                    link = urljoin(url, link)
-
-                # 提取日期：time.ct-meta-element-date datetime 属性
-                date_tag = article.select_one("time.ct-meta-element-date")
-                date_str = ""
-                if date_tag:
-                    # 优先使用 datetime 属性
-                    date_str = date_tag.get("datetime", "")
-                    if not date_str:
-                        # 使用文本内容
-                        date_str = date_tag.get_text(strip=True)
-
-                # 标准化日期
-                published_date = normalize_date(date_str, "%Y年%m月%d日")
-
-                results.append(
-                    {
-                        "title": title,
-                        "link": link,
-                        "summary": "",
-                        "published": date_str,
-                        "published_date": published_date,
-                    }
-                )
-
+        print(f"  浏览器渲染页面 {len(html)} 字节，解析出 {len(results)} 篇文章")
         return results
 
     except Exception as e:
