@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T10:22:19+00:00",
-  "count": 375,
+  "generated_at": "2026-12-25T13:18:58+00:00",
+  "count": 377,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -279,6 +279,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "54b5490e5e",
+      "dedup_key": "abf2a17dec4e",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’",
+      "title_cn": "特朗普将签署全面 AI 芯片和工具出口法案，尽管受到经济警告并引发中国“坚决反制”威胁",
+      "published_at": "2026-12-25T12:37:23.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-25T13:08:34",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "ASML",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-25",
+      "sources": [
+        {
+          "post_id": "54b5490e5e",
+          "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+          "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’",
+          "title_cn": "特朗普将签署全面 AI 芯片和工具出口法案，尽管受到经济警告并引发中国“坚决反制”威胁",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-25T12:37:23.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "92bb4e0a4e",
@@ -6119,12 +6159,21 @@
           "source": "icsmart",
           "published_at": "2026-12-25T09:18:09.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "8c03be1810",
+          "url": "https://laoyaoba.com/n/1161545",
+          "title": "爱集微发布《2026年出口管制现代化法案解读及产业影响》明确芯片供应链管制调整方向",
+          "title_cn": "爱集微发布《2026年出口管制现代化法案解读及产业影响》明确芯片供应链管制调整方向",
+          "source": "aijiwei",
+          "published_at": "2026-12-25T12:16:39.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
@@ -7142,6 +7191,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "d0a4efe350",
+      "dedup_key": "dbf19fa36a24",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+      "title": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs",
+      "title_cn": "诉讼指控 Cerebras 晶圆级芯片寿命远低于其招股书所述；做空机构称其真实使用寿命仅为 1.5 至 2.5 年，且系统待机功耗高达额定功率的 80%，远高于 Nvidia GPU 的 20%",
+      "published_at": "2026-12-25T12:29:56.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-25T13:08:39",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "financial",
+      "entity": "Cerebras",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "d0a4efe350",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+          "title": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs",
+          "title_cn": "诉讼指控 Cerebras 晶圆级芯片寿命远低于其招股书所述；做空机构称其真实使用寿命仅为 1.5 至 2.5 年，且系统待机功耗高达额定功率的 80%，远高于 Nvidia GPU 的 20%",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-25T12:29:56.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "b6a88aad16",
