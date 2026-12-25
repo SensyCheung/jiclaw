@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T08:18:33+00:00",
-  "count": 374,
+  "generated_at": "2026-12-25T10:22:19+00:00",
+  "count": 375,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -6073,6 +6073,51 @@
           "title_cn": "TP-Link Systems 更名为 Arqorem，试图规避美国路由器禁令",
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-18T16:29:56.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "9617539605",
+      "dedup_key": "225ab4e38c41",
+      "source": "icsmart",
+      "url": "https://www.icsmart.cn/145721/",
+      "title": "中国半导体设备进口额创新高，七大类设备面临新限制",
+      "title_cn": "中国半导体设备进口额创新高，七大类设备面临新限制",
+      "published_at": "2026-12-25T09:18:09.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-25T10:16:04",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "中芯国际(SMIC), 长鑫存储(CXMT), 长江存储(YMTC), 华虹半导体(Hua Hong), 泛林集团(Lam Research)",
+      "site": "中国",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "光刻设备",
+        "薄膜沉积设备",
+        "刻蚀设备",
+        "离子注入设备",
+        "晶圆清洗设备",
+        "检测及测试设备"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "9617539605",
+          "url": "https://www.icsmart.cn/145721/",
+          "title": "中国半导体设备进口额创新高，七大类设备面临新限制",
+          "title_cn": "中国半导体设备进口额创新高，七大类设备面临新限制",
+          "source": "icsmart",
+          "published_at": "2026-12-25T09:18:09.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
