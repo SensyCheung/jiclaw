@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T23:22:49+00:00",
-  "count": 368,
+  "generated_at": "2026-12-25T00:20:18+00:00",
+  "count": 371,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -379,6 +379,93 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "7dc26bf274",
+      "dedup_key": "504c4482b49d",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1161106",
+      "title": "特朗普：将尽快签署对华芯片管制法案",
+      "title_cn": "特朗普：将尽快签署对华芯片管制法案",
+      "published_at": "2026-12-24T23:28:37.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-25T00:20:09",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美国政府, AMD, 博通(Broadcom), ASML",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-24",
+      "sources": [
+        {
+          "post_id": "7dc26bf274",
+          "url": "https://laoyaoba.com/n/1161106",
+          "title": "特朗普：将尽快签署对华芯片管制法案",
+          "title_cn": "特朗普：将尽快签署对华芯片管制法案",
+          "source": "aijiwei",
+          "published_at": "2026-12-24T23:28:37.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "e2845a1d0c",
+      "dedup_key": "d72b437137c6",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1161026",
+      "title": "【头条】特朗普:将尽快签署对华芯片管制法案;长电回应火情；国科微的NPU进化论；存储巨头拟发巨额奖金",
+      "title_cn": "【头条】特朗普：将尽快签署对华芯片管制法案；长电回应火情；国科微的NPU进化论；存储巨头拟发巨额奖金",
+      "published_at": "2026-12-24T23:31:37.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-25T00:19:42",
+      "is_risk_event": true,
+      "event_type": "fire_explosion",
+      "hazard_class": "operational",
+      "entity": "长电科技(JCET)",
+      "site": "江阴厂区",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-24",
+      "sources": [
+        {
+          "post_id": "e2845a1d0c",
+          "url": "https://laoyaoba.com/n/1161026",
+          "title": "【头条】特朗普:将尽快签署对华芯片管制法案;长电回应火情；国科微的NPU进化论；存储巨头拟发巨额奖金",
+          "title_cn": "【头条】特朗普：将尽快签署对华芯片管制法案；长电回应火情；国科微的NPU进化论；存储巨头拟发巨额奖金",
+          "source": "aijiwei",
+          "published_at": "2026-12-24T23:31:37.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "c17d72c94c",
+          "url": "https://laoyaoba.com/n/1161107",
+          "title": "长电科技：江阴厂区厂房屋顶火情，未造成人员伤亡",
+          "title_cn": "长电科技：江阴厂区厂房屋顶火情，未造成人员伤亡",
+          "source": "aijiwei",
+          "published_at": "2026-12-24T23:29:37.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "fire_explosion"
+      ],
+      "source_count": 2,
+      "primary_event_type": "fire_explosion"
+    },
+    {
       "post_id": "efae3b57b9",
       "dedup_key": "fb64678349a2",
       "source": "https://www.theinformation.com/feed",
@@ -457,6 +544,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "2a0e629c2d",
+      "dedup_key": "a113f5dead2c",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1161018",
+      "title": "【收购】6.48亿！深圳模拟芯片公司，官宣收购",
+      "title_cn": "【收购】6.48亿！深圳模拟芯片公司，官宣收购",
+      "published_at": "2026-12-24T23:32:37.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-25T00:19:47",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "financial",
+      "entity": "英集芯(Ingenic), 厦门亿芯源半导体科技有限公司, 剑桥科技, 浙江剑桥",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12-23",
+      "sources": [
+        {
+          "post_id": "2a0e629c2d",
+          "url": "https://laoyaoba.com/n/1161018",
+          "title": "【收购】6.48亿！深圳模拟芯片公司，官宣收购",
+          "title_cn": "【收购】6.48亿！深圳模拟芯片公司，官宣收购",
+          "source": "aijiwei",
+          "published_at": "2026-12-24T23:32:37.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "0d31b9d575",
