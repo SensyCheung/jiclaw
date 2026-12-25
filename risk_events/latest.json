@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T13:18:58+00:00",
+  "generated_at": "2026-12-25T14:18:13+00:00",
   "count": 377,
   "feed": {
     "max_age_days": 90,
@@ -399,12 +399,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-25T08:12:22.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "35309c1922",
+          "url": "https://laoyaoba.com/n/1161577",
+          "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+          "title_cn": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+          "source": "aijiwei",
+          "published_at": "2026-12-25T12:17:47.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
