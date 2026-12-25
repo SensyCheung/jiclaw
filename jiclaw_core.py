@@ -605,6 +605,69 @@ def clean_businesswire_url(url: str) -> str:
     return url
 
 
+def fetch_icsmart_content(url: str) -> str:
+    """芯智讯（icsmart.cn）文章正文。
+
+    站点前置 JS 挑战型 WAF：requests 直连一律 403，返回 `window.location.href`
+    空壳，要浏览器执行 JS 拿到 cookie 才放行。这里用紧凑 Playwright 流程：
+    等 div.entry-content 出现直接取 innerText，单篇约 8–10 秒。
+    """
+    from playwright.sync_api import sync_playwright
+
+    html = ""
+    text = ""
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch(
+                headless=True,
+                args=[
+                    "--disable-blink-features=AutomationControlled",
+                    "--no-sandbox",
+                    "--disable-dev-shm-usage",
+                    "--disable-gpu",
+                ],
+            )
+            context = browser.new_context(
+                viewport={"width": 1366, "height": 900},
+                user_agent=(
+                    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                    "AppleWebKit/537.36 (KHTML, like Gecko) "
+                    "Chrome/122.0.0.0 Safari/537.36"
+                ),
+                locale="zh-CN",
+            )
+            page = context.new_page()
+            page.add_init_script(
+                "Object.defineProperty(navigator,'webdriver',{get:()=>undefined});"
+            )
+            page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            try:
+                page.wait_for_selector("div.entry-content", timeout=15000)
+            except Exception:
+                pass
+            page.wait_for_timeout(1000)
+            html = page.content()
+            text = page.evaluate(
+                """() => {
+                    const el = document.querySelector('div.entry-content');
+                    return el ? (el.innerText || '') : '';
+                }"""
+            )
+            browser.close()
+    except Exception as e:
+        print(f"芯智讯正文抓取失败：{e}")
+
+    if text and len(text) > 120:
+        try:
+            remember_og_image(url, html)
+            remember_image_count(url, html)
+        except Exception:
+            pass
+        return clean_article_content(text)
+
+    return ""
+
+
 def fetch_article_content(url: str) -> str:
     """抓取网页正文内容，返回纯文本。
 
@@ -625,6 +688,10 @@ def fetch_article_content(url: str) -> str:
     # 用专门的紧凑 Playwright 流程（通用流程固定等待太久，单篇要 2 分钟）
     if "qualcomm.com" in url:
         return fetch_qualcomm_content(url)
+
+    # 芯智讯前置 JS 挑战 WAF，requests 必 403，走紧凑 Playwright
+    if "icsmart.cn" in url:
+        return fetch_icsmart_content(url)
 
     # 需要 Playwright 处理的 JS 动态加载网站列表
     playwright_sites = [
