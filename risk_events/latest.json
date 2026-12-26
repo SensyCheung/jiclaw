@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T14:18:13+00:00",
+  "generated_at": "2026-12-26T00:19:22+00:00",
   "count": 377,
   "feed": {
     "max_age_days": 90,
@@ -5730,6 +5730,15 @@
           "source": "aijiwei",
           "published_at": "2026-12-22T02:55:56.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "f6ff59794b",
+          "url": "https://laoyaoba.com/n/1161739",
+          "title": "英伟达高端GPU积压，转售商急寻新买家",
+          "title_cn": "英伟达高端GPU积压，转售商急寻新买家",
+          "source": "aijiwei",
+          "published_at": "2026-12-25T23:20:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -5738,7 +5747,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 12
+      "source_count": 13
     },
     {
       "post_id": "94d2ce37d3",
@@ -6177,12 +6186,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-25T12:16:39.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "2f274a0f23",
+          "url": "https://laoyaoba.com/n/1161733",
+          "title": "中国半导体设备进口额创新高！蚀刻与薄膜沉积采购增、光刻机反降",
+          "title_cn": "中国半导体设备进口额创新高！蚀刻与薄膜沉积采购增、光刻机反降",
+          "source": "aijiwei",
+          "published_at": "2026-12-25T23:20:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
