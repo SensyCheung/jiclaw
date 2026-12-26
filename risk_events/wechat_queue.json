@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-26T11:08:28+00:00",
+  "generated_at": "2026-12-26T12:12:44+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicdesign.com/resources/products-and-solutions/article/55423896/electronic-design-lees-geek-holiday-gift-picks-for-2026",
-      "title": "Lee’s Geek Holiday Gift Picks for 2026",
-      "image_count": 23,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-08T23:08:48+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicsweekly.com/news/elektra-awards-2026-the-winners-2026-12/",
-      "title": "Elektra Awards 2026 – The Winners",
-      "image_count": 5,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-09T01:08:30+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-smartphone-vendors-in-q3-2026-12/",
       "title": "Top Ten Smartphone Vendors In Q3",
@@ -3666,6 +3642,30 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-26T11:08:28+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
+      "image_count": 4,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-26T12:12:39+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
+      "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-26T12:12:44+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
