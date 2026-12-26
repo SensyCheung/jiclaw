@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T00:19:22+00:00",
+  "generated_at": "2026-12-26T02:19:00+00:00",
   "count": 377,
   "feed": {
     "max_age_days": 90,
@@ -5921,6 +5921,15 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-24T21:29:57.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "658700d6bd",
+          "url": "https://laoyaoba.com/n/1161461",
+          "title": "【一周IC快报】特朗普：将尽快签署对华芯片管制法案；ASML回应《MATCH法案》；中国处罚两家日企；存储巨头豪掷奖金",
+          "title_cn": "【一周IC快报】特朗普：将尽快签署对华芯片管制法案；ASML回应《MATCH法案》；中国处罚两家日企；存储巨头豪掷奖金",
+          "source": "aijiwei",
+          "published_at": "2026-12-26T01:59:37.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -5928,7 +5937,7 @@
         "geopolitical",
         "litigation"
       ],
-      "source_count": 9,
+      "source_count": 10,
       "primary_event_type": "export_control"
     },
     {
