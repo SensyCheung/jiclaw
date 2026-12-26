@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T09:26:24+00:00",
-  "count": 378,
+  "generated_at": "2026-12-26T14:23:07+00:00",
+  "count": 379,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -648,6 +648,44 @@
           "title_cn": "面对美国芯片限制，中国正权衡对稀土实施新的出口管制",
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-23T11:04:09.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "f724b1bbdb",
+      "dedup_key": "8635046699fa",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+      "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
+      "title_cn": "中国为应对美国芯片限制强化稀土管控：工信部发布全国统一处罚标准，严惩违规超配额生产",
+      "published_at": "2026-12-26T13:29:55.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-26T14:13:02",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "工业和信息化部(MIIT)",
+      "site": "中国",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-23",
+      "sources": [
+        {
+          "post_id": "f724b1bbdb",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+          "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
+          "title_cn": "中国为应对美国芯片限制强化稀土管控：工信部发布全国统一处罚标准，严惩违规超配额生产",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-26T13:29:55.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
