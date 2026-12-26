@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T06:17:59+00:00",
+  "generated_at": "2026-12-26T09:26:24+00:00",
   "count": 378,
   "feed": {
     "max_age_days": 90,
@@ -562,12 +562,21 @@
           "source": "icsmart",
           "published_at": "2026-12-24T15:50:14.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "8ab59be194",
+          "url": "https://www.icsmart.cn/145749/",
+          "title": "长电科技：江阴B2厂部分洁净室受火情影响",
+          "title_cn": "长电科技：江阴B2厂部分洁净室受火情影响",
+          "source": "icsmart",
+          "published_at": "2026-12-26T02:39:08.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "fire_explosion"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "fire_explosion"
     },
     {
