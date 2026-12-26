@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-26T16:11:30+00:00",
+  "generated_at": "2026-12-26T17:11:01+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/business/ceres-raises-65m-for-photonics-ic-development-2026-12/",
-      "title": "Ceres raises $65m for photonics IC development",
-      "image_count": 12,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-09T07:10:54+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicsweekly.com/news/business/qobly-completes-e140m-series-a-2026-12/",
-      "title": "Qobly completes €140m Series A",
-      "image_count": 11,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-09T07:11:03+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.etnews.com/20261209000179",
       "title": "[삼성전자, 모덱서스 인수] 칩보다 뜨거운 '열' 전쟁…글로벌 전자·공조 공룡, AI 냉각 쟁탈전",
@@ -3666,6 +3642,30 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-26T16:11:30+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look/",
+      "title": "Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look",
+      "image_count": 12,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-26T17:08:18+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
+      "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
+      "image_count": 30,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-26T17:11:01+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
