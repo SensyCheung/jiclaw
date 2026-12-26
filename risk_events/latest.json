@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T02:19:00+00:00",
-  "count": 377,
+  "generated_at": "2026-12-26T06:17:59+00:00",
+  "count": 378,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7232,16 +7232,16 @@
       "post_id": "d0a4efe350",
       "dedup_key": "dbf19fa36a24",
       "source": "https://www.tomshardware.com/feeds.xml",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+      "url": "https://laoyaoba.com/n/1161759",
       "title": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs",
-      "title_cn": "诉讼指控 Cerebras 晶圆级芯片寿命远低于其招股书所述；做空机构称其真实使用寿命仅为 1.5 至 2.5 年，且系统待机功耗高达额定功率的 80%，远高于 Nvidia GPU 的 20%",
+      "title_cn": "Cerebras遭投资者集体诉讼，被指夸大晶圆级AI芯片寿命与利润率",
       "published_at": "2026-12-25T12:29:56.000Z",
       "llm": "gemini:gemini-3.1-flash-lite",
       "ingested_at": "2026-12-25T13:08:39",
       "is_risk_event": true,
       "event_type": "litigation",
       "hazard_class": "financial",
-      "entity": "Cerebras",
+      "entity": "Cerebras Systems",
       "site": "美国",
       "country_region": "美国",
       "lat": null,
@@ -7258,12 +7258,21 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-25T12:29:56.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "abdb93b939",
+          "url": "https://laoyaoba.com/n/1161759",
+          "title": "Cerebras遭投资者集体诉讼 被指夸大晶圆级AI芯片寿命与利润率",
+          "title_cn": "Cerebras遭投资者集体诉讼，被指夸大晶圆级AI芯片寿命与利润率",
+          "source": "aijiwei",
+          "published_at": "2026-12-26T04:17:17.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "litigation"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "litigation"
     },
     {
@@ -7952,6 +7961,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "fe7aa5eb6c",
+      "dedup_key": "d75f21bf66d8",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1161756",
+      "title": "前英特尔CEO基辛格：美国应全面禁止对华出口DUV光刻设备",
+      "title_cn": "前英特尔CEO基辛格：美国应全面禁止对华出口DUV光刻设备",
+      "published_at": "2026-12-26T04:17:17.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-26T06:17:51",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Intel, xLight",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [
+        "成熟制程",
+        "EUV"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "fe7aa5eb6c",
+          "url": "https://laoyaoba.com/n/1161756",
+          "title": "前英特尔CEO基辛格：美国应全面禁止对华出口DUV光刻设备",
+          "title_cn": "前英特尔CEO基辛格：美国应全面禁止对华出口DUV光刻设备",
+          "source": "aijiwei",
+          "published_at": "2026-12-26T04:17:17.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "9dc81252a4",
