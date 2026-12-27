@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T06:56:51+00:00",
-  "count": 381,
+  "generated_at": "2026-12-27T13:20:22+00:00",
+  "count": 382,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -2879,12 +2879,21 @@
           "source": "mofcom",
           "published_at": "2026-12-14T12:57:53.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "5d279fecf2",
+          "url": "https://exportcontrol.mofcom.gov.cn/article/gndt/202612/1347.html",
+          "title": "商务部新闻发言人就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问",
+          "title_cn": "商务部新闻发言人就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问",
+          "source": "exportcontrol",
+          "published_at": "2026-12-15T08:47:05.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
@@ -2924,6 +2933,65 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "5af545e55d",
+      "dedup_key": "1c21cb0173a6",
+      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+      "title": "US to Impose Export Curbs on Technology for Quantum Computing",
+      "title_cn": "美国将对量子计算技术实施出口管制",
+      "published_at": "2026-12-11T19:31:51.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-11T20:16:24",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip",
+        "Semiconductor"
+      ],
+      "occurred_at": "2026-12-11",
+      "sources": [
+        {
+          "post_id": "5af545e55d",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+          "title": "US to Impose Export Curbs on Technology for Quantum Computing",
+          "title_cn": "美国将对量子计算技术实施出口管制",
+          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
+          "published_at": "2026-12-11T19:31:51.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "27d07054a8",
+          "url": "https://exportcontrol.mofcom.gov.cn/article/gndt/202612/1346.html",
+          "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+          "title_cn": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+          "source": "exportcontrol",
+          "published_at": "2026-12-15T08:42:54.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "61d92bd263",
+          "url": "https://exportcontrol.mofcom.gov.cn/article/gndt/202612/1345.html",
+          "title": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
+          "title_cn": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
+          "source": "exportcontrol",
+          "published_at": "2026-12-11T14:36:25.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 3,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "9f283130bb",
@@ -3047,44 +3115,6 @@
           "source": "aijiwei",
           "published_at": "2026-12-11T11:58:46.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 1,
-      "primary_event_type": "export_control"
-    },
-    {
-      "post_id": "5af545e55d",
-      "dedup_key": "1c21cb0173a6",
-      "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
-      "title": "US to Impose Export Curbs on Technology for Quantum Computing",
-      "title_cn": "美国将对量子计算技术实施出口管制",
-      "published_at": "2026-12-11T19:31:51.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-11T20:16:24",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": null,
-      "site": null,
-      "country_region": "美国",
-      "lat": null,
-      "lon": null,
-      "severity": 0.5,
-      "affected_products": [],
-      "occurred_at": "2026-12-11",
-      "sources": [
-        {
-          "post_id": "5af545e55d",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
-          "title": "US to Impose Export Curbs on Technology for Quantum Computing",
-          "title_cn": "美国将对量子计算技术实施出口管制",
-          "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
-          "published_at": "2026-12-11T19:31:51.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -11116,6 +11146,44 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-11-10T16:50:01.000Z",
           "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "555bcb9a6f",
+      "dedup_key": "afd7bde8d2d0",
+      "source": "exportcontrol",
+      "url": "https://exportcontrol.mofcom.gov.cn/article/gndt/202612/1342.html",
+      "title": "商务部新闻发言人就调整出口管制管控名单措施答记者问",
+      "title_cn": "商务部新闻发言人就调整出口管制管控名单措施答记者问",
+      "published_at": "2026-12-02T15:38:16.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-27T13:19:28",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-11-10",
+      "sources": [
+        {
+          "post_id": "555bcb9a6f",
+          "url": "https://exportcontrol.mofcom.gov.cn/article/gndt/202612/1342.html",
+          "title": "商务部新闻发言人就调整出口管制管控名单措施答记者问",
+          "title_cn": "商务部新闻发言人就调整出口管制管控名单措施答记者问",
+          "source": "exportcontrol",
+          "published_at": "2026-12-02T15:38:16.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
