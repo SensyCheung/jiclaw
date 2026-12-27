@@ -688,6 +688,34 @@ on the CCP）的新闻稿，对华芯片/设备出口管制政策的一手发布
 - **没接的**：生意社 100ppi（每日报价为主、政策含量低）、USGS（405 反爬）、亚洲金属网（付费墙）、
   中国稀土集团/北方稀土官网（公司新闻，非政策平台）。
 
+## 国外稀土 / 关键矿产平台（RSS）
+
+与国内三源互补，覆盖英文语境下的稀土价格、海外矿山/磁材项目与欧美政策（2026-12 接入）：
+
+| feed | 源 | 覆盖内容 | 特殊口径 |
+|---|---|---|---|
+| `mining.com/commodity/rare-earth/feed/` | MINING.COM · Rare Earth | 稀土项目、价格、出口管制、海外供应链 | 无 |
+| `mining.com/category/critical-minerals/feed/` | MINING.COM · Critical Minerals | 关键矿产政策/融资（镓锗、石墨、锂等） | 无 |
+| `rareearthexchanges.com/feed/` | Rare Earth Exchanges | 美国稀土供应链垂直媒体，日更，常有芯片/磁材政策稿 | 无 |
+| `agmetalminer.com/feed/` | MetalMiner | 金属供应链与价格分析 | `include_keywords` 过滤 |
+| `ec.europa.eu/commission/presscorner/api/rss?language=en&pagesize=30` | 欧盟委员会新闻稿 | 关键原材料法案、战略项目、出口管制 | `include_keywords` 过滤，`pagesize=30` 拉长窗口 |
+
+- **新增 `include_keywords` 口径**（`FEED_POLICIES` + `get_feed_items`）：标题或摘要命中任一关键词才入库，
+  在 `entries[:limit]` 切片**之前**过滤——否则综合源前 10 条常被无关稿占满，对口的稿子根本轮不到。
+- **mining.com 的 UA 坑**：`feedparser` 默认 UA 被它直接 403（解析出 0 条，只报 `mismatched tag`），
+  `FEED_POLICIES["mining.com"]["user_agent"]` 配了浏览器 UA，`_parse_feed` 按该口径带 UA 请求。
+- **站名映射**：`mining.com` → MINING.COM，`rareearthexchanges.com` → Rare Earth Exchanges，
+  `agmetalminer.com` → MetalMiner，`ec.europa.eu` → 欧盟委员会。
+- **mining.com**：两条 feed 有重叠，靠 POSTID 去重；rare-earth feed 偶尔混入 tag 串台的铜/锂稿
+  （「Chile copper」「spodumene price」），与 SMM 一样属可接受噪音。正文走通用 `extract_main_content`，
+  实测能抽到 2,000–5,700 字符。
+- **欧盟新闻稿**：每天几十条全领域发布，用 `include_keywords` 只留 rare earth / critical raw material /
+  关键矿产元素等；正文抽取失败时自动退回 RSS 摘要（摘要只含导语一两句，仍可用于总结）。
+- **没接的**：Fastmarkets / Argus / Benchmark / S&P Global（付费墙或无可用 RSS）、
+  Nikkei Asia（通用 feed 且条目不提供发布时间）、InvestorIntel→InvestorNews（已转向铜/油/铀）、
+  Mining Technology / The Assay（以金铜勘探为主）、SCMP（境外 runner 未验证）、
+  USGS（405 反爬）。
+
 > RSSHub 的 feed 标题取自首篇文章的第一作者，合著稿件可能显示成别人
 > （Debby Wu 的 feed 曾显示 `Bloomberg - Molly Schuetz`）；条目本身正确，不影响入库。
 >

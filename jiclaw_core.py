@@ -180,12 +180,40 @@ USE_RSS_SUMMARY_FEEDS = [
 # 单个 feed 的特殊口径，按域名匹配（key 是 feed URL 里的一段）。
 # 只影响名单里的源，其他 feed 行为不变。
 FEED_POLICIES = {
+    # MINING.COM 对 feedparser 默认 UA（Python-urllib 系）返回 403，解析出 0 条；
+    # 换浏览器 UA 才给 RSS。只影响该域名的两条 feed。
+    "mining.com": {
+        "user_agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+    },
     # SemiAnalysis 的 Substack feed 一次给 20 篇、跨度约 7 周，且长文正文可达 9 万字符。
     # 首次接入若照单全收，会一次性把两个月旧闻灌进 Notion/Telegram；
     # 免费档模型也没必要读整篇 benchmark 长文。该站更新节奏约 2 篇/周，7 天窗口足够。
     "newsletter.semianalysis.com": {
         "max_age_days": 7,
         "content_max_chars": 24000,
+    },
+    # MetalMiner：综合金属资讯（铜铝钢/不锈钢月报混在关键矿产里），
+    # 只保留标题/摘要提到稀土、关键矿产与半导体材料的条目，其余直接不入库。
+    "agmetalminer.com": {
+        "include_keywords": [
+            "rare earth", "rare-earth", "critical mineral", "critical material",
+            "gallium", "germanium", "antimony", "tungsten", "graphite",
+            "neodymium", "dysprosium", "terbium", "magnet", "export control",
+        ],
+    },
+    # 欧盟委员会新闻稿：全领域发布会（外交、农业、竞争政策都有），只按关键词留
+    # 关键原材料 / 稀土 / 半导体材料管制相关；URL 用 pagesize=30 把窗口拉长到一周左右，
+    # 避免低峰时段被 10 条默认窗口滚丢。
+    "ec.europa.eu/commission/presscorner": {
+        "include_keywords": [
+            "rare earth", "critical raw material", "critical mineral",
+            "gallium", "germanium", "antimony", "tungsten", "graphite",
+            "magnets", "raw materials act", "export control",
+        ],
     },
 }
 
@@ -430,7 +458,11 @@ def _parse_feed(feed_url: str):
     previous = socket.getdefaulttimeout()
     socket.setdefaulttimeout(FEED_FETCH_TIMEOUT)
     try:
-        parsed = feedparser.parse(feed_url)
+        agent = _feed_policy(feed_url).get("user_agent")
+        if agent:
+            parsed = feedparser.parse(feed_url, agent=agent)
+        else:
+            parsed = feedparser.parse(feed_url)
         # hnrss.org 的 502 会返回 HTML 错误页，feedparser 解析出 0 条；
         # 只对这类瞬时故障源重试一次，不影响正常空 feed 的判断。
         if "hnrss.org" in feed_url and not parsed.entries:
@@ -524,7 +556,21 @@ def get_feed_items(feed_url: str, limit: int = 10) -> list[dict]:
     max_age_days = policy.get("max_age_days")
     skipped_old = 0
 
-    for entry in feed.entries[:limit]:
+    entries = feed.entries
+    include_keywords = [k.lower() for k in policy.get("include_keywords") or []]
+    if include_keywords:
+        matched = []
+        for entry in entries:
+            haystack = ((entry.get("title") or "") + " " + _entry_summary(entry)).lower()
+            if any(k in haystack for k in include_keywords):
+                matched.append(entry)
+        print(
+            f"关键词过滤：{len(entries)} 条 → 命中 {len(matched)} 条"
+            f"（仅保留 {len(include_keywords)} 个关键词相关条目）"
+        )
+        entries = matched
+
+    for entry in entries[:limit]:
         title = entry.get("title", "无标题")
         link = entry.get("link", "无链接")
         summary = _entry_summary(entry)
@@ -2192,6 +2238,11 @@ def get_website_name(feed_url: str) -> str:
         "news.smm.cn": "上海有色网",
         "smm.cn": "上海有色网",
         "ac-rei.org.cn": "中国稀土行业协会",
+        # 国外稀土 / 关键矿产平台（英文媒体与政策源，与国内三源互补）
+        "mining.com": "MINING.COM",
+        "rareearthexchanges.com": "Rare Earth Exchanges",
+        "agmetalminer.com": "MetalMiner",
+        "ec.europa.eu": "欧盟委员会",
     }
 
     # 自定义 RSSHub：域名本身没有辨识度，按路由前缀还原真实媒体名
