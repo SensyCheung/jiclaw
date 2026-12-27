@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T14:37:02+00:00",
+  "generated_at": "2026-12-27T19:16:36+00:00",
   "count": 384,
   "feed": {
     "max_age_days": 90,
@@ -446,12 +446,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-25T12:17:47.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "115c9308df",
+          "url": "https://www.mining.com/web/rare-earth-stocks-rebound-as-trump-vows-to-sign-chip-curbs-bill/",
+          "title": "Rare-earth stocks rebound as Trump vows to sign chip curbs bill",
+          "title_cn": "特朗普誓言签署芯片限制法案，稀土类股票出现反弹",
+          "source": "https://www.mining.com/commodity/rare-earth/feed/",
+          "published_at": "2026-12-24T16:42:44.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "primary_event_type": "export_control"
     },
     {
