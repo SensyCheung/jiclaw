@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T00:20:33+00:00",
-  "count": 379,
+  "generated_at": "2026-12-27T04:20:21+00:00",
+  "count": 380,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -357,6 +357,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "fire_explosion"
+    },
+    {
+      "post_id": "87aee56aa5",
+      "dedup_key": "0cf665419abd",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1161858",
+      "title": "京仪装备募投项目延期至2027年12月，项目投入进度61.27%",
+      "title_cn": "京仪装备募投项目延期至2027年12月，项目投入进度61.27%",
+      "published_at": "2026-12-27T03:38:05.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-27T04:20:09",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "京仪装备",
+      "site": "安徽基地",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12-25",
+      "sources": [
+        {
+          "post_id": "87aee56aa5",
+          "url": "https://laoyaoba.com/n/1161858",
+          "title": "京仪装备募投项目延期至2027年12月，项目投入进度61.27%",
+          "title_cn": "京仪装备募投项目延期至2027年12月，项目投入进度61.27%",
+          "source": "aijiwei",
+          "published_at": "2026-12-27T03:38:05.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "7dc26bf274",
