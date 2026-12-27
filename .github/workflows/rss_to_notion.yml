@@ -41,6 +41,16 @@ on:
         required: false
         type: string
         default: ''
+      notion_add_article:
+        description: '手动补录一手来源条目进 Notion（不推送 Telegram）：填 preset 名，如 house-ccp-hearing-duv'
+        required: false
+        type: string
+        default: ''
+      notion_add_article_mode:
+        description: '明手动补录模式：probe（只读）/ dry-run（预演）/ apply（写入），默认 apply'
+        required: false
+        type: string
+        default: 'apply'
       probe_feed:
         description: '探测 RSS 源可达性：空格分隔的 URL 列表（配合 probe_only=true，只读）'
         required: false
@@ -188,6 +198,15 @@ jobs:
           NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
         run: python notion_fix_translation.py --mode "${{ github.event.inputs.notion_fix_translation }}"
+
+      # 手动补录「一手出处」条目（听证证词等历史上不会自己冒出来的条目）。
+      # 字段人工核对、POSTID 与抓取链路同规则，同一 POSTID 已存在会跳过。
+      - name: Add manual article to Notion
+        if: github.event.inputs.notion_add_article != ''
+        env:
+          NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+        run: python notion_add_article.py --preset "${{ github.event.inputs.notion_add_article }}" --mode "${{ github.event.inputs.notion_add_article_mode || 'apply' }}"
 
       # tags multi_select 选项被 LLM 自造词撑到 ~651KB，导致写入 400。
       # apply 会清理零引用选项并自动恢复页面标签值；执行前先 probe / dry-run。
