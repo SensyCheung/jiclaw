@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T13:20:22+00:00",
-  "count": 382,
+  "generated_at": "2026-12-27T14:25:30+00:00",
+  "count": 384,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -686,6 +686,47 @@
           "title_cn": "面对美国芯片限制，中国正权衡对稀土实施新的出口管制",
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-23T11:04:09.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "35d3bec2e5",
+      "dedup_key": "4a189852012d",
+      "source": "https://www.mining.com/commodity/rare-earth/feed/",
+      "url": "https://www.mining.com/web/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "title_cn": "消息人士称，面对美国芯片法案，中国正考虑扩大稀土出口限制",
+      "published_at": "2026-12-23T13:40:10.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-27T14:06:31",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "中国商务部",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "稀土",
+        "芯片制造设备"
+      ],
+      "occurred_at": "2026-12-23",
+      "sources": [
+        {
+          "post_id": "35d3bec2e5",
+          "url": "https://www.mining.com/web/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/",
+          "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+          "title_cn": "消息人士称，面对美国芯片法案，中国正考虑扩大稀土出口限制",
+          "source": "https://www.mining.com/commodity/rare-earth/feed/",
+          "published_at": "2026-12-23T13:40:10.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
@@ -2017,6 +2058,44 @@
       ],
       "primary_event_type": "export_control",
       "source_count": 2
+    },
+    {
+      "post_id": "b8121cacf1",
+      "dedup_key": "05042d76af19",
+      "source": "https://www.mining.com/commodity/rare-earth/feed/",
+      "url": "https://www.mining.com/brazil-court-rulings-divide-rare-earth-developers/",
+      "title": "Brazil court rulings divide rare earth developers",
+      "title_cn": "巴西法院裁决令稀土开发商遭遇截然不同的命运",
+      "published_at": "2026-12-21T21:53:00.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-27T14:08:27",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Meteoric Resources, Viridis Mining and Minerals",
+      "site": "米纳斯吉拉斯州",
+      "country_region": "巴西",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12-18",
+      "sources": [
+        {
+          "post_id": "b8121cacf1",
+          "url": "https://www.mining.com/brazil-court-rulings-divide-rare-earth-developers/",
+          "title": "Brazil court rulings divide rare earth developers",
+          "title_cn": "巴西法院裁决令稀土开发商遭遇截然不同的命运",
+          "source": "https://www.mining.com/commodity/rare-earth/feed/",
+          "published_at": "2026-12-21T21:53:00.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "63c3056610",
