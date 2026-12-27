@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T14:25:30+00:00",
+  "generated_at": "2026-12-27T14:37:02+00:00",
   "count": 384,
   "feed": {
     "max_age_days": 90,
@@ -6051,12 +6051,21 @@
           "source": "https://rsshub-demo.cautious-menu.workers.dev/bloomberg/authors/AW4Bhiwn1Ms/maggie-eastland/rss",
           "published_at": "2026-12-22T18:42:56.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "d746a4fa28",
+          "url": "https://agmetalminer.com/2026/12/10/germanium-price/",
+          "title": "Germanium Supply Chain Risk and What Metal Prices Reveal Before a Disruption Hits",
+          "title_cn": "锗供应链风险与价格波动在中断发生前的预示作用",
+          "source": "https://agmetalminer.com/feed/",
+          "published_at": "2026-12-10T05:59:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 4,
+      "source_count": 5,
       "primary_event_type": "export_control"
     },
     {
