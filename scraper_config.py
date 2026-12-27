@@ -279,4 +279,26 @@ SCRAPER_CONFIG = {
         "name": "美国众议院中国问题特别委员会",
         "url": "https://chinaselectcommittee.house.gov/media/press-releases",
     },
+    # ---- 稀土 / 关键矿产（与半导体出口管制互为制衡的政策线）----
+    "smm-rare": {
+        "name": "上海有色网·稀土",
+        # 上海有色网（SMM）稀土频道：稀土金属要闻 + 稀土快讯。
+        # 页面是 Next.js SSR，列表数据在 <script id="__NEXT_DATA__"> 的 JSON 里。
+        "url": "https://news.smm.cn/l/al/pid/30",
+        "live_url": "https://news.smm.cn/live/metal/30",
+    },
+    "ac-rei": {
+        "name": "中国稀土行业协会",
+        "url": "https://www.ac-rei.org.cn/",
+    },
+    "exportcontrol": {
+        "name": "中国出口管制信息网",
+        # 商务部产业安全与进出口管制局主办的出口管制官方平台
+        # （国内动态/国际动态/各方观点；稀土与芯片管制政策在此交集）。
+        "url": "https://exportcontrol.mofcom.gov.cn/",
+        # 列表接口的 title 字段中文会变成 '?'，只用来取 url ↔ 发布时间，
+        # 标题从首页静态 HTML 的 <a title> 拿。
+        "api_url": "https://exportcontrol.mofcom.gov.cn/edi_ecms_web_front/front/column/getColumnList",
+        "columns": [1, 2, 16],
+    },
 }

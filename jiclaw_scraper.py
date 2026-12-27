@@ -5,9 +5,10 @@ jiclaw_scraper.py - 无 RSS 网站的爬虫模块
 
 import re
 import os
+import json
 import time
 import hashlib
-from datetime import datetime
+from datetime import datetime, timezone
 from urllib.parse import urljoin
 
 import requests
@@ -3042,6 +3043,339 @@ def scrape_house_ccp(url: str, limit: int = 10) -> list[dict]:
         return []
 
 
+# ---------------------------------------------------------------------------
+# 稀土 / 关键矿产源（与半导体出口管制互为制衡的政策线）
+# ---------------------------------------------------------------------------
+
+
+def _fetch_html_lenient(url: str, headers: dict, timeout: int = 20) -> str:
+    """GET 一个静态页并返回 utf-8 文本。
+
+    本地网络经 MITM 代理时证书链校验可能失败（SSLV3 handshake failure），
+    verify=True 失败时用 verify=False 重试一次；GitHub Actions 直连只走第一次。
+    这几站响应头没声明 charset（或声明 ISO-8859-1），统一按 utf-8 解。
+    """
+    for verify in (True, False):
+        try:
+            resp = requests.get(url, headers=headers, timeout=timeout, verify=verify)
+        except Exception as e:
+            if verify:
+                continue
+            print(f"  请求失败：{type(e).__name__}: {str(e)[:100]} ({url})")
+            return ""
+        if resp.status_code != 200:
+            print(f"  请求失败，状态码：{resp.status_code} ({url})")
+            return ""
+        return resp.content.decode("utf-8", errors="replace")
+    return ""
+
+
+SMM_BASE = "https://news.smm.cn"
+
+
+def _smm_list(html: str, kind: str) -> list[dict]:
+    """从 SMM 页面的 __NEXT_DATA__ JSON 取条目列表。kind: news（要闻）/ live（快讯）。"""
+    m = re.search(
+        r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>',
+        html,
+        re.S,
+    )
+    if not m:
+        print("  SMM 页面缺少 __NEXT_DATA__")
+        return []
+    try:
+        props = json.loads(m.group(1))["props"]["pageProps"]
+        if kind == "live":
+            return props["liveListData"]["data"]["data"]["listList"] or []
+        return props["newsList"]["data"]["listList"] or []
+    except (ValueError, KeyError, TypeError) as e:
+        print(f"  SMM 列表解析失败：{type(e).__name__}: {e}")
+        return []
+
+
+def _smm_item(row: dict, kind: str) -> dict | None:
+    title = (row.get("title") or "").strip()
+    news_id = (row.get("newsId") or "").strip()
+    if not title or not news_id:
+        return None
+    if kind == "live":
+        link = f"{SMM_BASE}/live/detail/{news_id}"
+    else:
+        link = f"{SMM_BASE}/news/{news_id}"
+    date_str = (row.get("date") or "").strip()
+    # pubDate 是 Unix 秒（UTC），比只有日期的 date 精确；两者都没有才置 None。
+    ts = row.get("pubDate")
+    published_date = None
+    if ts:
+        published_date = datetime.fromtimestamp(ts, tz=timezone.utc).strftime(
+            "%Y-%m-%dT%H:%M:%S.000Z"
+        )
+    elif date_str:
+        published_date = normalize_date(date_str, "%Y-%m-%d")
+    return {
+        "title": title,
+        "link": link,
+        "summary": (row.get("profile") or "").strip()[:500] or title,
+        "published": date_str,
+        "published_date": published_date,
+        "_ts": ts or 0,
+    }
+
+
+def scrape_smm_rare(url: str, limit: int = 10) -> list[dict]:
+    """爬取上海有色网（SMM）稀土频道：稀土金属要闻 + 稀土快讯，按发布时间倒序合并。
+
+    - 要闻：news.smm.cn/l/al/pid/30（60 条/页，含政策转载、海外矿山项目、SMM 分析）；
+    - 快讯：news.smm.cn/live/metal/30（30 条/页，政策/事件短讯，更新更快）；
+    - 两个列表都是 Next.js SSR，数据在 <script id="__NEXT_DATA__"> 的 JSON 里，
+      两者条目互不重叠（实测），合并去重后取前 limit 条。
+    - **不要加进 TITLE_PRESCREEN_SITES**：稀土稿（出口管制/配额/海外矿山）大多不是
+      「半导体公司新闻」，会被标题预筛批量判成不相关。是否半导体由正文分类
+      category 决定（非半导体照样入库，只是 Telegram 走其他群组）。
+    """
+    cfg = SCRAPER_CONFIG.get("smm-rare", {})
+    live_url = cfg.get("live_url") or f"{SMM_BASE}/live/metal/30"
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+    }
+
+    raw_items = []
+    for page_url, kind in ((url, "news"), (live_url, "live")):
+        html = _fetch_html_lenient(page_url, headers)
+        if not html:
+            continue
+        rows = _smm_list(html, kind)
+        items = [it for it in (_smm_item(r, kind) for r in rows) if it]
+        print(f"  SMM {'快讯' if kind == 'live' else '要闻'}解析出 {len(items)} 条")
+        raw_items.extend(items)
+
+    raw_items.sort(key=lambda it: it.get("_ts") or 0, reverse=True)
+    results = []
+    seen = set()
+    seen_titles = set()
+    for it in raw_items:
+        title_key = re.sub(r"\s+", "", it["title"])
+        # 同一条消息常同时发快讯和要闻（title 相同、newsId 不同），按标题再去一次重，
+        # 保留 pubDate 更新的那条；否则 Notion 会以不同 URL 入库两条。
+        if it["link"] in seen or title_key in seen_titles:
+            continue
+        seen.add(it["link"])
+        seen_titles.add(title_key)
+        it.pop("_ts", None)
+        results.append(it)
+        if len(results) >= limit:
+            break
+
+    print(f"  解析出 {len(results)} 条稀土资讯")
+    return results
+
+
+ACREI_BASE = "https://www.ac-rei.org.cn"
+
+# 通知公告里大量是协会自己会议的「关于召开…」「关于举办…」会务通知，不是行业消息。
+_ACREI_MEETING_RE = re.compile(r"关于(?:召开|举办|组织开展)")
+# 「通知公告」也会转一些跟稀土无关的部委通知（如人形机器人标准体系、信用评价），
+# 只保留标题沾稀土/关键矿产/两用物项的。
+_ACREI_NOTICE_RE = re.compile(r"稀土|稀有|矿产|磁|两用物项|出口管制|镓|锗|锑|钨")
+
+
+def _parse_acrei_home(html: str) -> list[dict]:
+    """解析中国稀土行业协会首页的资讯板块。
+
+    首页表格顺序固定：
+      table.tab_news_table[0] 通知公告（含工信部等政策通知）
+      table.tab_news_table[1] 协会动态（协会自身走访/会议，不收）
+      table.card_news_table[0] 国内要闻
+      table.card_news_table[1] 国际资讯
+      table.card_news_table[2..] 市场分析/价格指数/政策法规等（不收）
+    每个条目是 <td onclick='view("<uuid>")' title="...">，同行的日期 td
+    class 含 time；文章页 URL 为 /article/<uuid>。
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    tables = soup.select("table.tab_news_table")[:1] + soup.select("table.card_news_table")[:2]
+    results = []
+    seen = set()
+    for ti, tbl in enumerate(tables):
+        for td in tbl.select("td[onclick^='view(']"):
+            m = re.search(r'view\("([0-9a-f-]+)"\)', td.get("onclick") or "")
+            if not m:
+                continue
+            title = (td.get("title") or td.get_text(" ", strip=True)).strip()
+            if not title or _ACREI_MEETING_RE.search(title):
+                continue
+            if ti == 0 and not _ACREI_NOTICE_RE.search(title):
+                continue
+            tr = td.find_parent("tr")
+            date_td = tr.select_one("td[class*='time']") if tr else None
+            date_str = date_td.get_text(strip=True) if date_td else ""
+            link = f"{ACREI_BASE}/article/{m.group(1)}"
+            if link in seen:
+                continue
+            seen.add(link)
+            results.append({
+                "title": title,
+                "link": link,
+                "summary": title,
+                "published": date_str,
+                "published_date": normalize_date(date_str, "%Y-%m-%d") if date_str else None,
+            })
+    return results
+
+
+def scrape_ac_rei(url: str, limit: int = 10) -> list[dict]:
+    """爬取中国稀土行业协会（ac-rei.org.cn）的通知公告/国内要闻/国际资讯。
+
+    - 工信部《稀土管理条例》配套通知、商务部公告转载最早出现在「通知公告」；
+      国内要闻/国际资讯覆盖矿山、配额、海外项目（巴西、马来西亚、法国储备等）。
+    - 列表与正文都是静态 HTML（无 WAF、无 RSS），文章页正文在 div.news_info。
+    - 不要加进 TITLE_PRESCREEN_SITES（理由同 SMM 稀土源）。
+    """
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+    }
+    html = _fetch_html_lenient(url, headers)
+    if not html:
+        return []
+    items = _parse_acrei_home(html)
+    items.sort(key=lambda it: it.get("published") or "", reverse=True)
+    # 同一篇稿被重复挂在不同日期（如「巴西愿同欧盟建立稀土等伙伴关系」两条），
+    # 按标题去重只留最新一条，避免 Notion 重复入库。
+    results = []
+    seen_titles = set()
+    for it in items:
+        title_key = re.sub(r"\s+", "", it["title"])
+        if title_key in seen_titles:
+            continue
+        seen_titles.add(title_key)
+        results.append(it)
+        if len(results) >= limit:
+            break
+    print(f"  解析出 {len(results)} 条稀土协会资讯")
+    return results
+
+
+EXPORT_CONTROL_BASE = "https://exportcontrol.mofcom.gov.cn"
+# 首页只取这三个栏目：国内动态（含商务部发言人答记者问）、国际动态、各方观点；
+# 常见问题/合规服务/政策法规等常设栏目不取（低频且多为制度文件）。
+_EXPORT_CONTROL_PREFIXES = ("/article/gndt/", "/article/gjdt/", "/article/zjsj/")
+
+
+def _export_control_dates(api_url: str, columns, headers: dict) -> dict:
+    """取出口管制信息网三个栏目的 url → 发布时间映射。
+
+    列表接口 getColumnList 的响应头声明 ISO-8859-1，且 title/content 的中文
+    已损坏成 '?'，只有 url 与 publishTimeStr 可用，所以标题改从首页静态 HTML 取。
+    """
+    date_map = {}
+    for column_id in columns or (1, 2, 16):
+        body = ""
+        for verify in (True, False):
+            try:
+                resp = requests.post(
+                    api_url,
+                    data={"pageNumber": 1, "columnID": column_id, "title": ""},
+                    headers=headers,
+                    timeout=20,
+                    verify=verify,
+                )
+            except Exception as e:
+                if verify:
+                    continue
+                print(f"  日期接口请求失败：{type(e).__name__}: {str(e)[:100]}")
+                continue
+            if resp.status_code != 200:
+                continue
+            body = resp.content.decode("utf-8", errors="replace")
+            break
+        if not body:
+            continue
+        try:
+            rows = json.loads(body)["pageInfo"]["rows"] or []
+        except (ValueError, KeyError, TypeError):
+            continue
+        for row in rows:
+            href = (row.get("url") or "").strip()
+            if href:
+                date_map[href] = (row.get("publishTimeStr") or "").strip()
+    return date_map
+
+
+def scrape_exportcontrol(url: str, limit: int = 10) -> list[dict]:
+    """爬取商务部「中国出口管制信息网」（exportcontrol.mofcom.gov.cn）。
+
+    - 商务部产业安全与进出口管制局主办，国内动态/国际动态/各方观点覆盖稀土与
+      半导体两用物项出口管制（如「美对量子、半导体领域相关物项实施出口管制」
+      「两用物项常见问题解答之四（稀土）」）。
+    - 首页 HTML 静态直出 <a title> 标题；日期只能从栏目接口 getColumnList 取，
+      接口拿不到日期（超出前 20 条）的老条目排在最后。
+    - 文章页正文在 div.u-art-box div.bd（fetch_site_specific_content 已加分支）。
+    - 不要加进 TITLE_PRESCREEN_SITES：这里的「国内动态」一半是发言人答记者问，
+      与半导体关系需要看正文（例如稀土管制答问），预筛容易误杀。
+    """
+    cfg = SCRAPER_CONFIG.get("exportcontrol", {})
+    api_url = (
+        cfg.get("api_url")
+        or f"{EXPORT_CONTROL_BASE}/edi_ecms_web_front/front/column/getColumnList"
+    )
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+    }
+    html = _fetch_html_lenient(url, headers)
+    if not html:
+        return []
+    date_map = _export_control_dates(api_url, cfg.get("columns"), headers)
+    soup = BeautifulSoup(html, "html.parser")
+
+    results = []
+    seen = set()
+    for a in soup.find_all("a", href=True):
+        href = (a.get("href") or "").strip()
+        if not href.startswith(_EXPORT_CONTROL_PREFIXES) or not href.endswith(".html"):
+            continue
+        if href in seen:
+            continue
+        title = (a.get("title") or a.get_text(" ", strip=True)).strip()
+        if not title:
+            continue
+        seen.add(href)
+        time_str = date_map.get(href, "")
+        published_date = None
+        if time_str:
+            published_date = (
+                normalize_date(time_str, "%Y-%m-%d %H:%M:%S")
+                or normalize_date(time_str[:10], "%Y-%m-%d")
+            )
+        results.append({
+            "title": title,
+            "link": urljoin(EXPORT_CONTROL_BASE + "/", href),
+            "summary": title,
+            "published": time_str,
+            "published_date": published_date,
+            "_sort": time_str,
+        })
+
+    results.sort(key=lambda it: it.get("_sort") or "", reverse=True)
+    for it in results:
+        it.pop("_sort", None)
+    print(f"  解析出 {len(results)} 条出口管制动态")
+    return results[:limit]
+
+
 # 爬虫函数映射表
 SCRAPER_FUNCTIONS = {
     "semi-insights": scrape_semi_insights,
@@ -3071,6 +3405,9 @@ SCRAPER_FUNCTIONS = {
     "deepseek": scrape_deepseek,
     "mofcom": scrape_mofcom,
     "house-ccp": scrape_house_ccp,
+    "smm-rare": scrape_smm_rare,
+    "ac-rei": scrape_ac_rei,
+    "exportcontrol": scrape_exportcontrol,
 }
 
 

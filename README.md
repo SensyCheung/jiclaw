@@ -653,6 +653,41 @@ on the CCP）的新闻稿，对华芯片/设备出口管制政策的一手发布
 - **没接的**：Semafor（12 月这轮的媒体起点）无 RSS、news sitemap 仅存 48 条，
   且 12-16 的配套文章写的是 AI 模型监管，DUV 那句只在播客音频里，抓网页也拿不到。
 
+## 稀土 / 关键矿产平台（scraper:smm-rare / ac-rei / exportcontrol）
+
+稀土管制与半导体管制相互制衡（中国以稀土/关键矿产反制，美国以设备与芯片限制施压）：
+稀土出口管制、中重稀土与 0.1% 域外规则、中美吉隆坡联合安排等，都会直接落到半导体材料
+与先进制程供应上。三个源分别覆盖「行业资讯平台 + 行业协会 + 官方出口管制平台」：
+
+| scraper | 源 | 抓取方式 | 覆盖内容 |
+|---|---|---|---|
+| `scraper:smm-rare` | 上海有色网·稀土 | Next.js `__NEXT_DATA__` JSON | 稀土要闻 60 条/页 + 稀土快讯 30 条/页，按 `pubDate` 倒序合并 |
+| `scraper:ac-rei` | 中国稀土行业协会 | 首页静态 HTML（`td[onclick^='view(']`） | 通知公告 / 国内要闻 / 国际资讯；剔除「关于召开/举办…」会务通知 |
+| `scraper:exportcontrol` | 中国出口管制信息网（商务部产业安全与进出口管制局） | 首页静态 HTML + 列表接口 `getColumnList` 补日期 | 国内动态 / 国际动态 / 各方观点（稀土、镓锗锑、芯片管制问答） |
+
+- **不加 `TITLE_PRESCREEN_SITES`**：稀土稿（配额、管制、海外矿山）大多不是「半导体公司新闻」，
+  标题预筛会批量判不相关。是否半导体交给正文分类 category（判 other 仍入库，只是 Telegram 走其他群组）。
+- **SMM 两个列表互不重叠**：`news.smm.cn/l/al/pid/30`（要闻）与 `news.smm.cn/live/metal/30`
+  （快讯）是两套稿子，合并去重后按 `pubDate` 倒序取前 limit；`pubDate` 是 Unix 秒（UTC），
+  比只有日期的 `date` 更精确（`published_date` 优先用它）。
+- **ac-rei 首页表格顺序**：`table.tab_news_table[0]`=通知公告、`[1]`=协会动态（不收）；
+  `table.card_news_table[0]`=国内要闻、`[1]`=国际资讯、`[2..]`=价格指数/政策法规等（不收）。
+  文章页 URL `/article/<uuid>`，正文在 `div.news_info`（部分通知只有 iframe 嵌的 PDF，正文会短）。
+- **exportcontrol 的坑**：首页静态 HTML 的 `<a title>` 才有标题；日期来自 POST
+  `/edi_ecms_web_front/front/column/getColumnList`（data: pageNumber/columnID/title）。
+  该接口响应头声明 `ISO-8859-1`，且 title/content 的中文已损坏成 `?`，**只能用 url 与
+  publishTimeStr**；文章页正文在 `div.u-art-box div.bd`，页面响应头 `text/html` 没带 charset，
+  `fetch_article_content` 已对 `exportcontrol.mofcom.gov.cn` 强制按 utf-8 解码。
+- **正文抽取**：`fetch_site_specific_content` 新增 SMM（`div.news-detail-main-article` /
+  `div[class*='newsLiveDetailContent']`）、ac-rei（`div.news_info`）、exportcontrol
+  （`div.u-art-box div.bd`；该分支必须放在 `mofcom.gov.cn` 分支之前，否则会被 `div#zoom` 分支漏掉）。
+- **站名映射**：`news.smm.cn`/`smm.cn` →「上海有色网」，`ac-rei.org.cn` →「中国稀土行业协会」，
+  `exportcontrol.mofcom.gov.cn` →「中国出口管制信息网」。
+- **标题预筛提示词**补了「关键矿产/稀土与芯片交叉」一档：其它开了预筛的源（house-ccp、thelec 等）
+  遇到稀土出口管制/镓锗锑管制稿时不会被误杀。
+- **没接的**：生意社 100ppi（每日报价为主、政策含量低）、USGS（405 反爬）、亚洲金属网（付费墙）、
+  中国稀土集团/北方稀土官网（公司新闻，非政策平台）。
+
 > RSSHub 的 feed 标题取自首篇文章的第一作者，合著稿件可能显示成别人
 > （Debby Wu 的 feed 曾显示 `Bloomberg - Molly Schuetz`）；条目本身正确，不影响入库。
 >

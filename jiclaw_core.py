@@ -238,6 +238,8 @@ _TITLE_PRESCREEN_PROMPT = """判断下面每个新闻标题是否与半导体/�
 - 半导体公司的财报、并购、产能、技术路线、供应链、人事变动
 - 半导体出口管制与产业政策：实体清单、对华芯片/设备限制、芯片走私与执法、
   CHIPS 法案/补贴、相关立法与国会听证（NVIDIA、ASML、DUV/EUV 等）
+- 关键矿产/稀土与芯片产业的交叉：稀土出口管制与配额、镓/锗/锑/钨等半导体材料管制、
+  商务部/工信部/自然资源部的稀土与关键矿产政策（与芯片管制相互制衡的议题）
 
 判为不相关：
 - 汽车整车、家电、消费电子整机（手机/笔记本/外设/显示器/扫地机/厨房电器）、游戏、娱乐、体育
@@ -730,9 +732,10 @@ def fetch_article_content(url: str) -> str:
         try:
             resp = requests.get(url, headers=headers, timeout=15)
             resp.raise_for_status()
-            # DeepSeek 页面没在响应头声明 charset，requests 按 ISO-8859-1 解，
-            # 中文正文全变乱码。这里显式按 utf-8 解（与其他源的 resp.text 等价）。
-            if "deepseek.com" in url:
+            # DeepSeek / 出口管制信息网的响应头没声明 charset，requests 按 ISO-8859-1 解，
+            # 中文正文全变乱码（出口管制信息网页面 HTML 是 utf-8，只是响应头 text/html 无 charset）。
+            # 这里显式按 utf-8 解（与其他源的 resp.text 等价）。
+            if "deepseek.com" in url or "exportcontrol.mofcom.gov.cn" in url:
                 html = resp.content.decode("utf-8", errors="replace")
             else:
                 html = resp.text
@@ -815,6 +818,36 @@ def fetch_site_specific_content(url: str, soup) -> str:
             node = soup.select_one("div.content")
         if not node:
             node = soup.select_one("article")
+        if node:
+            return node.get_text(separator="\n", strip=True)
+
+    # 商务部「中国出口管制信息网」文章：正文在 div.u-art-box div.bd（静态 HTML），
+    # 标题/来源/时间由页面内联脚本的 var title/publishTime 填进 #show_title 等，
+    # 是空标签；正文 div.bd 里还混着一段 <script>（fetch_article_content 已先剥离）。
+    # 必须放在下面 mofcom.gov.cn 分支之前，否则会被 div#zoom 分支漏掉。
+    if "exportcontrol.mofcom.gov.cn" in url:
+        node = soup.select_one("div.u-art-box div.bd")
+        if not node:
+            node = soup.select_one("div.u-art-box")
+        if node:
+            return node.get_text(separator="\n", strip=True)
+
+    # 上海有色网（SMM）稀土：要闻正文在 div.news-detail-main-article；
+    # 快讯详情页（/live/detail/<id>）正文在 class 含 newsLiveDetailContent 的 div。
+    # 两处 class 都带 css-modules hash 后缀，正文容器用稳定 class 优先、其余按子串匹配。
+    if "smm.cn" in url:
+        node = soup.select_one("div.news-detail-main-article")
+        if not node:
+            node = soup.select_one("div[class*='newsLiveDetailContent']")
+        if node:
+            return node.get_text(separator="\n", strip=True)
+
+    # 中国稀土行业协会文章：div.news_info 含标题/日期/来源/正文（div#news_details）。
+    # 有些通知正文是 iframe 嵌的 PDF（miit.gov.cn），get_text 拿不到，只留文字部分。
+    if "ac-rei.org.cn" in url:
+        node = soup.select_one("div.news_info")
+        if not node:
+            node = soup.select_one("div#news_details")
         if node:
             return node.get_text(separator="\n", strip=True)
 
@@ -2150,9 +2183,15 @@ def get_website_name(feed_url: str) -> str:
         # 中国商务部·安全与管制局：出口管制管控名单/反制措施一手发布源
         "aqygzj.mofcom.gov.cn": "中国商务部",
         "mofcom.gov.cn": "中国商务部",
+        # 商务部产业安全与进出口管制局主办的出口管制官方平台（稀土与芯片政策交集）
+        "exportcontrol.mofcom.gov.cn": "中国出口管制信息网",
         # 美国众议院中国问题特别委员会：对华出口管制听证/议案/调查报告一手发布源
         # （基辛格 2026-11-20 听证证词“restrict DUV sales to China”最早出处）
         "chinaselectcommittee.house.gov": "美国众议院中国问题特别委员会",
+        # 稀土 / 关键矿产平台（与半导体出口管制相互制衡的政策线）
+        "news.smm.cn": "上海有色网",
+        "smm.cn": "上海有色网",
+        "ac-rei.org.cn": "中国稀土行业协会",
     }
 
     # 自定义 RSSHub：域名本身没有辨识度，按路由前缀还原真实媒体名
