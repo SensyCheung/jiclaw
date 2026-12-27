@@ -21,6 +21,7 @@ import argparse
 import hashlib
 import os
 import sys
+import time
 
 from jiclaw_core import create_notion_page, get_website_name, normalize_tags, notion_page_exists
 
@@ -157,10 +158,14 @@ def main() -> int:
         article["source_url"],
     )
 
-    if notion_page_exists(token, db_id, post_id):
-        print(f"apply 成功：POSTID {post_id} 已写入 Notion")
-        return 0
-    print(f"apply 失败：POSTID {post_id} 写入后仍查不到")
+    # Notion 搜索索引有秒级延迟：刚创建的页面马上按 POSTID 过滤可能查不到，
+    # 轮询几次再判定，避免「写入成功却报失败」。
+    for attempt in range(5):
+        if notion_page_exists(token, db_id, post_id):
+            print(f"apply 成功：POSTID {post_id} 已写入 Notion")
+            return 0
+        time.sleep(2)
+    print(f"apply 结果待确认：POSTID {post_id} 已提交写入，但 10 秒内按 POSTID 仍未查到")
     return 1
 
 
