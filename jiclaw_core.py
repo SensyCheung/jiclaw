@@ -177,21 +177,28 @@ USE_RSS_SUMMARY_FEEDS = [
 ]
 
 
+# feedparser 默认 UA（UniversalFeedParser/... +urllib）会被部分站点按爬虫拦掉，
+# 需要在 FEED_POLICIES 里显式给 user_agent 的源共用这个浏览器 UA。
+_BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/122.0.0.0 Safari/537.36"
+)
+
 # 单个 feed 的特殊口径，按域名匹配（key 是 feed URL 里的一段）。
 # 只影响名单里的源，其他 feed 行为不变。
 FEED_POLICIES = {
     # MINING.COM 对 feedparser 默认 UA（Python-urllib 系）返回 403，解析出 0 条；
     # 换浏览器 UA 才给 RSS。只影响该域名的两条 feed。
     "mining.com": {
-        "user_agent": (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-            "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/122.0.0.0 Safari/537.36"
-        ),
+        "user_agent": _BROWSER_UA,
     },
-    # Rare Earth Exchanges 的稿子可长到一两万字，超长正文容易把摘要模型输出顶断
-    # （实测有一篇返回里找不到 JSON），按 SemiAnalysis 同款做法截断后再送模型。
+    # Rare Earth Exchanges：主站 feed 能直连，但 /news/feed/ 用 feedparser 默认 UA
+    # 解析成 0 条（XML 报 invalid token，疑似被按 UA 拦）；统一走浏览器 UA。
+    # 稿子可长到一两万字，超长正文容易把摘要模型输出顶断（实测最长一篇返回找不到 JSON），
+    # 按 SemiAnalysis 同款做法截断后再送模型。
     "rareearthexchanges.com": {
+        "user_agent": _BROWSER_UA,
         "content_max_chars": 12000,
     },
     # SemiAnalysis 的 Substack feed 一次给 20 篇、跨度约 7 周，且长文正文可达 9 万字符。

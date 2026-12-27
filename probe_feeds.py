@@ -28,14 +28,16 @@ _AUTHOR_LINK_RE = re.compile(r"/authors/([A-Za-z0-9_-]+)/([a-z0-9-]+)")
 def probe(url: str, timeout: int = 45, use_feedparser: bool = False) -> bool:
     """返回该 URL 是否给出了至少一条有效条目。
 
-    use_feedparser=True 时走 feedparser.parse(url)，与 jiclaw_core 的真实抓取路径
-    完全一致（urllib + socket 默认超时），用来验证慢源在生产代码里也能等到响应。
+    use_feedparser=True 时直接调 jiclaw_core._parse_feed（生产同一条抓取路径：
+    feedparser + FEED_POLICIES 里的 UA 口径 + 180 秒超时），用来验证慢源或需要
+    特定 UA 的源在生产代码里也能抓到。
     """
     print(f"\n=== {url} ===" + (" [feedparser 真实路径]" if use_feedparser else ""), flush=True)
     if use_feedparser:
         socket.setdefaulttimeout(timeout)
         try:
-            feed = feedparser.parse(url)
+            from jiclaw_core import _parse_feed
+            feed = _parse_feed(url)
         except Exception as exc:
             print(f"  feedparser 请求失败: {type(exc).__name__}: {str(exc)[:200]}")
             return False
