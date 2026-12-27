@@ -95,6 +95,8 @@ TERM_GLOSSARY = (
     ("Sindlhauser Materials", "辛德豪瑟材料（勿音译成「辛德豪泽」等）"),
     # --- 出口管制物项：金属镓（gallium）易被抽成金属钽，锚定中英文 ---
     ("金属镓", "Gallium（镓，勿误作金属钽）"),
+    # --- 人物译名：中文媒体把 Gelsinger 写作「基辛格」，勿与被误写成前国务卿 Kissinger ---
+    ("Gelsinger", "帕特·基辛格（Pat Gelsinger，英特尔前 CEO、Playground Global 合伙人）"),
     # --- 保留原文不译（缩写/代号，硬译反而看不懂）---
     ("CoWoS", "CoWoS（不译）"),
     ("SoIC", "SoIC（不译）"),
@@ -223,6 +225,9 @@ TITLE_PRESCREEN_SITES = frozenset({
     "monoist",   # MONOist 制造业综合：食品机械/化学设备/汽车产线混在半导体里
     "thelec",    # The Elec 新全文章 feed：只剩 전체기사，半导体只占约 1/5，
                  # 其余是电池/国防/游戏/家电，须按标题预判筛掉非半导体
+    # 美国众议院中国问题特别委员会：新闻稿一半是芯片/出口管制（NVIDIA、MATCH Act、
+    # 走私起诉），另一半是纯政治议题（新疆、黎智英、台湾），必须按标题预判筛掉
+    "美国众议院中国问题特别委员会",
 })
 
 _TITLE_PRESCREEN_PROMPT = """判断下面每个新闻标题是否与半导体/芯片产业直接相关。
@@ -231,6 +236,8 @@ _TITLE_PRESCREEN_PROMPT = """判断下面每个新闻标题是否与半导体/�
 - 芯片/集成电路产业本身：IC 设计、晶圆制造与代工、半导体设备与材料、存储（DRAM/NAND/HBM）、
   先进封装与测试、EDA/IP、光刻、功率/模拟/射频芯片、传感器芯片、光通讯器件
 - 半导体公司的财报、并购、产能、技术路线、供应链、人事变动
+- 半导体出口管制与产业政策：实体清单、对华芯片/设备限制、芯片走私与执法、
+  CHIPS 法案/补贴、相关立法与国会听证（NVIDIA、ASML、DUV/EUV 等）
 
 判为不相关：
 - 汽车整车、家电、消费电子整机（手机/笔记本/外设/显示器/扫地机/厨房电器）、游戏、娱乐、体育
@@ -2143,6 +2150,9 @@ def get_website_name(feed_url: str) -> str:
         # 中国商务部·安全与管制局：出口管制管控名单/反制措施一手发布源
         "aqygzj.mofcom.gov.cn": "中国商务部",
         "mofcom.gov.cn": "中国商务部",
+        # 美国众议院中国问题特别委员会：对华出口管制听证/议案/调查报告一手发布源
+        # （基辛格 2026-11-20 听证证词“restrict DUV sales to China”最早出处）
+        "chinaselectcommittee.house.gov": "美国众议院中国问题特别委员会",
     }
 
     # 自定义 RSSHub：域名本身没有辨识度，按路由前缀还原真实媒体名

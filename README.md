@@ -630,6 +630,29 @@ MiniMax 发新模型、发技术报告的一手信源。`www.minimax.io/blog` �
 - **站名映射**：`get_website_name()` 把 `mofcom.gov.cn` 归到「中国商务部」。
 - **译名**：`TERM_GLOSSARY` 收了「辛德豪瑟材料 ↔ Sindlhauser Materials」，防止音译走样。
 
+## 美国众议院中国问题特别委员会新闻稿（scraper:house-ccp）
+
+`chinaselectcommittee.house.gov`——美国众议院「中国问题特别委员会」（Select Committee
+on the CCP）的新闻稿，对华芯片/设备出口管制政策的一手发布源。
+
+- **为什么加**：2026-11-20 听证会《Outproducing the CCP: Restoring American
+  Manufacturing》上，前英特尔 CEO 基辛格（Pat Gelsinger）的书面证词
+  “We must move swiftly to end DUV machine sales to China” 最早公开出处就在这里
+  （证词 PDF 在 `docs.house.gov`，听证页 `/Committee/Calendar/ByEvent.aspx?EventID=119593`）；
+  12 月 Semafor《Future Proof》播客（12-16）重提后中文媒体才铺开（爱集微 12-26、芯智讯 12-27）。
+  委员会官网的听证通知/开幕词是 HTML，但 DUV 那句只印在证词 PDF 里，新闻稿列表是最早能稳定抓的入口。
+- **无 WAF、静态 HTML（Drupal）**：列表页 `div.views-row`，标题 `div.h3 a`，日期
+  `div.col-auto`（`December 23, 2026` → `%B %d, %Y`），导语 `div.evo-press-release__body`；
+  正文页交给通用 `fetch_article_content`（实测抽到约 2KB 完整稿）。翻页为 `?page=N`。
+- **只收 `/media/press-releases/`**：同一份报告/调查会在 `/media/reports/`、
+  `/media/investigations/` 再挂一份（标题相同、URL 不同），不过滤就会入库两条。
+- **必须做标题预筛**：新闻稿约一半是纯政治议题（新疆、黎智英、台湾、圣诞致辞），
+  站名已加入 `TITLE_PRESCREEN_SITES`；预筛提示词同时补了「出口管制/实体清单/法案/走私执法」一档，
+  否则《House Passes … Export Control Legislation》这类标题会被判成不相关。
+- **站名映射**：`get_website_name()` →「美国众议院中国问题特别委员会」。
+- **没接的**：Semafor（12 月这轮的媒体起点）无 RSS、news sitemap 仅存 48 条，
+  且 12-16 的配套文章写的是 AI 模型监管，DUV 那句只在播客音频里，抓网页也拿不到。
+
 > RSSHub 的 feed 标题取自首篇文章的第一作者，合著稿件可能显示成别人
 > （Debby Wu 的 feed 曾显示 `Bloomberg - Molly Schuetz`）；条目本身正确，不影响入库。
 >

@@ -275,4 +275,8 @@ SCRAPER_CONFIG = {
         ],
         "date_format": "%Y-%m-%d",  # 日期格式：2026-12-14
     },
+    "house-ccp": {
+        "name": "美国众议院中国问题特别委员会",
+        "url": "https://chinaselectcommittee.house.gov/media/press-releases",
+    },
 }

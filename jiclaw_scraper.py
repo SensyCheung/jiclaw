@@ -2964,6 +2964,84 @@ def scrape_mofcom(url: str, limit: int = 10) -> list[dict]:
     return merged[:limit]
 
 
+HOUSE_CCP_BASE = "https://chinaselectcommittee.house.gov"
+
+
+def _parse_house_ccp_html(html: str, limit: int = 10) -> list[dict]:
+    """解析美国众议院中国问题特别委员会新闻稿列表页（Drupal views）。"""
+    soup = BeautifulSoup(html, "html.parser")
+    results = []
+    for row in soup.select("div.views-row"):
+        link_tag = row.select_one("div.h3 a")
+        if not link_tag:
+            continue
+        href = (link_tag.get("href") or "").strip()
+        # 只收 /media/press-releases/ 的稿件：同一份报告/调查会在
+        # /media/reports/、/media/investigations/ 再挂一份，标题相同、URL 不同，
+        # 不过滤会入库两条。
+        if "/media/press-releases/" not in href:
+            continue
+        title = link_tag.get_text(strip=True)
+        date_tag = row.select_one("div.col-auto")
+        date_str = date_tag.get_text(strip=True) if date_tag else ""
+        summary_tag = row.select_one("div.evo-press-release__body")
+        summary = summary_tag.get_text(" ", strip=True) if summary_tag else ""
+        if not title or not href:
+            continue
+        results.append(
+            {
+                "title": title,
+                "link": urljoin(HOUSE_CCP_BASE, href),
+                "summary": summary[:500],
+                "published": date_str,
+                "published_date": normalize_date(date_str, "%B %d, %Y"),
+            }
+        )
+        if len(results) >= limit:
+            break
+    return results
+
+
+def scrape_house_ccp(url: str, limit: int = 10) -> list[dict]:
+    """
+    爬取美国众议院「中国问题特别委员会」（Select Committee on China）官网新闻稿。
+
+    2026-11-20 基辛格（Pat Gelsinger）在「Outproducing the CCP: Restoring American
+    Manufacturing」听证会书面证词 “We must move swiftly to end DUV machine sales to
+    China” 的最早公开出处（证词 PDF 在 docs.house.gov）；12 月 Semafor 播客重提、
+    中文媒体跟进报道，源头都是这场听证。
+
+    站点是 Drupal 静态 HTML，无 WAF；列表页每页 20 条、按时间倒序（翻页 ?page=N），
+    日期在 div.col-auto（如 December 23, 2026），正文页 fetch_article_content 可直接抽。
+    """
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+    }
+    try:
+        response = requests.get(
+            url,
+            headers=headers,
+            timeout=20,
+            proxies={"http": None, "https": None},
+        )
+        response.encoding = "utf-8"
+        if response.status_code != 200:
+            print(f"  众议院中国问题特别委员会请求失败，状态码：{response.status_code}")
+            return []
+        results = _parse_house_ccp_html(response.text, limit)
+        print(f"  解析出 {len(results)} 条新闻稿")
+        return results
+    except Exception as e:
+        print(f"爬取众议院中国问题特别委员会失败：{e}")
+        return []
+
+
 # 爬虫函数映射表
 SCRAPER_FUNCTIONS = {
     "semi-insights": scrape_semi_insights,
@@ -2992,6 +3070,7 @@ SCRAPER_FUNCTIONS = {
     "qwen": scrape_qwen,
     "deepseek": scrape_deepseek,
     "mofcom": scrape_mofcom,
+    "house-ccp": scrape_house_ccp,
 }
 
 
