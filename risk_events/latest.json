@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T04:20:21+00:00",
-  "count": 380,
+  "generated_at": "2026-12-27T06:56:51+00:00",
+  "count": 381,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -1178,6 +1178,64 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "fa75649f30",
+      "dedup_key": "62f5779a7823",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
+      "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+      "title_cn": "众议院将人工智能出口管制法案送交特朗普总统签署",
+      "published_at": "2026-12-21T22:40:48.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-21T23:13:37",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.9,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-21",
+      "sources": [
+        {
+          "post_id": "fa75649f30",
+          "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
+          "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+          "title_cn": "众议院将人工智能出口管制法案送交特朗普总统签署",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-21T22:40:48.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "06e00c6338",
+          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+          "title": "Chip stocks fall on US export curbs",
+          "title_cn": "芯片股因美国出口管制下跌",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-22T10:43:09.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "b6dba0860d",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+          "title": "House Passes Moolenaar-Backed Export Control Legislation",
+          "title_cn": "众议院通过了由 Moolenaar 支持的出口管制立法",
+          "source": "house-ccp",
+          "published_at": "2026-12-21T06:56:40.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 3,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "88b380c514",
       "dedup_key": "60e19143d087",
       "source": "aijiwei",
@@ -1285,19 +1343,19 @@
       "primary_event_type": "export_control"
     },
     {
-      "post_id": "fa75649f30",
-      "dedup_key": "62f5779a7823",
-      "source": "https://www.theinformation.com/feed",
-      "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
-      "title": "House Sends AI Export Control Bill to President Trump’s Desk",
-      "title_cn": "众议院将人工智能出口管制法案送交特朗普总统签署",
-      "published_at": "2026-12-21T22:40:48.000Z",
+      "post_id": "f287244dca",
+      "dedup_key": "03c990c0f291",
+      "source": "house-ccp",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairman-moolenaar-s-floor-remarks-on-the-export-control-legislation-debated-today",
+      "title": "Chairman Moolenaar’s Floor Remarks on the Export Control Legislation Debated Today",
+      "title_cn": "穆勒纳尔主席在关于今日辩论的出口管制立法上的发言",
+      "published_at": "2026-12-21T06:56:40.000Z",
       "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-21T23:13:37",
+      "ingested_at": "2026-12-27T06:56:48",
       "is_risk_event": true,
       "event_type": "export_control",
       "hazard_class": "regulatory",
-      "entity": null,
+      "entity": "美国众议院中国问题特别委员会",
       "site": "美国",
       "country_region": "美国",
       "lat": null,
@@ -1309,28 +1367,19 @@
       "occurred_at": "2026-12-21",
       "sources": [
         {
-          "post_id": "fa75649f30",
-          "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
-          "title": "House Sends AI Export Control Bill to President Trump’s Desk",
-          "title_cn": "众议院将人工智能出口管制法案送交特朗普总统签署",
-          "source": "https://www.theinformation.com/feed",
-          "published_at": "2026-12-21T22:40:48.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        },
-        {
-          "post_id": "06e00c6338",
-          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-          "title": "Chip stocks fall on US export curbs",
-          "title_cn": "芯片股因美国出口管制下跌",
-          "source": "https://www.ft.com/semiconductors?format=rss",
-          "published_at": "2026-12-22T10:43:09.000Z",
+          "post_id": "f287244dca",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairman-moolenaar-s-floor-remarks-on-the-export-control-legislation-debated-today",
+          "title": "Chairman Moolenaar’s Floor Remarks on the Export Control Legislation Debated Today",
+          "title_cn": "穆勒纳尔主席在关于今日辩论的出口管制立法上的发言",
+          "source": "house-ccp",
+          "published_at": "2026-12-21T06:56:40.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 1,
       "primary_event_type": "export_control"
     },
     {
