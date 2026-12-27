@@ -189,6 +189,11 @@ FEED_POLICIES = {
             "Chrome/122.0.0.0 Safari/537.36"
         ),
     },
+    # Rare Earth Exchanges 的稿子可长到一两万字，超长正文容易把摘要模型输出顶断
+    # （实测有一篇返回里找不到 JSON），按 SemiAnalysis 同款做法截断后再送模型。
+    "rareearthexchanges.com": {
+        "content_max_chars": 12000,
+    },
     # SemiAnalysis 的 Substack feed 一次给 20 篇、跨度约 7 周，且长文正文可达 9 万字符。
     # 首次接入若照单全收，会一次性把两个月旧闻灌进 Notion/Telegram；
     # 免费档模型也没必要读整篇 benchmark 长文。该站更新节奏约 2 篇/周，7 天窗口足够。

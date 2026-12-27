@@ -696,7 +696,7 @@ on the CCP）的新闻稿，对华芯片/设备出口管制政策的一手发布
 |---|---|---|---|
 | `mining.com/commodity/rare-earth/feed/` | MINING.COM · Rare Earth | 稀土项目、价格、出口管制、海外供应链 | 无 |
 | `mining.com/category/critical-minerals/feed/` | MINING.COM · Critical Minerals | 关键矿产政策/融资（镓锗、石墨、锂等） | 无 |
-| `rareearthexchanges.com/feed/` | Rare Earth Exchanges | 美国稀土供应链垂直媒体，日更，常有芯片/磁材政策稿 | 无 |
+| `rareearthexchanges.com/news/feed/` | Rare Earth Exchanges · News | 美国稀土供应链垂直媒体，日更，常有芯片/磁材政策稿 | `content_max_chars: 12000` |
 | `agmetalminer.com/feed/` | MetalMiner | 金属供应链与价格分析 | `include_keywords` 过滤 |
 | `ec.europa.eu/commission/presscorner/api/rss?language=en&pagesize=30` | 欧盟委员会新闻稿 | 关键原材料法案、战略项目、出口管制 | `include_keywords` 过滤，`pagesize=30` 拉长窗口 |
 
@@ -709,6 +709,10 @@ on the CCP）的新闻稿，对华芯片/设备出口管制政策的一手发布
 - **mining.com**：两条 feed 有重叠，靠 POSTID 去重；rare-earth feed 偶尔混入 tag 串台的铜/锂稿
   （「Chile copper」「spodumene price」），与 SMM 一样属可接受噪音。正文走通用 `extract_main_content`，
   实测能抽到 2,000–5,700 字符。
+- **Rare Earth Exchanges 用 `/news/feed/` 而不是主 `/feed/`**：主 feed 按修改时间排，最新 10 条
+  大多是「Metal Melting Points Chart」「Rocket Launch Pad Guide」这类常青科普页，会反复刷屏；
+  新闻稿在 `/news/feed/`（当天更新，如「Japan's $2.3 Billion Deep-Sea Rare Earth Gamble」）。
+  长文按 1.2 万字符截断，避免摘要模型输出被顶断（实测最长一篇返回找不到 JSON）。
 - **欧盟新闻稿**：每天几十条全领域发布，用 `include_keywords` 只留 rare earth / critical raw material /
   关键矿产元素等；正文抽取失败时自动退回 RSS 摘要（摘要只含导语一两句，仍可用于总结）。
 - **没接的**：Fastmarkets / Argus / Benchmark / S&P Global（付费墙或无可用 RSS）、
