@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T19:16:36+00:00",
-  "count": 384,
+  "generated_at": "2026-12-27T21:21:52+00:00",
+  "count": 385,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -279,6 +279,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "20641d89fd",
+      "dedup_key": "4561ea2330c5",
+      "source": "https://www.theinformation.com/feed",
+      "url": "https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable",
+      "title": "White House Warns Chip Bill Makes Chinese Attack on Taiwan ‘Inevitable’",
+      "title_cn": "白宫警告称《芯片法案》使中国对台湾的攻击变得“不可避免”",
+      "published_at": "2026-12-27T20:42:35.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-27T21:08:53",
+      "is_risk_event": true,
+      "event_type": "geopolitical",
+      "hazard_class": "other",
+      "entity": null,
+      "site": "中国台湾",
+      "country_region": "中国台湾",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-27",
+      "sources": [
+        {
+          "post_id": "20641d89fd",
+          "url": "https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable",
+          "title": "White House Warns Chip Bill Makes Chinese Attack on Taiwan ‘Inevitable’",
+          "title_cn": "白宫警告称《芯片法案》使中国对台湾的攻击变得“不可避免”",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-27T20:42:35.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "geopolitical"
+      ],
+      "source_count": 1,
+      "primary_event_type": "geopolitical"
     },
     {
       "post_id": "54b5490e5e",
