@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T00:20:11+00:00",
+  "generated_at": "2026-12-28T01:22:09+00:00",
   "count": 388,
   "feed": {
     "max_age_days": 90,
@@ -310,12 +310,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-27T23:18:38.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "e843ac425c",
+          "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+          "title": "Trump says China export controls bill will become law without his signature",
+          "title_cn": "特朗普称中国出口管制法案将绕过其签字成为法律",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-27T23:35:41.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
