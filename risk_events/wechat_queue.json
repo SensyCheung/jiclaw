@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-28T15:10:00+00:00",
+  "generated_at": "2026-12-28T16:13:51+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,42 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/",
-      "title": "Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell’s Prosumer Laptop",
-      "image_count": 9,
-      "site": "servethehome.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-09T19:08:14+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicdesign.com/blogs/engineering-life/article/55423997/electronic-design-gift-guide-2026-the-things-i-use",
-      "title": "Gift Guide 2026: The Things I Use",
-      "image_count": 12,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-09T19:08:49+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
-      "title": "ASML warns of ‘unintended consequences’ if US passes tighter export controls — Dutch officials vow ‘whatever it takes’ to kill US-proposed DUV and servicing bans",
-      "image_count": 3,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-09T22:08:44+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/technologies/eda/thermal-management/article/55424249/adeia-11-myths-about-direct-to-chip-cooling",
       "title": "11 Myths About Direct-to-Chip Cooling",
@@ -3666,6 +3630,42 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-28T15:10:00+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/resources/11-myths-about/media-gallery/55390141/electronic-design-121-myths-volume-2",
+      "title": "121 Separate 11 Myths Articles in One  (Best of 2026)",
+      "image_count": 5,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-28T16:13:01+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review",
+      "title": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced",
+      "image_count": 45,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-28T16:13:26+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data",
+      "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash — company throws in bonus 1TB FireCuda 530R, though original data is gone for good",
+      "image_count": 4,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-28T16:13:51+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
