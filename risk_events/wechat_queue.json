@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-28T14:15:18+00:00",
+  "generated_at": "2026-12-28T15:10:00+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/elektra-after-party-in-picture-form-gallery-2026-12/",
-      "title": "Elektra After-Party in picture form – Gallery",
-      "image_count": 19,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-09T17:10:55+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicsweekly.com/news/elektra-reception-in-picture-form-gallery-2026-12/",
-      "title": "Elektra Reception in picture form – Gallery",
-      "image_count": 33,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-09T17:11:00+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/",
       "title": "Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell’s Prosumer Laptop",
@@ -3666,6 +3642,30 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-28T14:15:18+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
+      "title": "Where Tourists Matter",
+      "image_count": 12,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-28T15:08:51+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
+      "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump",
+      "image_count": 4,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-28T15:10:00+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
