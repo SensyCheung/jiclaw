@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T19:22:30+00:00",
-  "count": 401,
+  "generated_at": "2026-12-28T22:18:31+00:00",
+  "count": 402,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -15046,6 +15046,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "a67e254821",
+      "dedup_key": "f273146bdc6c",
+      "source": "https://www.mining.com/category/critical-minerals/feed/",
+      "url": "https://www.mining.com/web/factbox-key-mineral-exports-from-cuba/",
+      "title": "FACTBOX: Key mineral exports from Cuba",
+      "title_cn": "事实核查：古巴的关键矿产出口",
+      "published_at": "2026-12-28T21:28:32.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T22:14:06",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Sherritt International",
+      "site": "莫阿",
+      "country_region": "古巴",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [
+        "Nickel",
+        "Cobalt"
+      ],
+      "occurred_at": "2026-09",
+      "sources": [
+        {
+          "post_id": "a67e254821",
+          "url": "https://www.mining.com/web/factbox-key-mineral-exports-from-cuba/",
+          "title": "FACTBOX: Key mineral exports from Cuba",
+          "title_cn": "事实核查：古巴的关键矿产出口",
+          "source": "https://www.mining.com/category/critical-minerals/feed/",
+          "published_at": "2026-12-28T21:28:32.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "97a7b8e55c",
