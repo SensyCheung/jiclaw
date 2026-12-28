@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T11:28:28+00:00",
-  "count": 393,
+  "generated_at": "2026-12-28T13:24:00+00:00",
+  "count": 395,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -366,16 +366,16 @@
       "post_id": "22805becd7",
       "dedup_key": "1b86c3d1f323",
       "source": "https://www.ft.com/semiconductors?format=rss",
-      "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+      "url": "https://www.icsmart.cn/145790/",
       "title": "Singapore charges Megaspeed over Nvidia chip transfers",
-      "title_cn": "新加坡指控 Megaspeed 非法转让 NVIDIA 芯片",
+      "title_cn": "新加坡正式起诉Megaspeed，涉及576台英伟达服务器",
       "published_at": "2026-12-28T05:54:20.000Z",
       "llm": "gemini:gemini-3.1-flash-lite",
       "ingested_at": "2026-12-28T06:14:12",
       "is_risk_event": true,
       "event_type": "export_control",
       "hazard_class": "regulatory",
-      "entity": "Megaspeed, NVIDIA",
+      "entity": "Megaspeed International, Aperia International, Aperia Cloud Services (II), Superphi",
       "site": "新加坡",
       "country_region": "新加坡",
       "lat": 1.3521,
@@ -403,12 +403,22 @@
           "source": "https://www.theinformation.com/feed",
           "published_at": "2026-12-28T08:07:24.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "80cf0c51ea",
+          "url": "https://www.icsmart.cn/145790/",
+          "title": "新加坡正式起诉Megaspeed，涉及576台英伟达服务器",
+          "title_cn": "新加坡正式起诉Megaspeed，涉及576台英伟达服务器",
+          "source": "icsmart",
+          "published_at": "2026-12-28T10:30:47.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
-        "export_control"
+        "export_control",
+        "litigation"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
@@ -8626,6 +8636,44 @@
       "primary_event_type": "earnings"
     },
     {
+      "post_id": "e2687db3e4",
+      "dedup_key": "0469432b4761",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases",
+      "title": "Taiwan pulls 47 rooftop satellite antennas over China missile fears — stations were within 20 kilometers of about 70 military bases",
+      "title_cn": "中国台湾地区拆除47台屋顶卫星天线，忧心成为中国导弹精准打击的辅助工具",
+      "published_at": "2026-12-28T12:32:42.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T13:12:23",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "GEODNET",
+      "site": "中国台湾",
+      "country_region": "中国台湾",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "e2687db3e4",
+          "url": "https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases",
+          "title": "Taiwan pulls 47 rooftop satellite antennas over China missile fears — stations were within 20 kilometers of about 70 military bases",
+          "title_cn": "中国台湾地区拆除47台屋顶卫星天线，忧心成为中国导弹精准打击的辅助工具",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-28T12:32:42.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "9dc81252a4",
       "dedup_key": "6500180efe82",
       "source": "https://www.tomshardware.com/feeds.xml",
@@ -14111,6 +14159,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "78fd6b6e40",
+      "dedup_key": "4fb150b20d16",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects",
+      "title": "US data center permits jumped 83% to 2,080 in 2026, tracker says — nearly half were in Virginia, where the busiest county has paused votes on new projects",
+      "title_cn": "研究显示，2026 年美国数据中心许可数量激增 83% 至 2,080 个——近半数位于弗吉尼亚州，该州最繁忙的县已暂停对新项目的审批",
+      "published_at": "2026-12-28T12:24:33.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T13:12:31",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "regulatory",
+      "entity": "劳登县(Loudoun County)",
+      "site": "劳登县",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-11",
+      "sources": [
+        {
+          "post_id": "78fd6b6e40",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects",
+          "title": "US data center permits jumped 83% to 2,080 in 2026, tracker says — nearly half were in Virginia, where the busiest county has paused votes on new projects",
+          "title_cn": "研究显示，2026 年美国数据中心许可数量激增 83% 至 2,080 个——近半数位于弗吉尼亚州，该州最繁忙的县已暂停对新项目的审批",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-28T12:24:33.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "07ef26681f",
