@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T06:26:31+00:00",
-  "count": 391,
+  "generated_at": "2026-12-28T07:19:46+00:00",
+  "count": 392,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -279,6 +279,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "e8944a27f4",
+      "dedup_key": "e8e42c5851aa",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+      "title": "Trump says he won’t sign tech export bill but it will become law",
+      "title_cn": "特朗普称其不会签署科技出口法案，但该法案仍将成为法律",
+      "published_at": "2026-12-28T06:15:50.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T07:10:28",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.9,
+      "affected_products": [
+        "成熟制程",
+        "先进芯片"
+      ],
+      "occurred_at": "2026-12-28",
+      "sources": [
+        {
+          "post_id": "e8944a27f4",
+          "url": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+          "title": "Trump says he won’t sign tech export bill but it will become law",
+          "title_cn": "特朗普称其不会签署科技出口法案，但该法案仍将成为法律",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-28T06:15:50.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "1b0b9af762",
