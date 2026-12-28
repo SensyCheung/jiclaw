@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T05:22:48+00:00",
-  "count": 390,
+  "generated_at": "2026-12-28T06:26:31+00:00",
+  "count": 391,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -322,6 +322,46 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "22805becd7",
+      "dedup_key": "1b86c3d1f323",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+      "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+      "title_cn": "新加坡指控 Megaspeed 非法转让 NVIDIA 芯片",
+      "published_at": "2026-12-28T05:54:20.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T06:14:12",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "Megaspeed, NVIDIA",
+      "site": "新加坡",
+      "country_region": "新加坡",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-12-28",
+      "sources": [
+        {
+          "post_id": "22805becd7",
+          "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+          "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+          "title_cn": "新加坡指控 Megaspeed 非法转让 NVIDIA 芯片",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-28T05:54:20.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "1feb89e174",
       "dedup_key": "849ca940bb0a",
       "source": "aijiwei",
@@ -340,7 +380,9 @@
       "lat": null,
       "lon": null,
       "severity": 0.8,
-      "affected_products": [],
+      "affected_products": [
+        "AI chip"
+      ],
       "occurred_at": "2026-12-27",
       "sources": [
         {
@@ -360,12 +402,21 @@
           "source": "https://www.ft.com/semiconductors?format=rss",
           "published_at": "2026-12-27T23:35:41.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "812637d376",
+          "url": "https://laoyaoba.com/n/1162082",
+          "title": "产业观察：特朗普为什么表示将拒签芯片出口管制法案？",
+          "title_cn": "产业观察：特朗普为什么表示将拒签芯片出口管制法案？",
+          "source": "aijiwei",
+          "published_at": "2026-12-28T06:15:33.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
