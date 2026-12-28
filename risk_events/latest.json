@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T13:24:00+00:00",
-  "count": 395,
+  "generated_at": "2026-12-28T14:27:09+00:00",
+  "count": 396,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7909,6 +7909,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "3844db188f",
+      "dedup_key": "4c2b52723180",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+      "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+      "title_cn": "前英伟达客户 Megaspeed 因涉嫌 1.62 亿美元 AI 服务器非法转移在新加坡被起诉",
+      "published_at": "2026-12-28T13:28:14.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T14:15:16",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Megaspeed, Aperia International, Aperia Cloud Services",
+      "site": "新加坡",
+      "country_region": "新加坡",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "3844db188f",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+          "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+          "title_cn": "前英伟达客户 Megaspeed 因涉嫌 1.62 亿美元 AI 服务器非法转移在新加坡被起诉",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-28T13:28:14.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "b6a88aad16",
