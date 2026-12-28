@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T18:20:20+00:00",
-  "count": 400,
+  "generated_at": "2026-12-28T19:22:30+00:00",
+  "count": 401,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -203,6 +203,47 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "6dd9b5dbc2",
+      "dedup_key": "45b87207bac4",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+      "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority",
+      "title_cn": "唐纳德·特朗普表示不会签署也不否决针对中国的新 AI 芯片限制法案，但该法案仍将成为法律——包含 AI 相关立法将在 2027 年以压倒性多数通过",
+      "published_at": "2026-12-28T18:38:36.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T19:09:34",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI chip",
+        "GPU"
+      ],
+      "occurred_at": "2027-01-01",
+      "sources": [
+        {
+          "post_id": "6dd9b5dbc2",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+          "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority",
+          "title_cn": "唐纳德·特朗普表示不会签署也不否决针对中国的新 AI 芯片限制法案，但该法案仍将成为法律——包含 AI 相关立法将在 2027 年以压倒性多数通过",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-28T18:38:36.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "421349b94c",
