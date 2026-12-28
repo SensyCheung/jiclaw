@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T21:21:52+00:00",
-  "count": 385,
+  "generated_at": "2026-12-28T00:20:11+00:00",
+  "count": 388,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -279,6 +279,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "1feb89e174",
+      "dedup_key": "849ca940bb0a",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1161950",
+      "title": "特朗普改口拒签芯片管制法案 但将允许其生效",
+      "title_cn": "特朗普改口拒签芯片管制法案 但将允许其生效",
+      "published_at": "2026-12-27T23:18:38.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T00:19:21",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [],
+      "occurred_at": "2026-12-27",
+      "sources": [
+        {
+          "post_id": "1feb89e174",
+          "url": "https://laoyaoba.com/n/1161950",
+          "title": "特朗普改口拒签芯片管制法案 但将允许其生效",
+          "title_cn": "特朗普改口拒签芯片管制法案 但将允许其生效",
+          "source": "aijiwei",
+          "published_at": "2026-12-27T23:18:38.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "20641d89fd",
@@ -741,6 +779,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "ca50cf5528",
+      "dedup_key": "8f5f63bd5d14",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1161924",
+      "title": "【头条】霍尔果斯三优富信被申请强制清算，系百亿半导体封测产业园主体",
+      "title_cn": "【头条】霍尔果斯三优富信被申请强制清算，系百亿半导体封测产业园主体",
+      "published_at": "2026-12-27T23:18:38.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T00:19:46",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "霍尔果斯三优富信半导体精工有限公司",
+      "site": "霍尔果斯半导体芯片产业园",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [],
+      "occurred_at": "2026-12-23",
+      "sources": [
+        {
+          "post_id": "ca50cf5528",
+          "url": "https://laoyaoba.com/n/1161924",
+          "title": "【头条】霍尔果斯三优富信被申请强制清算，系百亿半导体封测产业园主体",
+          "title_cn": "【头条】霍尔果斯三优富信被申请强制清算，系百亿半导体封测产业园主体",
+          "source": "aijiwei",
+          "published_at": "2026-12-27T23:18:38.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "35d3bec2e5",
@@ -6229,6 +6305,15 @@
           "source": "aijiwei",
           "published_at": "2026-12-26T01:59:37.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "e768ed6234",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+          "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+          "title_cn": "特朗普警告：新的芯片出口限制可能促使中国采取武力收复台湾，并引发第三次世界大战",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-27T23:20:22.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -6236,7 +6321,7 @@
         "geopolitical",
         "litigation"
       ],
-      "source_count": 10,
+      "source_count": 11,
       "primary_event_type": "export_control"
     },
     {
@@ -8038,6 +8123,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "67e499f1dc",
+      "dedup_key": "d4b17ce1b34e",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1161927",
+      "title": "【IC】印度传唤三星西南亚CEO OLED零部件进口税调查持续推进",
+      "title_cn": "【IC】印度传唤三星西南亚CEO，OLED零部件进口税调查持续推进",
+      "published_at": "2026-12-27T23:18:38.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T00:19:33",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "三星(Samsung)",
+      "site": "印度",
+      "country_region": "印度",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "67e499f1dc",
+          "url": "https://laoyaoba.com/n/1161927",
+          "title": "【IC】印度传唤三星西南亚CEO OLED零部件进口税调查持续推进",
+          "title_cn": "【IC】印度传唤三星西南亚CEO，OLED零部件进口税调查持续推进",
+          "source": "aijiwei",
+          "published_at": "2026-12-27T23:18:38.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "06299e9a40",
