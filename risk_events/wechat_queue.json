@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-28T07:10:30+00:00",
+  "generated_at": "2026-12-28T10:08:33+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 1,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicdesign.com/resources/electronic-design-weekly/article/55417349/electronic-design-electronic-design-weekly-dec-7-2026-engineers-gift-guide",
-      "title": "Electronic Design Weekly: Dec. 7, 2026 - Engineer's Gift Guide",
-      "image_count": 22,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-09T16:09:11+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicdesign.com/blogs/altembedded/blog/55424029/electronic-design-engineering-buyers-beware",
       "title": "Engineering Buyer’s Beware",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-28T07:10:30+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/ceo-interviews/377719-ceo-interview-with-kevin-berghoff-of-quantumdiamonds/",
+      "title": "CEO Interview with Kevin Berghoff of QuantumDiamonds",
+      "image_count": 1,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-28T10:08:33+00:00",
+      "profile_id": "semiwiki",
+      "template": "T2_text_analysis",
       "auto_publish": true
     }
   ]
