@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T02:20:27+00:00",
-  "count": 389,
+  "generated_at": "2026-12-28T05:22:48+00:00",
+  "count": 390,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7758,6 +7758,46 @@
       ],
       "source_count": 2,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "b6459eda46",
+      "dedup_key": "465e1d64d3a8",
+      "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news103.html",
+      "title": "エレファンテックがFPC製造に幕　AIサーバ向け装置／材料に完全集中",
+      "title_cn": "Elephantech 退出 FPC 制造业务，完全专注于 AI 服务器用设备与材料",
+      "published_at": "2026-12-28T04:30:00.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T05:18:14",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "Elephantech",
+      "site": "AMC长野工厂",
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "FPC"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "b6459eda46",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news103.html",
+          "title": "エレファンテックがFPC製造に幕　AIサーバ向け装置／材料に完全集中",
+          "title_cn": "Elephantech 退出 FPC 制造业务，完全专注于 AI 服务器用设备与材料",
+          "source": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
+          "published_at": "2026-12-28T04:30:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "b6a88aad16",
