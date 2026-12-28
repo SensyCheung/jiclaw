@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T07:19:46+00:00",
+  "generated_at": "2026-12-28T08:22:10+00:00",
   "count": 392,
   "feed": {
     "max_age_days": 90,
@@ -378,9 +378,9 @@
       "entity": "Megaspeed, NVIDIA",
       "site": "新加坡",
       "country_region": "新加坡",
-      "lat": null,
-      "lon": null,
-      "severity": 0.5,
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "severity": 0.8,
       "affected_products": [
         "AI chip"
       ],
@@ -394,12 +394,21 @@
           "source": "https://www.ft.com/semiconductors?format=rss",
           "published_at": "2026-12-28T05:54:20.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "4ff6336711",
+          "url": "https://www.theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips",
+          "title": "Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips",
+          "title_cn": "新加坡起诉 Megaspeed 非法转让载有 NVIDIA 芯片的服务器",
+          "source": "https://www.theinformation.com/feed",
+          "published_at": "2026-12-28T08:07:24.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
