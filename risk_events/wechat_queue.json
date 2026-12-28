@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-28T18:10:52+00:00",
+  "generated_at": "2026-12-28T21:14:02+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/funding-the-bbc-2026-12/",
-      "title": "Funding The BBC",
-      "image_count": 11,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-10T02:11:10+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/news/business/nscale-stops-construction-at-its-monarch-datacentre-site-2026-12/",
       "title": "Nscale stops construction at its Monarch datacentre site",
@@ -3666,6 +3654,18 @@
       "always_publish": false,
       "status": "pending",
       "discovered_at": "2026-12-28T18:10:52+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
+      "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics supply chains",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-28T21:14:02+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
       "auto_publish": true
