@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T16:22:28+00:00",
-  "count": 399,
+  "generated_at": "2026-12-28T18:20:20+00:00",
+  "count": 400,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -472,7 +472,7 @@
       "llm": "gemini:gemini-flash-lite-latest",
       "ingested_at": "2026-12-28T16:19:39",
       "is_risk_event": true,
-      "event_type": "litigation",
+      "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": "长鑫存储(CXMT)",
       "site": null,
@@ -493,13 +493,23 @@
           "source": "icsmart",
           "published_at": "2026-12-28T15:57:35.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        },
+        {
+          "post_id": "f4e6240fee",
+          "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+          "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors — CXMT removed from list of barred Chinese military companies",
+          "title_cn": "美国将长鑫存储(CXMT)移出中国军事企业黑名单，允许更多DRAM供应联邦承包商",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-28T17:15:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
+        "export_control",
         "litigation"
       ],
-      "source_count": 1,
-      "primary_event_type": "litigation"
+      "primary_event_type": "export_control",
+      "source_count": 2
     },
     {
       "post_id": "1352ba72ef",
@@ -8783,12 +8793,21 @@
           "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
           "published_at": "2026-12-21T21:10:24.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "bb65a1fd8d",
+          "url": "https://seekingalpha.com/article/4980573-micron-this-is-the-perfect-time-to-sell-downgrade?source=feed",
+          "title": "Micron: This Is The Perfect Time To Sell (Rating Downgrade)",
+          "title_cn": "美光科技(Micron)：现在是卖出的最佳时机（评级下调）",
+          "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+          "published_at": "2026-12-28T14:09:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "earnings"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "earnings"
     },
     {
@@ -15024,6 +15043,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "other"
+    },
+    {
+      "post_id": "0c85f5150b",
+      "dedup_key": "9425f9291f5d",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo",
+      "title_cn": "据报道，受美国制裁的爱尔兰 Kinahan 犯罪集团涉嫌贿赂 NVIDIA 高管以获取 AI 芯片用于中东供应链",
+      "published_at": "2026-12-28T17:35:00.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-28T18:10:50",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "NVIDIA",
+      "site": "中东",
+      "country_region": "其他",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-08",
+      "sources": [
+        {
+          "post_id": "0c85f5150b",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+          "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo",
+          "title_cn": "据报道，受美国制裁的爱尔兰 Kinahan 犯罪集团涉嫌贿赂 NVIDIA 高管以获取 AI 芯片用于中东供应链",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-28T17:35:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "e8dab33482",
