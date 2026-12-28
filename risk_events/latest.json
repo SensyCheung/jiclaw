@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T08:22:10+00:00",
-  "count": 392,
+  "generated_at": "2026-12-28T11:28:28+00:00",
+  "count": 393,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -16663,6 +16663,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "capacity_disruption"
+    },
+    {
+      "post_id": "bc4d0a736c",
+      "dedup_key": "3508aa4634c3",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1162257",
+      "title": "集微咨询发布《2026年嵌入式模组与开发生态行业研究报告》，2035年全球SoM市场规模预计达31.6亿美元",
+      "title_cn": "集微咨询发布《2026年嵌入式模组与开发生态行业研究报告》，2035年全球SoM市场规模预计达31.6亿美元",
+      "published_at": "2026-12-28T10:50:02.000Z",
+      "llm": "gemini:gemini-flash-lite-latest",
+      "ingested_at": "2026-12-28T11:27:19",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": null,
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "DRAM"
+      ],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "bc4d0a736c",
+          "url": "https://laoyaoba.com/n/1162257",
+          "title": "集微咨询发布《2026年嵌入式模组与开发生态行业研究报告》，2035年全球SoM市场规模预计达31.6亿美元",
+          "title_cn": "集微咨询发布《2026年嵌入式模组与开发生态行业研究报告》，2035年全球SoM市场规模预计达31.6亿美元",
+          "source": "aijiwei",
+          "published_at": "2026-12-28T10:50:02.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "fed57ee9ef",
