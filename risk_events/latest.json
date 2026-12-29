@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T14:31:10+00:00",
+  "generated_at": "2026-12-29T16:21:58+00:00",
   "count": 406,
   "feed": {
     "max_age_days": 90,
@@ -7675,12 +7675,21 @@
           "source": "https://www.trendforce.com/feed/Semiconductors.html",
           "published_at": "2026-12-29T09:01:34.000Z",
           "llm": "gemini:gemini-3.5-flash-lite"
+        },
+        {
+          "post_id": "eb3d9518c1",
+          "url": "https://www.icsmart.cn/145877/",
+          "title": "存储涨价趋缓！明年一季度NAND Flash合约价或转跌",
+          "title_cn": "存储涨价趋缓！明年一季度NAND Flash合约价或转跌",
+          "source": "icsmart",
+          "published_at": "2026-12-29T09:21:37.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "export_control"
     },
     {
