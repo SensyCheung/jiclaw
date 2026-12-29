@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-29T07:13:33+00:00",
+  "generated_at": "2026-12-29T08:08:21+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/business/sponsored-content-ai-hardware-growth-and-new-changes-in-component-supply-chains-focus-on-electronica-2026-2026-12/",
-      "title": "Sponsored Content: AI Hardware Growth and New Changes in Component Supply Chains: Focus on electronica 2026",
-      "image_count": 11,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-10T11:12:14+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.tomshardware.com/pc-components/buying-used-pc-hardware-can-save-you-money-amid-rising-prices-heres-how-to-avoid-costly-mistakes",
       "title": "Buying used PC hardware can save you money amid rising prices — here's how to avoid costly mistakes",
@@ -3669,6 +3657,18 @@
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true
+    },
+    {
+      "url": "https://www.etnews.com/20261228000383",
+      "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적",
+      "image_count": 10,
+      "site": "etnews.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-29T08:08:21+00:00",
+      "profile_id": "asia_industry",
+      "template": "T4_news_brief",
+      "auto_publish": false
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T07:24:02+00:00",
+  "generated_at": "2026-12-29T08:23:04+00:00",
   "count": 403,
   "feed": {
     "max_age_days": 90,
@@ -6843,6 +6843,56 @@
       "primary_event_type": "export_control"
     },
     {
+      "post_id": "66f2131892",
+      "dedup_key": "61b9106d78eb",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1156086",
+      "title": "爱集微发布《JW中美限令动态周报》 解析芯片管制立法进展与产业影响",
+      "title_cn": "爱集微发布《JW中美限令动态周报》 解析芯片管制立法进展与产业影响",
+      "published_at": "2026-12-14T10:08:32.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-14T10:16:44",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "台积电(TSMC), ASML",
+      "site": "中国台湾, 荷兰",
+      "country_region": "中国台湾",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "成熟制程",
+        "先进芯片"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "66f2131892",
+          "url": "https://laoyaoba.com/n/1156086",
+          "title": "爱集微发布《JW中美限令动态周报》 解析芯片管制立法进展与产业影响",
+          "title_cn": "爱集微发布《JW中美限令动态周报》 解析芯片管制立法进展与产业影响",
+          "source": "aijiwei",
+          "published_at": "2026-12-14T10:08:32.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "999c3d3015",
+          "url": "https://laoyaoba.com/n/1162572",
+          "title": "集微咨询发布《JW 中美贸易管制动态（1221-1227）》，先进制程订单受交付投片双重约束",
+          "title_cn": "集微咨询发布《JW 中美贸易管制动态（1221-1227）》，先进制程订单受交付投片双重约束",
+          "source": "aijiwei",
+          "published_at": "2026-12-29T07:43:14.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 2,
+      "primary_event_type": "export_control"
+    },
+    {
       "post_id": "2f5d80ccf2",
       "dedup_key": "55766cb9af2d",
       "source": "aijiwei",
@@ -7145,47 +7195,6 @@
       ],
       "source_count": 2,
       "primary_event_type": "capacity_disruption"
-    },
-    {
-      "post_id": "66f2131892",
-      "dedup_key": "61b9106d78eb",
-      "source": "aijiwei",
-      "url": "https://laoyaoba.com/n/1156086",
-      "title": "爱集微发布《JW中美限令动态周报》 解析芯片管制立法进展与产业影响",
-      "title_cn": "爱集微发布《JW中美限令动态周报》 解析芯片管制立法进展与产业影响",
-      "published_at": "2026-12-14T10:08:32.000Z",
-      "llm": "gemini:gemini-3.1-flash-lite",
-      "ingested_at": "2026-12-14T10:16:44",
-      "is_risk_event": true,
-      "event_type": "export_control",
-      "hazard_class": "regulatory",
-      "entity": "台积电(TSMC), ASML",
-      "site": "中国台湾, 荷兰",
-      "country_region": "中国台湾",
-      "lat": null,
-      "lon": null,
-      "severity": 0.7,
-      "affected_products": [
-        "成熟制程",
-        "先进芯片"
-      ],
-      "occurred_at": "2026-12",
-      "sources": [
-        {
-          "post_id": "66f2131892",
-          "url": "https://laoyaoba.com/n/1156086",
-          "title": "爱集微发布《JW中美限令动态周报》 解析芯片管制立法进展与产业影响",
-          "title_cn": "爱集微发布《JW中美限令动态周报》 解析芯片管制立法进展与产业影响",
-          "source": "aijiwei",
-          "published_at": "2026-12-14T10:08:32.000Z",
-          "llm": "gemini:gemini-3.1-flash-lite"
-        }
-      ],
-      "event_types": [
-        "export_control"
-      ],
-      "source_count": 1,
-      "primary_event_type": "export_control"
     },
     {
       "post_id": "2a550ed19b",
