@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T06:21:42+00:00",
+  "generated_at": "2026-12-29T07:24:02+00:00",
   "count": 403,
   "feed": {
     "max_age_days": 90,
@@ -516,7 +516,7 @@
       "event_type": "export_control",
       "hazard_class": "regulatory",
       "entity": "长鑫存储(CXMT)",
-      "site": null,
+      "site": "美国",
       "country_region": "美国",
       "lat": null,
       "lon": null,
@@ -543,14 +543,33 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-28T17:15:00.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "2aa9e78bfb",
+          "url": "https://www.electronicsweekly.com/news/business/pentagon-takes-cxmt-off-military-list-2026-12/",
+          "title": "Pentagon takes CXMT off military list",
+          "title_cn": "五角大楼将长鑫存储(CXMT)从军事名单中移除",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-29T06:13:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "6bdb55ff7e",
+          "url": "https://rareearthexchanges.com/news/cxmt-pentagon-delisting-rare-earths/",
+          "title": "The Semiconductor-Rare Earth Trap: Is White House Running Out of Strategic Options?",
+          "title_cn": "半导体与稀土陷阱：白宫的战略选择是否正在耗尽？",
+          "source": "https://rareearthexchanges.com/news/feed/",
+          "published_at": "2026-12-29T06:08:13.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control",
-        "litigation"
+        "litigation",
+        "other"
       ],
       "primary_event_type": "export_control",
-      "source_count": 2
+      "source_count": 4
     },
     {
       "post_id": "1352ba72ef",
