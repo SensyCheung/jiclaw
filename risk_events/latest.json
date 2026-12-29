@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T08:23:04+00:00",
-  "count": 403,
+  "generated_at": "2026-12-29T09:24:54+00:00",
+  "count": 404,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -7563,6 +7563,49 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "ae89598264",
+      "dedup_key": "f89a1c022af8",
+      "source": "https://www.trendforce.com/feed/Semiconductors.html",
+      "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+      "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand, Says TrendForce",
+      "title_cn": "TrendForce：2027年第一季度DRAM合约价涨幅将趋缓，受美国收紧出口管制及消费需求疲软影响，NAND Flash价格将转为下跌",
+      "published_at": "2026-12-29T09:01:34.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-29T09:11:56",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "美国商务部工业与安全局(BIS)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "DRAM",
+        "NAND",
+        "SSD",
+        "GPU"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "ae89598264",
+          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+          "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand, Says TrendForce",
+          "title_cn": "TrendForce：2027年第一季度DRAM合约价涨幅将趋缓，受美国收紧出口管制及消费需求疲软影响，NAND Flash价格将转为下跌",
+          "source": "https://www.trendforce.com/feed/Semiconductors.html",
+          "published_at": "2026-12-29T09:01:34.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "4d97b84606",
