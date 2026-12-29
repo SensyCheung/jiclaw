@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-29T16:09:26+00:00",
+  "generated_at": "2026-12-29T18:08:36+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 1,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,42 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.tomshardware.com/pc-components/pc-cases/fractal-design-torrent-2-mid-tower-case-review",
-      "title": "Fractal Design Torrent 2 mid-tower case review: Larger fans, rear-connect support, and high airflow for air cooling",
-      "image_count": 42,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-10T17:12:38+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
-    {
-      "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
-      "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
-      "image_count": 5,
-      "site": "developer.nvidia.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-10T17:18:49+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.electronicdesign.com/technologies/test-measurement/article/55424438/keysight-technologies-how-to-simulate-shock-drop-and-vibration-before-physical-testing",
-      "title": "Close the Gap Between Simulated and Real-World Drop and Vibration Performance",
-      "image_count": 9,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-10T18:10:11+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://semiwiki.com/eda/vinci/377271-cto-interview-with-sarah-osentoski-of-vinci/",
       "title": "CTO Interview with Sarah Osentoski of Vinci",
@@ -3668,6 +3632,42 @@
       "discovered_at": "2026-12-29T16:09:26+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/markets/automotive/article/55359349/electronic-design-vtt-report-on-donut-labs-solid-state-battery-is-a-nothingburger",
+      "title": "VTT Report on Donut Lab’s Solid-State Battery is a Nothingburger (Best of 2026)",
+      "image_count": 9,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-29T18:08:17+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/blogs/engineering-on-friday/article/55376589/electronic-design-engineering-on-friday-toons-by-cabe-atwell",
+      "title": "Engineering on Friday ‘toons  (Best of 2026)",
+      "image_count": 48,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-29T18:08:26+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/ceo-interviews/377477-377477/",
+      "title": "Executive Interview with Christophe Lacroix of Motul",
+      "image_count": 1,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-29T18:08:36+00:00",
+      "profile_id": "semiwiki",
+      "template": "T2_text_analysis",
       "auto_publish": true
     }
   ]
