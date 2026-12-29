@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-29T20:08:33+00:00",
+  "generated_at": "2026-12-29T21:12:38+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 1,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicdesign.com/technologies/industrial/news/55424507/electronic-design-closing-the-circuit-to-sustainability-a-guide-for-greener-electronics",
-      "title": "Closing the Circuit to Sustainability: A Guide for Greener Electronics",
-      "image_count": 6,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-10T22:10:38+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.servethehome.com/intel-arc-pro-b70-review-fighting-for-workstation-inference/",
-      "title": "Intel Arc Pro B70 Review: Fighting For Workstation Inference",
-      "image_count": 9,
-      "site": "servethehome.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-11T01:08:52+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/corrupt-officials-are-americans-biggest-fear-2026-12/",
       "title": "Corrupt Officials Are Americans’ Biggest Fear",
@@ -3668,6 +3644,30 @@
       "discovered_at": "2026-12-29T20:08:33+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/industrial/article/55369014/electronic-design-multimaterial-3d-printer-creates-entire-electric-motor-on-the-spot",
+      "title": "Multimaterial 3D Printer Creates Entire Electric Motor “On the Spot” (Best of 2026)",
+      "image_count": 10,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-29T21:12:27+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
+      "auto_publish": true
+    },
+    {
+      "url": "https://semiwiki.com/ceo-interviews/377477-executive-interview-with-christophe-lacroix-of-motul/",
+      "title": "Executive Interview with Christophe Lacroix of Motul",
+      "image_count": 1,
+      "site": "semiwiki.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-29T21:12:38+00:00",
+      "profile_id": "semiwiki",
+      "template": "T2_text_analysis",
       "auto_publish": true
     }
   ]
