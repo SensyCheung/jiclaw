@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T22:18:31+00:00",
-  "count": 402,
+  "generated_at": "2026-12-29T06:21:42+00:00",
+  "count": 403,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -589,6 +589,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "other"
+    },
+    {
+      "post_id": "b83137b881",
+      "dedup_key": "371caec62ade",
+      "source": "https://rareearthexchanges.com/news/feed/",
+      "url": "https://rareearthexchanges.com/news/northern-rare-earth-acquisitions/",
+      "title": "State-Owned Giant Tightens Its Rare Earth Industrial Grip: Northern Rare Earth Advances Two Strategic Acquisitions",
+      "title_cn": "国有巨头加强稀土产业控制：北方稀土推进两项战略收购",
+      "published_at": "2026-12-29T04:33:00.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-29T06:14:04",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "market",
+      "entity": "北方稀土(Northern Rare Earth)",
+      "site": "中国",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-28",
+      "sources": [
+        {
+          "post_id": "b83137b881",
+          "url": "https://rareearthexchanges.com/news/northern-rare-earth-acquisitions/",
+          "title": "State-Owned Giant Tightens Its Rare Earth Industrial Grip: Northern Rare Earth Advances Two Strategic Acquisitions",
+          "title_cn": "国有巨头加强稀土产业控制：北方稀土推进两项战略收购",
+          "source": "https://rareearthexchanges.com/news/feed/",
+          "published_at": "2026-12-29T04:33:00.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "1feb89e174",
