@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T09:24:54+00:00",
-  "count": 404,
+  "generated_at": "2026-12-29T14:31:10+00:00",
+  "count": 406,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -1520,6 +1520,44 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-22T13:19:59.000Z",
           "llm": "gemini:gemini-flash-lite-latest"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "ffba931283",
+      "dedup_key": "134b57bee24d",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
+      "title": "China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin miner suppliers may have to shift more output overseas",
+      "title_cn": "中国计划禁止比特币挖矿硬件的生产、销售和存储——全球三大比特币矿机供应商可能被迫将更多产能转移至海外",
+      "published_at": "2026-12-29T13:21:22.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-29T14:11:08",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "比特大陆(Bitmain), 嘉楠科技(Canaan), 神马矿机(MicroBT)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-22",
+      "sources": [
+        {
+          "post_id": "ffba931283",
+          "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
+          "title": "China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin miner suppliers may have to shift more output overseas",
+          "title_cn": "中国计划禁止比特币挖矿硬件的生产、销售和存储——全球三大比特币矿机供应商可能被迫将更多产能转移至海外",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-29T13:21:22.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -7032,6 +7070,44 @@
       ],
       "source_count": 3,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "b2195ba837",
+      "dedup_key": "53d950d67a11",
+      "source": "https://www.mining.com/category/critical-minerals/feed/",
+      "url": "https://www.mining.com/web/toxic-water-in-chile-lays-bare-coppers-environmental-threat/",
+      "title": "Toxic water in Chile lays bare copper’s environmental threat",
+      "title_cn": "智利有毒水源暴露出铜矿带来的环境威胁",
+      "published_at": "2026-12-29T13:13:47.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-29T14:17:12",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "英美资源集团(Anglo American)",
+      "site": "洛斯布龙塞斯铜矿",
+      "country_region": "智利",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "b2195ba837",
+          "url": "https://www.mining.com/web/toxic-water-in-chile-lays-bare-coppers-environmental-threat/",
+          "title": "Toxic water in Chile lays bare copper’s environmental threat",
+          "title_cn": "智利有毒水源暴露出铜矿带来的环境威胁",
+          "source": "https://www.mining.com/category/critical-minerals/feed/",
+          "published_at": "2026-12-29T13:13:47.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "985f96addc",
