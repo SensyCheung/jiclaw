@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T16:21:58+00:00",
-  "count": 406,
+  "generated_at": "2026-12-29T23:18:52+00:00",
+  "count": 407,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -8310,6 +8310,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "13fd9ef62c",
+      "dedup_key": "15fb84b71eb6",
+      "source": "https://rareearthexchanges.com/news/feed/",
+      "url": "https://rareearthexchanges.com/news/rosatom-glazov-magnet-delay/",
+      "title": "Russia's Magnet Ambitions Stall: Even Moscow Cannot Escape China's Rare Earth Grip",
+      "title_cn": "俄罗斯磁铁雄心受挫：莫斯科也无法摆脱中国对稀土的掌控",
+      "published_at": "2026-12-29T22:15:24.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-29T23:14:33",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "俄罗斯国家原子能公司(Rosatom)",
+      "site": "格拉佐夫厂",
+      "country_region": "俄罗斯",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "13fd9ef62c",
+          "url": "https://rareearthexchanges.com/news/rosatom-glazov-magnet-delay/",
+          "title": "Russia's Magnet Ambitions Stall: Even Moscow Cannot Escape China's Rare Earth Grip",
+          "title_cn": "俄罗斯磁铁雄心受挫：莫斯科也无法摆脱中国对稀土的掌控",
+          "source": "https://rareearthexchanges.com/news/feed/",
+          "published_at": "2026-12-29T22:15:24.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "b6a88aad16",
