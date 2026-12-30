@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T09:24:27+00:00",
+  "generated_at": "2026-12-30T10:20:04+00:00",
   "count": 412,
   "feed": {
     "max_age_days": 90,
@@ -6702,6 +6702,15 @@
           "source": "aijiwei",
           "published_at": "2026-12-25T23:20:53.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "20ffbd5787",
+          "url": "https://laoyaoba.com/n/1163296",
+          "title": "印尼：不会转售英伟达芯片",
+          "title_cn": "印尼：不会转售英伟达芯片",
+          "source": "aijiwei",
+          "published_at": "2026-12-30T09:46:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -6710,7 +6719,7 @@
         "litigation"
       ],
       "primary_event_type": "export_control",
-      "source_count": 13
+      "source_count": 14
     },
     {
       "post_id": "94d2ce37d3",
