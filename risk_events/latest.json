@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T23:18:52+00:00",
-  "count": 407,
+  "generated_at": "2026-12-30T00:18:01+00:00",
+  "count": 408,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -320,6 +320,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "169f4ada87",
+      "dedup_key": "9e52e9a5334c",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1163022",
+      "title": "美国连芯片制造能力都要封锁！逾40年科技老将为何仍不看好禁令成效？",
+      "title_cn": "美国连芯片制造能力都要封锁！逾40年科技老将为何仍不看好禁令成效？",
+      "published_at": "2026-12-29T23:23:01.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-30T00:17:16",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA), 艾司摩尔(ASML)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI芯片"
+      ],
+      "occurred_at": "2026-12-29",
+      "sources": [
+        {
+          "post_id": "169f4ada87",
+          "url": "https://laoyaoba.com/n/1163022",
+          "title": "美国连芯片制造能力都要封锁！逾40年科技老将为何仍不看好禁令成效？",
+          "title_cn": "美国连芯片制造能力都要封锁！逾40年科技老将为何仍不看好禁令成效？",
+          "source": "aijiwei",
+          "published_at": "2026-12-29T23:23:01.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
     },
     {
       "post_id": "e8944a27f4",
@@ -6608,12 +6648,21 @@
           "source": "https://agmetalminer.com/feed/",
           "published_at": "2026-12-10T05:59:57.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "6bcd884865",
+          "url": "https://laoyaoba.com/n/1163021",
+          "title": "TrendForce看明年Q1：DRAM涨势减NAND价转跌",
+          "title_cn": "TrendForce看明年Q1：DRAM涨势减NAND价转跌",
+          "source": "aijiwei",
+          "published_at": "2026-12-29T23:23:01.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 5,
+      "source_count": 6,
       "primary_event_type": "export_control"
     },
     {
