@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T03:27:46+00:00",
-  "count": 411,
+  "generated_at": "2026-12-30T06:27:05+00:00",
+  "count": 412,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -236,6 +236,48 @@
           "title_cn": "唐纳德·特朗普表示不会签署也不否决针对中国的新 AI 芯片限制法案，但该法案仍将成为法律——包含 AI 相关立法将在 2027 年以压倒性多数通过",
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-28T18:38:36.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "f9fcea902e",
+      "dedup_key": "91c3a95543a2",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1163163",
+      "title": "特朗普拒签AI芯片法案，北京的实际记录说明管制为何不容交易化",
+      "title_cn": "特朗普拒签AI芯片法案，北京的实际记录说明管制为何不容交易化",
+      "published_at": "2026-12-30T06:14:32.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-30T06:23:37",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "英伟达(NVIDIA), AMD, 博通(Broadcom), 阿斯麦(ASML), 东京电子(TEL)",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.8,
+      "affected_products": [
+        "AI芯片",
+        "DRAM",
+        "DUV光刻机"
+      ],
+      "occurred_at": "2027-01-01",
+      "sources": [
+        {
+          "post_id": "f9fcea902e",
+          "url": "https://laoyaoba.com/n/1163163",
+          "title": "特朗普拒签AI芯片法案，北京的实际记录说明管制为何不容交易化",
+          "title_cn": "特朗普拒签AI芯片法案，北京的实际记录说明管制为何不容交易化",
+          "source": "aijiwei",
+          "published_at": "2026-12-30T06:14:32.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
@@ -682,6 +724,15 @@
           "source": "https://rareearthexchanges.com/news/feed/",
           "published_at": "2026-12-29T06:08:13.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "6d31ea1ef9",
+          "url": "https://laoyaoba.com/n/1163145",
+          "title": "产业观察：长鑫移出1260H清单：全球存储供应链的一次务实修复",
+          "title_cn": "产业观察：长鑫存储移出1260H清单：全球存储供应链的一次务实修复",
+          "source": "aijiwei",
+          "published_at": "2026-12-30T05:44:32.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -690,7 +741,7 @@
         "other"
       ],
       "primary_event_type": "export_control",
-      "source_count": 4
+      "source_count": 5
     },
     {
       "post_id": "1352ba72ef",
