@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T00:18:01+00:00",
+  "generated_at": "2026-12-30T02:20:21+00:00",
   "count": 408,
   "feed": {
     "max_age_days": 90,
@@ -6657,12 +6657,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-29T23:23:01.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "c7b882b368",
+          "url": "https://news.smm.cn/live/detail/7XQLKC7XKEMDNW35VA7MLQ4R33KPCJSYT5IQAVA",
+          "title": "对日稀土出口降45% 两家日企被罚",
+          "title_cn": "对日稀土出口降45% 两家日企被罚",
+          "source": "smm-rare",
+          "published_at": "2026-12-30T01:29:14.000Z",
+          "llm": "gemini:gemini-flash-lite-latest"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 6,
+      "source_count": 7,
       "primary_event_type": "export_control"
     },
     {
