@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-30T17:15:32+00:00",
+  "generated_at": "2026-12-30T18:13:01+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 3,
+    "min_image_count": 4,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.tomshardware.com/software/linux/linux-based-media-player-brings-native-dolby-vision-and-hdr10-to-pcs-for-4k-viewing-supports-nvidia-amd-and-intel-graphics-also-supports-3d-playback-and-lossless-audio-pass-through",
-      "title": "Linux-based media player brings native Dolby Vision and HDR10+ to PCs for 4K viewing",
-      "image_count": 3,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-11T15:09:22+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.tomshardware.com/video-games/retro-gaming/developer-builds-open-source-emulator-that-supports-386-486-and-pentium-era-pcs-with-automatic-game-configuration-geardox-brings-libretro-simplicity-and-real-developer-utility-to-classic-pc-gaming-emulation-on-ms-dos-windows-3-1-and-windows-95",
       "title": "Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2026-12-30T17:15:32+00:00",
       "profile_id": "consumer_review",
       "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicdesign.com/blog/inside-electronics/podcast/55381452/electronic-design-a-roundtable-on-the-top-trends-at-apec-2026 v",
+      "title": "A Roundtable on the Top Trends at APEC 2026  (Best of 2026)",
+      "image_count": 12,
+      "site": "electronicdesign.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2026-12-30T18:13:01+00:00",
+      "profile_id": "vendor_tech_blog",
+      "template": "T1_image_walkthrough",
       "auto_publish": true
     }
   ]
