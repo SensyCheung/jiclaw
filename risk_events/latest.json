@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T02:20:21+00:00",
-  "count": 408,
+  "generated_at": "2026-12-30T03:27:46+00:00",
+  "count": 411,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -284,6 +284,47 @@
       "primary_event_type": "supply_shortage"
     },
     {
+      "post_id": "a1e86fcfc5",
+      "dedup_key": "c3dbb18c1c6d",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1163083",
+      "title": "华为：2027年先进半导体制程、设备及材料供应将长期紧张",
+      "title_cn": "华为：2027年先进半导体制程、设备及材料供应将长期紧张",
+      "published_at": "2026-12-30T03:03:43.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-30T03:26:56",
+      "is_risk_event": true,
+      "event_type": "material_shortage",
+      "hazard_class": "market",
+      "entity": "华为(Huawei)",
+      "site": "中国",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "成熟制程",
+        "先进制程"
+      ],
+      "occurred_at": "2027-01",
+      "sources": [
+        {
+          "post_id": "a1e86fcfc5",
+          "url": "https://laoyaoba.com/n/1163083",
+          "title": "华为：2027年先进半导体制程、设备及材料供应将长期紧张",
+          "title_cn": "华为：2027年先进半导体制程、设备及材料供应将长期紧张",
+          "source": "aijiwei",
+          "published_at": "2026-12-30T03:03:43.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "material_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "material_shortage"
+    },
+    {
       "post_id": "caea9cc760",
       "dedup_key": "74a1278564df",
       "source": "aijiwei",
@@ -320,6 +361,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "6e11b74bc6",
+      "dedup_key": "b34ef2911f36",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1163073",
+      "title": "华为徐直军2027年新年致辞：2026年收入预计超万亿，昇腾950规模商用",
+      "title_cn": "华为徐直军2027年新年致辞：2026年收入预计超万亿，昇腾950规模商用",
+      "published_at": "2026-12-30T02:38:43.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-30T03:27:17",
+      "is_risk_event": true,
+      "event_type": "geopolitical",
+      "hazard_class": "operational",
+      "entity": "华为(Huawei)",
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "先进半导体"
+      ],
+      "occurred_at": "2026-12-30",
+      "sources": [
+        {
+          "post_id": "6e11b74bc6",
+          "url": "https://laoyaoba.com/n/1163073",
+          "title": "华为徐直军2027年新年致辞：2026年收入预计超万亿，昇腾950规模商用",
+          "title_cn": "华为徐直军2027年新年致辞：2026年收入预计超万亿，昇腾950规模商用",
+          "source": "aijiwei",
+          "published_at": "2026-12-30T02:38:43.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "geopolitical"
+      ],
+      "source_count": 1,
+      "primary_event_type": "geopolitical"
     },
     {
       "post_id": "169f4ada87",
@@ -8859,6 +8940,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "7a7de56420",
+      "dedup_key": "179d3d382db9",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1163077",
+      "title": "OpenAI拟对外销售AI芯片，季度现金消耗达135亿美元",
+      "title_cn": "OpenAI拟对外销售AI芯片，季度现金消耗达135亿美元",
+      "published_at": "2026-12-30T02:53:43.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-30T03:27:06",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "OpenAI",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "7a7de56420",
+          "url": "https://laoyaoba.com/n/1163077",
+          "title": "OpenAI拟对外销售AI芯片，季度现金消耗达135亿美元",
+          "title_cn": "OpenAI拟对外销售AI芯片，季度现金消耗达135亿美元",
+          "source": "aijiwei",
+          "published_at": "2026-12-30T02:53:43.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
     },
     {
       "post_id": "06299e9a40",
