@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T11:22:27+00:00",
-  "count": 413,
+  "generated_at": "2026-12-30T12:21:16+00:00",
+  "count": 414,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -9047,6 +9047,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "308169f4c2",
+      "dedup_key": "dc009bf8c632",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
+      "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
+      "title_cn": "居民以联邦敲诈勒索法起诉 Vantage Data Centers，称其因现场燃气轮机噪音问题隐瞒了 40 多台柴油发电机和八台燃气轮机的存在",
+      "published_at": "2026-12-30T11:29:58.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-30T12:09:19",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Vantage Data Centers",
+      "site": "VA2 数据中心园区",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "308169f4c2",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
+          "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
+          "title_cn": "居民以联邦敲诈勒索法起诉 Vantage Data Centers，称其因现场燃气轮机噪音问题隐瞒了 40 多台柴油发电机和八台燃气轮机的存在",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-30T11:29:58.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "06299e9a40",
