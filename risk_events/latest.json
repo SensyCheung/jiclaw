@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T06:27:05+00:00",
+  "generated_at": "2026-12-30T07:19:33+00:00",
   "count": 412,
   "feed": {
     "max_age_days": 90,
@@ -7874,12 +7874,21 @@
           "source": "icsmart",
           "published_at": "2026-12-29T09:21:37.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "a02809d343",
+          "url": "https://www.electronicsweekly.com/news/business/dram-contract-price-2026-12/",
+          "title": "Q1  contract price price up 3-8% for DRAM  down 3-8% for Flash",
+          "title_cn": "TrendForce：预计Q1 DRAM合约价上涨3-8%，闪存下跌3-8%",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-30T06:08:07.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
         }
       ],
       "event_types": [
         "export_control"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "primary_event_type": "export_control"
     },
     {
