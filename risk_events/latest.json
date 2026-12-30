@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T12:21:16+00:00",
-  "count": 414,
+  "generated_at": "2026-12-30T14:22:44+00:00",
+  "count": 415,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -483,6 +483,49 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "974c776a94",
+      "dedup_key": "3f711b6fe851",
+      "source": "icsmart",
+      "url": "https://www.icsmart.cn/145906/",
+      "title": "高塔半导体指控格罗方德专利侵权，美国ITC启动337调查",
+      "title_cn": "高塔半导体指控格罗方德专利侵权，美国ITC启动337调查",
+      "published_at": "2026-12-30T06:22:36.000Z",
+      "llm": "gemini:gemini-3.5-flash-lite",
+      "ingested_at": "2026-12-30T14:19:41",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "高塔半导体(Tower Semiconductor), 格罗方德(GlobalFoundries)",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "射频器件",
+        "电源管理芯片",
+        "逻辑芯片",
+        "功率器件"
+      ],
+      "occurred_at": "2026-12-29",
+      "sources": [
+        {
+          "post_id": "974c776a94",
+          "url": "https://www.icsmart.cn/145906/",
+          "title": "高塔半导体指控格罗方德专利侵权，美国ITC启动337调查",
+          "title_cn": "高塔半导体指控格罗方德专利侵权，美国ITC启动337调查",
+          "source": "icsmart",
+          "published_at": "2026-12-30T06:22:36.000Z",
+          "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "e8944a27f4",
