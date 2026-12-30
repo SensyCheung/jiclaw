@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T07:19:33+00:00",
+  "generated_at": "2026-12-30T09:24:27+00:00",
   "count": 412,
   "feed": {
     "max_age_days": 90,
@@ -13517,6 +13517,15 @@
           "source": "aijiwei",
           "published_at": "2026-12-16T10:34:05.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "fa722fc1f5",
+          "url": "https://laoyaoba.com/n/1163200",
+          "title": "地平线单月装机量反超英伟达登顶第一，智驾芯片格局迎来历史性转折",
+          "title_cn": "地平线单月装机量反超英伟达登顶第一，智驾芯片格局迎来历史性转折",
+          "source": "aijiwei",
+          "published_at": "2026-12-30T08:18:49.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -13524,7 +13533,7 @@
         "litigation",
         "other"
       ],
-      "source_count": 21,
+      "source_count": 22,
       "primary_event_type": "export_control"
     },
     {
