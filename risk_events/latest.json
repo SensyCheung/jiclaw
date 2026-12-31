@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T01:17:29+00:00",
-  "count": 418,
+  "generated_at": "2026-12-31T03:17:45+00:00",
+  "count": 420,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -403,6 +403,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "a3f74b173b",
+      "dedup_key": "cabaa9ccbdad",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1163735",
+      "title": "高通完成对aiMotive的收购，扩展ADAS产品组合",
+      "title_cn": "高通完成对aiMotive的收购，扩展ADAS产品组合",
+      "published_at": "2026-12-31T02:54:49.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T03:16:55",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "other",
+      "entity": "高通(Qualcomm), aiMotive, Stellantis",
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.0,
+      "affected_products": [],
+      "occurred_at": "2026-12-31",
+      "sources": [
+        {
+          "post_id": "a3f74b173b",
+          "url": "https://laoyaoba.com/n/1163735",
+          "title": "高通完成对aiMotive的收购，扩展ADAS产品组合",
+          "title_cn": "高通完成对aiMotive的收购，扩展ADAS产品组合",
+          "source": "aijiwei",
+          "published_at": "2026-12-31T02:54:49.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "6e11b74bc6",
@@ -16251,6 +16289,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "7c61fc5400",
+      "dedup_key": "da335fce523b",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1163721",
+      "title": "苹果被起诉，涉嫌图像传感器专利侵权",
+      "title_cn": "苹果被起诉，涉嫌图像传感器专利侵权",
+      "published_at": "2026-12-31T02:32:49.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T03:17:06",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "苹果(Apple), DB HiTek, Clairpath",
+      "site": "得克萨斯州",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2026-01",
+      "sources": [
+        {
+          "post_id": "7c61fc5400",
+          "url": "https://laoyaoba.com/n/1163721",
+          "title": "苹果被起诉，涉嫌图像传感器专利侵权",
+          "title_cn": "苹果被起诉，涉嫌图像传感器专利侵权",
+          "source": "aijiwei",
+          "published_at": "2026-12-31T02:32:49.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "d913d1cbdc",
