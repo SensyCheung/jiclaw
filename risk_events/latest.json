@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T04:20:37+00:00",
-  "count": 421,
+  "generated_at": "2026-12-31T07:21:48+00:00",
+  "count": 423,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -8771,6 +8771,46 @@
       "primary_event_type": "capacity_disruption"
     },
     {
+      "post_id": "deeb51fee1",
+      "dedup_key": "b162fa755644",
+      "source": "https://www.trendforce.com/feed/Semiconductors.html",
+      "url": "https://www.trendforce.com/presscenter/news/20261231-13382.html",
+      "title": "Widespread Optical Communication Component Shortages Drive Up 1.6T Optical Transceiver Costs, Setting Stage for Price Hikes on Next-Generation Products, Says TrendForce",
+      "title_cn": "TrendForce：光通讯组件广泛短缺推高 1.6T 光收发器成本，下一代产品涨价在即",
+      "published_at": "2026-12-31T06:47:59.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T07:09:05",
+      "is_risk_event": true,
+      "event_type": "fire_explosion",
+      "hazard_class": "operational",
+      "entity": "古河电工(Furukawa Electric)",
+      "site": "光半导体器件制造工厂",
+      "country_region": "日本",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "光半导体激光器"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "deeb51fee1",
+          "url": "https://www.trendforce.com/presscenter/news/20261231-13382.html",
+          "title": "Widespread Optical Communication Component Shortages Drive Up 1.6T Optical Transceiver Costs, Setting Stage for Price Hikes on Next-Generation Products, Says TrendForce",
+          "title_cn": "TrendForce：光通讯组件广泛短缺推高 1.6T 光收发器成本，下一代产品涨价在即",
+          "source": "https://www.trendforce.com/feed/Semiconductors.html",
+          "published_at": "2026-12-31T06:47:59.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "fire_explosion"
+      ],
+      "source_count": 1,
+      "primary_event_type": "fire_explosion"
+    },
+    {
       "post_id": "b6a88aad16",
       "dedup_key": "cd6146937afc",
       "source": "https://www.tomshardware.com/feeds.xml",
@@ -9693,6 +9733,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "62c3a39292",
+      "dedup_key": "bdd26e80403d",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
+      "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
+      "title_cn": "据称英特尔(Intel)有意收购 CPU 初创公司 Rosaic Labs",
+      "published_at": "2026-12-31T06:16:10.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T07:08:28",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "market",
+      "entity": "英特尔(Intel), Rosaic Labs",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "62c3a39292",
+          "url": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
+          "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
+          "title_cn": "据称英特尔(Intel)有意收购 CPU 初创公司 Rosaic Labs",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2026-12-31T06:16:10.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "c25811085f",
