@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T09:18:50+00:00",
-  "count": 425,
+  "generated_at": "2026-12-31T13:19:02+00:00",
+  "count": 426,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -510,12 +510,21 @@
           "source": "smm-rare",
           "published_at": "2026-12-31T03:23:13.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "1c1fbee803",
+          "url": "https://www.mining.com/web/aclara-delays-us-chile-rare-earths-projects-to-2029/",
+          "title": "Aclara delays US, Chile rare earths projects to 2029",
+          "title_cn": "Aclara 推迟其在美国和智利的稀土项目至 2029 年",
+          "source": "https://www.mining.com/commodity/rare-earth/feed/",
+          "published_at": "2026-12-31T12:55:01.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "capacity_disruption"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "capacity_disruption"
     },
     {
@@ -15985,6 +15994,46 @@
       ],
       "source_count": 1,
       "primary_event_type": "earnings"
+    },
+    {
+      "post_id": "8d0a46ea55",
+      "dedup_key": "ebeeb0db7488",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+      "title_cn": "走私行动为非法转移 NVIDIA AI 芯片至中国而纵火烧毁数据中心——芯片售价据称溢价 50%，火灾销毁了书面追踪记录",
+      "published_at": "2026-12-31T12:44:25.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T13:09:07",
+      "is_risk_event": true,
+      "event_type": "fire_explosion",
+      "hazard_class": "operational",
+      "entity": null,
+      "site": "大田数据中心",
+      "country_region": "韩国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [
+        "AI chip"
+      ],
+      "occurred_at": "2026-09-26",
+      "sources": [
+        {
+          "post_id": "8d0a46ea55",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+          "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+          "title_cn": "走私行动为非法转移 NVIDIA AI 芯片至中国而纵火烧毁数据中心——芯片售价据称溢价 50%，火灾销毁了书面追踪记录",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-31T12:44:25.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "fire_explosion"
+      ],
+      "source_count": 1,
+      "primary_event_type": "fire_explosion"
     },
     {
       "post_id": "a67e254821",
