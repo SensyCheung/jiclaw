@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T08:21:39+00:00",
-  "count": 423,
+  "generated_at": "2026-12-31T09:18:50+00:00",
+  "count": 425,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -405,6 +405,44 @@
       "primary_event_type": "supply_shortage"
     },
     {
+      "post_id": "9437b809cf",
+      "dedup_key": "c3c67733501c",
+      "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+      "url": "https://seekingalpha.com/article/4981224-kraken-robotics-2027-should-make-investors-forget-about-2026?source=feed",
+      "title": "Kraken Robotics: 2027 Should Make Investors Forget About 2026",
+      "title_cn": "Kraken Robotics：2027年应会让投资者忘记2026年的表现",
+      "published_at": "2026-12-31T05:31:01.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T09:08:46",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "Kraken Robotics",
+      "site": null,
+      "country_region": "加拿大",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12-31",
+      "sources": [
+        {
+          "post_id": "9437b809cf",
+          "url": "https://seekingalpha.com/article/4981224-kraken-robotics-2027-should-make-investors-forget-about-2026?source=feed",
+          "title": "Kraken Robotics: 2027 Should Make Investors Forget About 2026",
+          "title_cn": "Kraken Robotics：2027年应会让投资者忘记2026年的表现",
+          "source": "https://seekingalpha.com/listing/most-popular-articles.xml",
+          "published_at": "2026-12-31T05:31:01.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
+    },
+    {
       "post_id": "a3f74b173b",
       "dedup_key": "cabaa9ccbdad",
       "source": "aijiwei",
@@ -781,6 +819,44 @@
       ],
       "source_count": 3,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "96f4fe3b59",
+      "dedup_key": "bc839c7f1627",
+      "source": "icsmart",
+      "url": "https://www.icsmart.cn/145940/",
+      "title": "京东方海外工厂失火，预计损失不超过4.33亿元",
+      "title_cn": "京东方海外工厂失火，预计损失不超过4.33亿元",
+      "published_at": "2026-12-31T03:25:34.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T09:14:40",
+      "is_risk_event": true,
+      "event_type": "fire_explosion",
+      "hazard_class": "operational",
+      "entity": "京东方",
+      "site": "墨西哥罗萨里托二期整机工厂",
+      "country_region": "墨西哥",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [],
+      "occurred_at": "2026-12-28",
+      "sources": [
+        {
+          "post_id": "96f4fe3b59",
+          "url": "https://www.icsmart.cn/145940/",
+          "title": "京东方海外工厂失火，预计损失不超过4.33亿元",
+          "title_cn": "京东方海外工厂失火，预计损失不超过4.33亿元",
+          "source": "icsmart",
+          "published_at": "2026-12-31T03:25:34.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "fire_explosion"
+      ],
+      "source_count": 1,
+      "primary_event_type": "fire_explosion"
     },
     {
       "post_id": "03e78e809d",
