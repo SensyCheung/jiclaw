@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T07:21:48+00:00",
+  "generated_at": "2026-12-31T08:21:39+00:00",
   "count": 423,
   "feed": {
     "max_age_days": 90,
@@ -15610,7 +15610,7 @@
       "event_type": "supply_shortage",
       "hazard_class": "market",
       "entity": "JSR, 东京应化, 信越化学",
-      "site": null,
+      "site": "日本",
       "country_region": "日本",
       "lat": null,
       "lon": null,
@@ -15630,12 +15630,21 @@
           "source": "aijiwei",
           "published_at": "2026-12-08T01:49:25.000Z",
           "llm": "gemini:gemini-3.5-flash-lite"
+        },
+        {
+          "post_id": "2184a8c440",
+          "url": "https://laoyaoba.com/n/1163863",
+          "title": "集微咨询发布《2026年i线光刻胶行业研究报告》，中国市场规模2029年将达15亿元",
+          "title_cn": "集微咨询发布《2026年i线光刻胶行业研究报告》，中国市场规模2029年将达15亿元",
+          "source": "aijiwei",
+          "published_at": "2026-12-31T08:14:25.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "supply_shortage"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "supply_shortage"
     },
     {

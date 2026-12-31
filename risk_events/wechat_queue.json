@@ -1,7 +1,7 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2026-12-31T07:08:35+00:00",
+  "generated_at": "2026-12-31T08:08:32+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicdesign.com/sponsored/video/55422544/video-design-more-reliable-humanoid-robot-systems",
-      "title": "Video: Design More Reliable Humanoid Robot Systems",
-      "image_count": 4,
-      "site": "electronicdesign.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-11T18:08:33+00:00",
-      "profile_id": "vendor_tech_blog",
-      "template": "T1_image_walkthrough",
-      "auto_publish": true
-    },
     {
       "url": "https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/",
       "title": "Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget",
@@ -3666,6 +3654,18 @@
       "always_publish": true,
       "status": "pending",
       "discovered_at": "2026-12-31T07:08:35+00:00",
+      "profile_id": "trade_news_uk",
+      "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.electronicsweekly.com/news/business/electronics-figures-in-new-year-honours-2026-12/",
+      "title": "Electronics figures in New Year Honours",
+      "image_count": 11,
+      "site": "electronicsweekly.com",
+      "always_publish": true,
+      "status": "pending",
+      "discovered_at": "2026-12-31T08:08:32+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
       "auto_publish": true
