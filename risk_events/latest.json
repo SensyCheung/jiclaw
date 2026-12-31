@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T03:17:45+00:00",
-  "count": 420,
+  "generated_at": "2026-12-31T04:20:37+00:00",
+  "count": 421,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -441,6 +441,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "e955dfb387",
+      "dedup_key": "5ebcc48642b5",
+      "source": "smm-rare",
+      "url": "https://news.smm.cn/live/detail/WSDCYUQ3ZPBQSKVJBRKUYHNNOKDZMO3XHX7N2VQ",
+      "title": "Aclara推迟美智项目投产至2029年",
+      "title_cn": "Aclara推迟美智项目投产至2029年",
+      "published_at": "2026-12-31T03:23:13.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T04:20:19",
+      "is_risk_event": true,
+      "event_type": "capacity_disruption",
+      "hazard_class": "operational",
+      "entity": "Aclara Resources",
+      "site": "路易斯安那州",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2026-12-30",
+      "sources": [
+        {
+          "post_id": "e955dfb387",
+          "url": "https://news.smm.cn/live/detail/WSDCYUQ3ZPBQSKVJBRKUYHNNOKDZMO3XHX7N2VQ",
+          "title": "Aclara推迟美智项目投产至2029年",
+          "title_cn": "Aclara推迟美智项目投产至2029年",
+          "source": "smm-rare",
+          "published_at": "2026-12-31T03:23:13.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "capacity_disruption"
+      ],
+      "source_count": 1,
+      "primary_event_type": "capacity_disruption"
     },
     {
       "post_id": "6e11b74bc6",
@@ -8181,6 +8219,15 @@
           "source": "aijiwei",
           "published_at": "2026-12-19T23:18:55.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
+        },
+        {
+          "post_id": "8459b07241",
+          "url": "https://www.icsmart.cn/145915/",
+          "title": "两大存储巨头，放缓NAND扩产",
+          "title_cn": "两大存储巨头，放缓NAND扩产",
+          "source": "icsmart",
+          "published_at": "2026-12-31T01:11:23.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
@@ -8190,7 +8237,7 @@
         "other"
       ],
       "primary_event_type": "capacity_disruption",
-      "source_count": 5
+      "source_count": 6
     },
     {
       "post_id": "8368c57bf5",
