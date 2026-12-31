@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T16:23:21+00:00",
-  "count": 428,
+  "generated_at": "2026-12-31T18:23:41+00:00",
+  "count": 431,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -680,6 +680,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "mna"
+    },
+    {
+      "post_id": "ffb344b787",
+      "dedup_key": "cfce335dce4b",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+      "title_cn": "Claude 用户因 Anthropic 隐藏的“Umber Finch”扫描软件起诉其间谍行为——拟议诉讼涵盖 12 月 15 日至 27 日间检查的 Free、Pro、Max 及 Ultra 账户",
+      "published_at": "2026-12-31T17:32:20.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T18:13:36",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Anthropic",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12-30",
+      "sources": [
+        {
+          "post_id": "ffb344b787",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+          "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+          "title_cn": "Claude 用户因 Anthropic 隐藏的“Umber Finch”扫描软件起诉其间谍行为——拟议诉讼涵盖 12 月 15 日至 27 日间检查的 Free、Pro、Max 及 Ultra 账户",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-31T17:32:20.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "169f4ada87",
@@ -9858,6 +9896,44 @@
       "primary_event_type": "other"
     },
     {
+      "post_id": "34c2f2b614",
+      "dedup_key": "4e7eb9d59197",
+      "source": "https://www.ft.com/semiconductors?format=rss",
+      "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+      "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+      "title_cn": "Groq 寻求驳回员工关于 200 亿美元 NVIDIA 授权协议的诉讼",
+      "published_at": "2026-12-31T17:32:35.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T18:18:18",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Groq, NVIDIA",
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.3,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "34c2f2b614",
+          "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+          "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+          "title_cn": "Groq 寻求驳回员工关于 200 亿美元 NVIDIA 授权协议的诉讼",
+          "source": "https://www.ft.com/semiconductors?format=rss",
+          "published_at": "2026-12-31T17:32:35.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
+    {
       "post_id": "9dc81252a4",
       "dedup_key": "6500180efe82",
       "source": "https://www.tomshardware.com/feeds.xml",
@@ -17430,6 +17506,44 @@
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-10T13:22:51.000Z",
           "llm": "gemini:gemini-3.5-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "cb2b0aed74",
+      "dedup_key": "e07c2b7902ea",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
+      "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
+      "title_cn": "举报人称美超微（Supermicro）CEO 知晓 AI GPU 走私计划中的贿赂行为",
+      "published_at": "2026-12-31T16:12:33.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T18:13:41",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "美超微(Supermicro), Nvidia",
+      "site": "美国",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [],
+      "occurred_at": null,
+      "sources": [
+        {
+          "post_id": "cb2b0aed74",
+          "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
+          "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
+          "title_cn": "举报人称美超微（Supermicro）CEO 知晓 AI GPU 走私计划中的贿赂行为",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2026-12-31T16:12:33.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
