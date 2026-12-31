@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T00:21:49+00:00",
-  "count": 417,
+  "generated_at": "2026-12-31T01:17:29+00:00",
+  "count": 418,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -16095,6 +16095,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "5559062ab1",
+      "dedup_key": "7a04be194195",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1163237",
+      "title": "2026国内半导体十大新闻：集成电路出口额翻倍 华为“韬定律”破局",
+      "title_cn": "2026年国内半导体十大新闻：集成电路出口额翻倍，华为“韬定律”破局",
+      "published_at": "2026-12-31T01:10:16.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2026-12-31T01:16:26",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "operational",
+      "entity": "闻泰科技(Wingtech Technology)",
+      "site": "东莞",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-05",
+      "sources": [
+        {
+          "post_id": "5559062ab1",
+          "url": "https://laoyaoba.com/n/1163237",
+          "title": "2026国内半导体十大新闻：集成电路出口额翻倍 华为“韬定律”破局",
+          "title_cn": "2026年国内半导体十大新闻：集成电路出口额翻倍，华为“韬定律”破局",
+          "source": "aijiwei",
+          "published_at": "2026-12-31T01:10:16.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
     },
     {
       "post_id": "bf910d23d5",
