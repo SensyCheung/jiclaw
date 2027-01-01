@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T01:20:53+00:00",
-  "count": 431,
+  "generated_at": "2027-01-01T07:17:14+00:00",
+  "count": 432,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -9548,6 +9548,50 @@
       ],
       "source_count": 1,
       "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "c0f5b53d66",
+      "dedup_key": "c42f7d5c9825",
+      "source": "https://www.electronicsweekly.com/feed/",
+      "url": "https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01/",
+      "title": "Opto shortages driving 1.6T transceiver prices higher",
+      "title_cn": "光器件短缺推高 1.6T 光收发器价格",
+      "published_at": "2027-01-01T06:05:53.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2027-01-01T07:08:17",
+      "is_risk_event": true,
+      "event_type": "supply_shortage",
+      "hazard_class": "market",
+      "entity": "Broadcom, Marvell, Lumentum, Unimicron, Zhen Ding Tech., Compeq",
+      "site": "中国",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [
+        "光收发器",
+        "DSP芯片",
+        "InP衬底",
+        "激光器",
+        "mSAP PCB"
+      ],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "c0f5b53d66",
+          "url": "https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01/",
+          "title": "Opto shortages driving 1.6T transceiver prices higher",
+          "title_cn": "光器件短缺推高 1.6T 光收发器价格",
+          "source": "https://www.electronicsweekly.com/feed/",
+          "published_at": "2027-01-01T06:05:53.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "supply_shortage"
+      ],
+      "source_count": 1,
+      "primary_event_type": "supply_shortage"
     },
     {
       "post_id": "06299e9a40",
