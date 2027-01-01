@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T09:22:11+00:00",
-  "count": 434,
+  "generated_at": "2027-01-01T10:21:50+00:00",
+  "count": 435,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -278,6 +278,48 @@
           "title_cn": "特朗普拒签AI芯片法案，北京的实际记录说明管制为何不容交易化",
           "source": "aijiwei",
           "published_at": "2026-12-30T06:14:32.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "2b8e9d8928",
+      "dedup_key": "2fbb60ec259e",
+      "source": "icsmart",
+      "url": "https://www.icsmart.cn/145987/",
+      "title": "5年前买的ASML DUV光刻机，重置成本涨了59%！",
+      "title_cn": "5年前买的ASML DUV光刻机，重置成本涨了59%！",
+      "published_at": "2027-01-01T09:17:07.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2027-01-01T10:19:24",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": "中芯国际(SMIC),ASML,MKS,Advanced Energy(AE)",
+      "site": "中国大陆",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.6,
+      "affected_products": [
+        "DUV光刻机",
+        "等离子体射频电源系统",
+        "远程等离子体源系统"
+      ],
+      "occurred_at": "2027-01-01",
+      "sources": [
+        {
+          "post_id": "2b8e9d8928",
+          "url": "https://www.icsmart.cn/145987/",
+          "title": "5年前买的ASML DUV光刻机，重置成本涨了59%！",
+          "title_cn": "5年前买的ASML DUV光刻机，重置成本涨了59%！",
+          "source": "icsmart",
+          "published_at": "2027-01-01T09:17:07.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
