@@ -748,6 +748,23 @@ python probe_feeds.py --timeout 180 "<feed url>"
 可复现生产代码的 `feedparser.parse(url)` 路径。`probe_author_pages` 输入可从文章页
 HTML 里提取 `/authors/{id}/{slug}` 链接（反爬拦截时拿不到，需另找作者页 URL）。
 
+## 三星半导体官方 Tech Blog（scraper:samsung-techblog）
+
+`semiconductor.samsung.com/news-events/tech-blog/` 是三星 ISOCELL 图像传感器、
+HBM / SOCAMM2 内存、先进封装与制程技术的一手技术博客，没有 RSS。
+
+- **抓取方式**：列表页由 AEM 检索接口异步加载，直接调
+  `https://search.semiconductor.samsung.com/semi/insightfinder`，参数取自页面隐藏表单
+  （`site=semi`、`category=newsroom`、`subcategory=tech blog.webinar`、
+  `stage=prd`、`sort=Newest`），返回 `title` / `description` / `pageUrl` / `publishDt`。
+- **为什么不用 sitemap**：`sitemap.xml` 虽列出 501 篇 tech-blog，但所有条目的
+  `<lastmod>` 都被全站统一刷成同一天，无法辨别新旧，容易误抓几年前的旧稿。
+- **正文**：静态 HTML，通用 `fetch_article_content` 可抽到约 2 万字符。
+- **站名映射**：`semiconductor.samsung.com` → `Samsung Semiconductor`（SemiVoice 的
+  `/author/<来源>` 页与补录条目共用同一来源名）。
+- **历史文章补录**：`notion_add_article.py --preset samsung-deeppix-part-2 --mode apply`
+  （POSTID 与抓取链路一致，幂等跳过重复）。
+
 ## Notion `tags` 选项治理
 
 `tags` 是 multi_select：写入一个库里不存在的 name，Notion 会**自动新建一个选项**。

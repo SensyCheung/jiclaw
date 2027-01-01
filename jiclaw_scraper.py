@@ -3376,6 +3376,89 @@ def scrape_exportcontrol(url: str, limit: int = 10) -> list[dict]:
     return results[:limit]
 
 
+_SAMSUNG_BASE = "https://semiconductor.samsung.com"
+
+
+def scrape_samsung_techblog(url: str, limit: int = 10) -> list[dict]:
+    """爬取三星半导体官方 Tech Blog（semiconductor.samsung.com）。
+
+    - 站点无 RSS；Tech Blog 列表页（AEM）通过检索接口 insightfinder 异步加载。
+      参数取自列表页的隐藏表单：site=semi / category=newsroom /
+      subcategory='tech blog.webinar' / stage=prd / sort=Newest。
+    - sitemap.xml 虽有 500 篇 tech-blog，但 lastmod 全站统一为同一天，不能判新旧；
+      检索接口返回 publishDt / sortDate 且默认按时间倒序，适合增量抓取。
+    - 正文是静态 HTML（fetch_article_content 通用抽取即可，约 2 万字符）。
+    """
+    cfg = SCRAPER_CONFIG.get("samsung-techblog", {})
+    api_url = cfg.get("api_url") or "https://search.semiconductor.samsung.com/semi/insightfinder"
+    params = {
+        "site": "semi",
+        "num": max(12, limit),
+        "pageno": 1,
+        "sort": "Newest",
+        "category": "newsroom",
+        "subcategory": "tech blog.webinar",
+        "pagetype": "page",
+        "stage": "prd",
+        "onlyfilter": "N",
+        "qrange": "detail",
+        "writername": "",
+    }
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+        "Referer": url,
+        "Accept": "application/json, text/javascript, */*; q=0.01",
+    }
+    try:
+        resp = requests.get(api_url, params=params, headers=headers, timeout=30, proxies=PROXIES)
+        resp.raise_for_status()
+        data = resp.json()
+    except Exception as e:
+        print(f"爬取三星半导体 Tech Blog 失败：{e}")
+        return []
+
+    groups = (data.get("response") or {}).get("resultData", {}).get("resultList") or []
+    rows = []
+    for group in groups:
+        if isinstance(group, dict):
+            rows.extend(group.get("insightLandingContentList") or [])
+    if not rows:
+        print("  三星半导体 Tech Blog 未返回条目")
+        return []
+
+    results = []
+    seen = set()
+    for row in rows:
+        page_url = (row.get("pageUrl") or "").strip()
+        if "/news-events/tech-blog/" not in page_url:
+            continue
+        link = urljoin(_SAMSUNG_BASE + "/", page_url)
+        if link in seen:
+            continue
+        seen.add(link)
+        title = (row.get("title") or row.get("staticEngTitle") or "").strip()
+        if not title:
+            continue
+        date_str = (row.get("publishDt") or row.get("sortDate") or "").strip()
+        summary = (row.get("description") or "").strip()[:500] or title
+        results.append({
+            "title": title,
+            "link": link,
+            "summary": summary,
+            "published": date_str,
+            "published_date": normalize_date(date_str, "%Y-%m-%d") if date_str else None,
+        })
+        if len(results) >= limit:
+            break
+
+    print(f"  解析出 {len(results)} 条三星半导体 Tech Blog 文章")
+    return results
+
+
 # 爬虫函数映射表
 SCRAPER_FUNCTIONS = {
     "semi-insights": scrape_semi_insights,
@@ -3408,6 +3491,7 @@ SCRAPER_FUNCTIONS = {
     "smm-rare": scrape_smm_rare,
     "ac-rei": scrape_ac_rei,
     "exportcontrol": scrape_exportcontrol,
+    "samsung-techblog": scrape_samsung_techblog,
 }
 
 

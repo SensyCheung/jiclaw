@@ -301,4 +301,12 @@ SCRAPER_CONFIG = {
         "api_url": "https://exportcontrol.mofcom.gov.cn/edi_ecms_web_front/front/column/getColumnList",
         "columns": [1, 2, 16],
     },
+    # 三星半导体官方 Tech Blog（ISOCELL / HBM / 制程 / 封装技术一手稿）。
+    # 站点没有 RSS，列表页靠 AEM 检索接口 insightfinder 异步加载；
+    # sitemap.xml 虽有全部 500 篇，但 lastmod 全站统一刷新，无法用于判新旧。
+    "samsung-techblog": {
+        "name": "Samsung Semiconductor",
+        "url": "https://semiconductor.samsung.com/news-events/tech-blog/",
+        "api_url": "https://search.semiconductor.samsung.com/semi/insightfinder",
+    },
 }

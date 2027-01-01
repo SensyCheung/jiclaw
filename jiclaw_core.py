@@ -2255,6 +2255,8 @@ def get_website_name(feed_url: str) -> str:
         "rareearthexchanges.com": "Rare Earth Exchanges",
         "agmetalminer.com": "MetalMiner",
         "ec.europa.eu": "欧盟委员会",
+        # 三星半导体官方 Tech Blog（ISOCELL / HBM / 先进封装技术一手稿）
+        "semiconductor.samsung.com": "Samsung Semiconductor",
     }
 
     # 自定义 RSSHub：域名本身没有辨识度，按路由前缀还原真实媒体名

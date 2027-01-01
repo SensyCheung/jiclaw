@@ -81,6 +81,29 @@ ARTICLES = {
             ),
         ],
     },
+    # 三星半导体官方 Tech Blog（2026-12-30）：DeepPix 小像素技术 Part 2，
+    # 一手技术稿，解释 ISOCELL HPC 如何在不增大像素的前提下把满阱容量提升 60%。
+    "samsung-deeppix-part-2": {
+        "url": "https://semiconductor.samsung.com/news-events/tech-blog/redesigning-the-limits-of-small-pixels-deeppix-part-2/",
+        "source_url": "https://semiconductor.samsung.com/news-events/tech-blog/",
+        "date": "2026-12-30",
+        "title": "Redesigning the Limits of Small Pixels: DeepPix Part 2",
+        "title_cn": "重构小像素的物理极限：三星 DeepPix 技术解析（Part 2）",
+        "summary_en": (
+            "Explore the core technologies of DeepPix, which jointly optimizes "
+            "storage, transfer, and reception via enhanced PD FWC, D-VTG, and "
+            "large-capacity FD sharing."
+        ),
+        "summary_cn": "".join([
+            "<p>➀ 三星半导体官方 Tech Blog 发布 DeepPix 第二部分，拆解小像素如何在不放大尺寸的前提下同时提升「存、转、接」三个环节：DeepPix 并非用全新结构取代传统 FDTI（前深沟槽隔离）像素，而是在同一条信号通路上协同优化光电二极管（PD）电荷存储、转移栅（TG）转移与浮动扩散（FD）接收；</p>",
+            "<p>➁ 存得更多：通过高能高剂量离子注入与掺杂分布控制，PD 满阱容量（FWC）从传统 FDTI 的约 80–100 ke⁻ 提升至 160–180 ke⁻，同时形成指向 TG 的势垒梯度，让深部电荷自然向出口移动；</p>",
+            "<p>➂ 转得更顺：采用 D-VTG（双垂直转移栅），从 PD 两侧向硅深处建立电场，把底部电荷可靠送入 FD，避免残留电荷带到下一帧造成图像拖影（image lag），使 160–180 ke⁻ 成为可实际读出的有效满阱容量；</p>",
+            "<p>➃ 接得住：高容量 FD 共享——重新分析像素内金属布线，把相邻像素在特定工作时段闲置的金属资源用于构成 FD 电容，将 FD 电容扩至传统 FDTI 产品约 2 倍，且不新增 MIM 电容或金属层、不增加工艺步骤；</p>",
+            "<p>➄ 系统收益：相比 LOFIC（横向溢出积分电容）方案，噪声更低、读出通道更少、工艺复杂度更低；仅用低噪声双通道读出即可在支持模式下实现 98 dB 以上、16-bit HDR，减轻 ADC 与 ISP 负担。首发产品 ISOCELL HPC 在 1/1.3 英寸、0.6μm 像素的相同条件下，单像素 FWC 较上代提升 60%，1x 支持单帧 16-bit HDR、1.5x–4x 传感器内变焦为 12-bit HDR，并可维持最高 4K 180fps。</p>",
+        ]),
+        "tags": ["Semiconductor"],
+        "links": [],
+    },
 }
 
 
