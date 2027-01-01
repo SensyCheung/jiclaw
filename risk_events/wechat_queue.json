@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2027-01-01T07:08:14+00:00",
+  "generated_at": "2027-01-01T12:08:52+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 4,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,30 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://semiwiki.com/ceo-interviews/377300-ceo-interview-with-patrik-millsjo-of-infininode-technologies/",
-      "title": "CEO Interview with Patrik Millsjö of InfiniNode Technologies",
-      "image_count": 1,
-      "site": "semiwiki.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-13T14:08:15+00:00",
-      "profile_id": "semiwiki",
-      "template": "T2_text_analysis",
-      "auto_publish": true
-    },
-    {
-      "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
-      "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026",
-      "image_count": 3,
-      "site": "tomshardware.com",
-      "always_publish": false,
-      "status": "pending",
-      "discovered_at": "2026-12-13T14:08:29+00:00",
-      "profile_id": "consumer_review",
-      "template": "T7_review_spec",
-      "auto_publish": true
-    },
     {
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
       "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
@@ -3668,6 +3644,30 @@
       "discovered_at": "2027-01-01T07:08:14+00:00",
       "profile_id": "trade_news_uk",
       "template": "T4_news_brief",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
+      "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan is added",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2027-01-01T12:08:47+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+      "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB",
+      "image_count": 3,
+      "site": "tomshardware.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2027-01-01T12:08:52+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]

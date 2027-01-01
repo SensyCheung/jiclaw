@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T10:21:50+00:00",
-  "count": 435,
+  "generated_at": "2027-01-01T12:16:51+00:00",
+  "count": 436,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -483,6 +483,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "cf547f0162",
+      "dedup_key": "d2cd397be18b",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1164390",
+      "title": "三安光电控股股东被法院启动预重整，合计持股26.30%",
+      "title_cn": "三安光电控股股东被法院启动预重整，合计持股26.30%",
+      "published_at": "2027-01-01T10:16:19.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2027-01-01T12:16:24",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "三安电子, 三安集团",
+      "site": "厦门",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.7,
+      "affected_products": [],
+      "occurred_at": "2026-12-31",
+      "sources": [
+        {
+          "post_id": "cf547f0162",
+          "url": "https://laoyaoba.com/n/1164390",
+          "title": "三安光电控股股东被法院启动预重整，合计持股26.30%",
+          "title_cn": "三安光电控股股东被法院启动预重整，合计持股26.30%",
+          "source": "aijiwei",
+          "published_at": "2027-01-01T10:16:19.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
     },
     {
       "post_id": "9437b809cf",
