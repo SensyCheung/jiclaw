@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T07:17:14+00:00",
-  "count": 432,
+  "generated_at": "2027-01-01T09:22:11+00:00",
+  "count": 434,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -509,6 +509,46 @@
           "title_cn": "英特尔被曝拟收购CPU初创Rosaic Labs 此前罕见开放Atom技术授权",
           "source": "aijiwei",
           "published_at": "2026-12-31T15:35:31.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
+    },
+    {
+      "post_id": "8158f34111",
+      "dedup_key": "5cd30206c0e7",
+      "source": "icsmart",
+      "url": "https://www.icsmart.cn/145988/",
+      "title": "华润微拟以不低于3.47亿元出售氮化镓子公司全部持股",
+      "title_cn": "华润微拟以不低于3.47亿元出售氮化镓子公司全部持股",
+      "published_at": "2027-01-01T01:28:20.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2027-01-01T09:14:53",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "financial",
+      "entity": "华润微电子(China Resources Microelectronics)",
+      "site": "大连",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [
+        "GaN"
+      ],
+      "occurred_at": "2026-12-31",
+      "sources": [
+        {
+          "post_id": "8158f34111",
+          "url": "https://www.icsmart.cn/145988/",
+          "title": "华润微拟以不低于3.47亿元出售氮化镓子公司全部持股",
+          "title_cn": "华润微拟以不低于3.47亿元出售氮化镓子公司全部持股",
+          "source": "icsmart",
+          "published_at": "2027-01-01T01:28:20.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
@@ -9592,6 +9632,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "supply_shortage"
+    },
+    {
+      "post_id": "6e4b67e4a0",
+      "dedup_key": "94fc02cad401",
+      "source": "icsmart",
+      "url": "https://www.icsmart.cn/145960/",
+      "title": "拟募资50亿元！国产显示芯片龙头集创北方再闯科创板",
+      "title_cn": "拟募资50亿元！国产显示芯片龙头集创北方再闯科创板",
+      "published_at": "2027-01-01T04:16:09.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2027-01-01T09:14:46",
+      "is_risk_event": true,
+      "event_type": "earnings",
+      "hazard_class": "financial",
+      "entity": "集创北方",
+      "site": "中国",
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12",
+      "sources": [
+        {
+          "post_id": "6e4b67e4a0",
+          "url": "https://www.icsmart.cn/145960/",
+          "title": "拟募资50亿元！国产显示芯片龙头集创北方再闯科创板",
+          "title_cn": "拟募资50亿元！国产显示芯片龙头集创北方再闯科创板",
+          "source": "icsmart",
+          "published_at": "2027-01-01T04:16:09.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "earnings"
+      ],
+      "source_count": 1,
+      "primary_event_type": "earnings"
     },
     {
       "post_id": "06299e9a40",
