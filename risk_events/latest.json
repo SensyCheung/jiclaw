@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T12:16:51+00:00",
-  "count": 436,
+  "generated_at": "2027-01-01T18:19:10+00:00",
+  "count": 437,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -328,6 +328,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "78b05d7259",
+      "dedup_key": "448a8218c643",
+      "source": "https://www.tomshardware.com/feeds.xml",
+      "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+      "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+      "title_cn": "中国发布人工智能法草案，旨在反制外部限制——拟议规则允许北京及相关部门加强大语言模型护栏并监管境外服务提供商",
+      "published_at": "2027-01-01T18:02:33.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2027-01-01T18:10:53",
+      "is_risk_event": true,
+      "event_type": "geopolitical",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "中国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.5,
+      "affected_products": [],
+      "occurred_at": "2027-01-01",
+      "sources": [
+        {
+          "post_id": "78b05d7259",
+          "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+          "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+          "title_cn": "中国发布人工智能法草案，旨在反制外部限制——拟议规则允许北京及相关部门加强大语言模型护栏并监管境外服务提供商",
+          "source": "https://www.tomshardware.com/feeds.xml",
+          "published_at": "2027-01-01T18:02:33.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "geopolitical"
+      ],
+      "source_count": 1,
+      "primary_event_type": "geopolitical"
     },
     {
       "post_id": "421349b94c",
