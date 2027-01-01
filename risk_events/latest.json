@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T18:23:41+00:00",
+  "generated_at": "2027-01-01T01:20:53+00:00",
   "count": 431,
   "feed": {
     "max_age_days": 90,
@@ -7692,7 +7692,9 @@
       "lat": null,
       "lon": null,
       "severity": 0.8,
-      "affected_products": [],
+      "affected_products": [
+        "铜"
+      ],
       "occurred_at": "2026-12",
       "sources": [
         {
@@ -7703,12 +7705,21 @@
           "source": "https://www.mining.com/category/critical-minerals/feed/",
           "published_at": "2026-12-29T13:13:47.000Z",
           "llm": "gemini:gemini-3.5-flash-lite"
+        },
+        {
+          "post_id": "781d4e05ce",
+          "url": "https://www.mining.com/top-50-biggest-mining-companies/",
+          "title": "The top 50 biggest mining companies in the world",
+          "title_cn": "全球 50 大矿业公司",
+          "source": "https://www.mining.com/commodity/rare-earth/feed/",
+          "published_at": "2026-12-31T05:00:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
       "event_types": [
         "capacity_disruption"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "primary_event_type": "capacity_disruption"
     },
     {
