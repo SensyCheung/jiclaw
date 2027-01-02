@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T05:18:42+00:00",
-  "count": 438,
+  "generated_at": "2027-01-02T13:17:53+00:00",
+  "count": 441,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -157,6 +157,47 @@
           "title_cn": "日本拟收紧技术出口，增列电池与半导体设备相关管制",
           "source": "aijiwei",
           "published_at": "2026-12-08T23:21:45.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "export_control"
+      ],
+      "source_count": 1,
+      "primary_event_type": "export_control"
+    },
+    {
+      "post_id": "f29e565beb",
+      "dedup_key": "33031283e251",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1164442",
+      "title": "刚刚，美国芯片出口管制法案正式成法",
+      "title_cn": "刚刚，美国芯片出口管制法案正式成法",
+      "published_at": "2027-01-02T10:16:44.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2027-01-02T13:17:07",
+      "is_risk_event": true,
+      "event_type": "export_control",
+      "hazard_class": "regulatory",
+      "entity": null,
+      "site": null,
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 1.0,
+      "affected_products": [
+        "AI芯片",
+        "DUV光刻机"
+      ],
+      "occurred_at": "2027-01-02",
+      "sources": [
+        {
+          "post_id": "f29e565beb",
+          "url": "https://laoyaoba.com/n/1164442",
+          "title": "刚刚，美国芯片出口管制法案正式成法",
+          "title_cn": "刚刚，美国芯片出口管制法案正式成法",
+          "source": "aijiwei",
+          "published_at": "2027-01-02T10:16:44.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
@@ -561,6 +602,44 @@
       "primary_event_type": "supply_shortage"
     },
     {
+      "post_id": "206e653977",
+      "dedup_key": "964149632d85",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1164440",
+      "title": "涉及英伟达200亿美元交易，Groq请求驳回股东诉讼",
+      "title_cn": "涉及英伟达200亿美元交易，Groq请求驳回股东诉讼",
+      "published_at": "2027-01-02T10:16:44.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2027-01-02T13:17:13",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "regulatory",
+      "entity": "Groq, 英伟达(NVIDIA)",
+      "site": "特拉华州",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2027-01",
+      "sources": [
+        {
+          "post_id": "206e653977",
+          "url": "https://laoyaoba.com/n/1164440",
+          "title": "涉及英伟达200亿美元交易，Groq请求驳回股东诉讼",
+          "title_cn": "涉及英伟达200亿美元交易，Groq请求驳回股东诉讼",
+          "source": "aijiwei",
+          "published_at": "2027-01-02T10:16:44.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
+    {
       "post_id": "cf547f0162",
       "dedup_key": "d2cd397be18b",
       "source": "aijiwei",
@@ -838,6 +917,44 @@
       ],
       "source_count": 1,
       "primary_event_type": "geopolitical"
+    },
+    {
+      "post_id": "4c6026361c",
+      "dedup_key": "0e4a87719332",
+      "source": "aijiwei",
+      "url": "https://laoyaoba.com/n/1164448",
+      "title": "尤金 E4 晶圆厂转手 ADI，Stratacache 退出 Micro LED 制造",
+      "title_cn": "尤金 E4 晶圆厂转手 ADI，Stratacache 退出 Micro LED 制造",
+      "published_at": "2027-01-02T12:25:44.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2027-01-02T13:16:48",
+      "is_risk_event": true,
+      "event_type": "mna",
+      "hazard_class": "operational",
+      "entity": "Stratacache, Analog Devices(ADI), SK海力士(SK Hynix)",
+      "site": "E4 晶圆厂",
+      "country_region": "美国",
+      "lat": null,
+      "lon": null,
+      "severity": 0.4,
+      "affected_products": [],
+      "occurred_at": "2026-12-30",
+      "sources": [
+        {
+          "post_id": "4c6026361c",
+          "url": "https://laoyaoba.com/n/1164448",
+          "title": "尤金 E4 晶圆厂转手 ADI，Stratacache 退出 Micro LED 制造",
+          "title_cn": "尤金 E4 晶圆厂转手 ADI，Stratacache 退出 Micro LED 制造",
+          "source": "aijiwei",
+          "published_at": "2027-01-02T12:25:44.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "mna"
+      ],
+      "source_count": 1,
+      "primary_event_type": "mna"
     },
     {
       "post_id": "ab7d72677c",
