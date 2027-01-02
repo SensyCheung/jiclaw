@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T18:19:10+00:00",
-  "count": 437,
+  "generated_at": "2027-01-02T05:18:42+00:00",
+  "count": 438,
   "feed": {
     "max_age_days": 90,
     "max_events": 500,
@@ -195,6 +195,44 @@
           "title_cn": "由于足球流媒体公司的投诉，Cloudflare 将从比利时撤除 1.1.1.1 DNS 解析器",
           "source": "https://www.tomshardware.com/feeds.xml",
           "published_at": "2026-12-10T21:29:57.000Z",
+          "llm": "gemini:gemini-3.1-flash-lite"
+        }
+      ],
+      "event_types": [
+        "litigation"
+      ],
+      "source_count": 1,
+      "primary_event_type": "litigation"
+    },
+    {
+      "post_id": "af8c7e3852",
+      "dedup_key": "253595f9201a",
+      "source": "icsmart",
+      "url": "https://www.icsmart.cn/146008/",
+      "title": "涉及英伟达200亿美元交易，Groq请求驳回股东诉讼",
+      "title_cn": "涉及英伟达200亿美元交易，Groq请求驳回股东诉讼",
+      "published_at": "2027-01-02T02:00:54.000Z",
+      "llm": "gemini:gemini-3.1-flash-lite",
+      "ingested_at": "2027-01-02T05:14:30",
+      "is_risk_event": true,
+      "event_type": "litigation",
+      "hazard_class": "financial",
+      "entity": "Groq, 英伟达(NVIDIA)",
+      "site": null,
+      "country_region": null,
+      "lat": null,
+      "lon": null,
+      "severity": 0.2,
+      "affected_products": [],
+      "occurred_at": "2027-01-02",
+      "sources": [
+        {
+          "post_id": "af8c7e3852",
+          "url": "https://www.icsmart.cn/146008/",
+          "title": "涉及英伟达200亿美元交易，Groq请求驳回股东诉讼",
+          "title_cn": "涉及英伟达200亿美元交易，Groq请求驳回股东诉讼",
+          "source": "icsmart",
+          "published_at": "2027-01-02T02:00:54.000Z",
           "llm": "gemini:gemini-3.1-flash-lite"
         }
       ],
