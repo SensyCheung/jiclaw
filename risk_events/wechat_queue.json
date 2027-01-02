@@ -1,11 +1,11 @@
 {
   "_note": "status 由 WorkBuddy 本地 processed.json 判重，仓库内不回写状态",
   "schema_version": 2,
-  "generated_at": "2027-01-01T20:08:22+00:00",
+  "generated_at": "2027-01-02T00:08:12+00:00",
   "count": 300,
   "config_snapshot": {
     "publish_enabled": true,
-    "min_image_count": 2,
+    "min_image_count": 3,
     "sites": [
       "semiwiki.com",
       "imec-int.com",
@@ -70,18 +70,6 @@
     "rules_authoritative": true
   },
   "items": [
-    {
-      "url": "https://www.electronicsweekly.com/news/business/chipstart-uk-looking-for-recruits-2026-12/",
-      "title": "ChipStart UK looking for recruits",
-      "image_count": 11,
-      "site": "electronicsweekly.com",
-      "always_publish": true,
-      "status": "pending",
-      "discovered_at": "2026-12-14T07:08:32+00:00",
-      "profile_id": "trade_news_uk",
-      "template": "T4_news_brief",
-      "auto_publish": true
-    },
     {
       "url": "https://www.electronicsweekly.com/news/business/micron-sampling-auto-lpddr6-2026-12/",
       "title": "Micron sampling auto LPDDR6",
@@ -3668,6 +3656,18 @@
       "discovered_at": "2027-01-01T20:08:22+00:00",
       "profile_id": "research_university",
       "template": "T9_research_note",
+      "auto_publish": true
+    },
+    {
+      "url": "https://www.servethehome.com/jetkvm-mini-wired-quick-look/",
+      "title": "JetKVM Mini Wired Quick Look",
+      "image_count": 16,
+      "site": "servethehome.com",
+      "always_publish": false,
+      "status": "pending",
+      "discovered_at": "2027-01-02T00:08:12+00:00",
+      "profile_id": "consumer_review",
+      "template": "T7_review_spec",
       "auto_publish": true
     }
   ]
